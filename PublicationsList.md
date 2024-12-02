@@ -15,9 +15,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Zhao, S., Guo, Y., Zhao, X. (in press) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
 
-  * Ruiz-Flores, S. I. and A. Castro-Castro. 2024. Distribución, riqueza, endemismo y conservación del género _Dasylirion_ (Asparagaceae, Convallarioideae). [Acta Botanica Mexicana, 131, e2367](https://doi.org/10.21829/abm131.2024.2367).
-
-  * Ali, M., et al. (2024) A multifaceted approach to expanding conservation efforts in the Pan-Himalayan landscape.  [Journal of Cleaner Production, 476, 143783](https://doi.org/10.1016/j.jclepro.2024.143783).
 
 #### preprints ####
 
@@ -29,6 +26,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 #### 2024 ####
 
   * Aagesen, L., Salariato, D.L., Scataglini, M.A., Acosta, J.M., Denham, S.S. and Delfini, C. (2024), Spatial phylogenetics of grasses in the Southern Cone provides insights into ecology and evolution of the family in South America. [Journal of Systematics and Evolution, 62, 1177-1192](https://doi.org/10.1111/jse.13067).
+
+  * Ali, M., et al. (2024) A multifaceted approach to expanding conservation efforts in the Pan-Himalayan landscape.  [Journal of Cleaner Production, 476, 143783](https://doi.org/10.1016/j.jclepro.2024.143783).
 
   * Aragón-Parada, J., Munguía-Lino, G., De-Nova, J.A., Carrillo-Reyes, P., Rodríguez, A. and Salinas-Rodríguez, M.M. (2024) Priority areas for conservation of the vascular flora in the Sierra Madre del Sur, Mexico.  [Biota Neotropica, 24, e20241648](https://doi.org/10.1590/1676-0611-BN-2024-1648).
 
@@ -62,7 +61,9 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Pinedo-Escatel, J.A., Dietrich, C.H., Aragon-Parada, J. (2024). Natural History Collections as Resources for Assessing Biodiversity Hotspots and Insect Declines: Case Studies, Opportunities, and Challenges. pp275–299 in León-Cortés, J.L., Córdoba-Aguilar, A. (eds) [Insect Decline and Conservation in the Neotropics. Springer, Cham](https://doi.org/10.1007/978-3-031-49255-6_14). 
 
-  *  Radbouchoom, S., delos Angeles, M. D., Phutthai, T. & Schneider, H. (2024) Towards zero extinction—a case study focusing on the plant genus _Begonia_ in Thailand. [Integrative Conservation, 3, 244-256](https://doi.org/10.1002/inc3.67).
+  * Radbouchoom, S., delos Angeles, M. D., Phutthai, T. & Schneider, H. (2024) Towards zero extinction—a case study focusing on the plant genus _Begonia_ in Thailand. [Integrative Conservation, 3, 244-256](https://doi.org/10.1002/inc3.67).
+
+  * Ruiz-Flores, S. I. and A. Castro-Castro. 2024. Distribución, riqueza, endemismo y conservación del género _Dasylirion_ (Asparagaceae, Convallarioideae). [Acta Botanica Mexicana, 131, e2367](https://doi.org/10.21829/abm131.2024.2367).
 
   * Qian, H., Mishler, B.D., Zhang, J. and Qian, S. (2024) Global patterns and ecological drivers of taxonomic and phylogenetic endemism in angiosperm genera.  [Plant Diversity, 46, 149-157](https://doi.org/10.1016/j.pld.2023.11.004).
 
