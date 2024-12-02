@@ -19,10 +19,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Ali, M., et al. (2024) A multifaceted approach to expanding conservation efforts in the Pan-Himalayan landscape.  [Journal of Cleaner Production, 476, 143783](https://doi.org/10.1016/j.jclepro.2024.143783).
 
-  * Folk, R.A., Maassoumi, A.A., Siniscalchi, C.M., Kates, H.R., Soltis, D.E., Soltis, P.S., Belitz, M.B. and Guralnick, R.P. (in press), Phylogenetic diversity and regionalization in the temperate arid zone. [Journal of Systematics and Evolution](https://doi.org/10.1111/jse.13077).
-
-  * Aagesen, L., Salariato, D.L., Scataglini, M.A., Acosta, J.M., Denham, S.S. and Delfini, C. (2024), Spatial phylogenetics of grasses in the Southern Cone provides insights into ecology and evolution of the family in South America. [Journal of Systematics and Evolution](https://doi.org/10.1111/jse.13067).
-
 #### preprints ####
 
   * Torkkola, J., Hines, H., Chauvenet, A. and Oliver, P. (preprint) Are species richness and endemism hotspots correlated within a biome? A test case in the fire-impacted subtropical rainforests of Australia.  [Research Square](https://doi.org/10.21203/rs.3.rs-4249551/v1).
@@ -32,6 +28,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### 2024 ####
 
+  * Aagesen, L., Salariato, D.L., Scataglini, M.A., Acosta, J.M., Denham, S.S. and Delfini, C. (2024), Spatial phylogenetics of grasses in the Southern Cone provides insights into ecology and evolution of the family in South America. [Journal of Systematics and Evolution, 62, 1177-1192](https://doi.org/10.1111/jse.13067).
+
   * Aragón-Parada, J., Munguía-Lino, G., De-Nova, J.A., Carrillo-Reyes, P., Rodríguez, A. and Salinas-Rodríguez, M.M. (2024) Priority areas for conservation of the vascular flora in the Sierra Madre del Sur, Mexico.  [Biota Neotropica, 24, e20241648](https://doi.org/10.1590/1676-0611-BN-2024-1648).
 
   * Estrada-Sánchez, I., Espejo-Serna, A., García-Cruz, J. et al. (2024) Richness, distribution, and endemism of neotropical subtribe Ponerinae (Orchidaceae, Epidendreae). [Brazilian Journal of Botany, 47, 501–517](https://doi.org/10.1007/s40415-024-01005-y).
@@ -40,7 +38,9 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Flores-Tolentino, M., Villaseñor, J.L., Ibarra-Manríquez, G., Rodríguez, R.R., Morales-Linares, J. & Dorado, Ó. (2024) The use of ecological niche models improves biogeographic regionalization of the Balsas Depression, Mexico. [Journal of Vegetation Science, 35, e13261](https://doi.org/10.1111/jvs.13261). 
 
-  *  Folk, R. A., Siniscalchi, C. M., Doby, J., Kates, H. R., Manchester, S. R., Soltis, P. S., Soltis, D. E., Guralnick, R. P., & Belitz, M. (2024). Spatial phylogenetics of Fagales: Investigating drivers of temperate forest distributions. [Journal of Biogeography, 51, 1518-1532](https://doi.org/10.1111/jbi.14840).
+  * Folk, R.A., Maassoumi, A.A., Siniscalchi, C.M., Kates, H.R., Soltis, D.E., Soltis, P.S., Belitz, M.B. and Guralnick, R.P. (2024), Phylogenetic diversity and regionalization in the temperate arid zone. [Journal of Systematics and Evolution, 62, 1201-1217](https://doi.org/10.1111/jse.13077).
+
+  * Folk, R. A., Siniscalchi, C. M., Doby, J., Kates, H. R., Manchester, S. R., Soltis, P. S., Soltis, D. E., Guralnick, R. P., & Belitz, M. (2024). Spatial phylogenetics of Fagales: Investigating drivers of temperate forest distributions. [Journal of Biogeography, 51, 1518-1532](https://doi.org/10.1111/jbi.14840).
 
   * González-Orozco, C. E., Reyes-Herrera, P. H., Sosa, C. C., Torres, R. T., Manrique-Carpintero, N. C., Lasso-Paredes, Z., Cerón-Souza, I. and Yockteng, R. (2024). Wild relatives of potato (_Solanum_ L. sec. _Petota_) poorly sampled and unprotected in Colombia. [Crop Science, 64, 225-243](https://doi.org/10.1002/csc2.21143).
 
