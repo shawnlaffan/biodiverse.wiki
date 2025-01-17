@@ -26,6 +26,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Folk, R.A., Belitz, M.W., Siniscalchi, C.M., Kates, H.R., Soltis, D.E., Soltis, P.S., Guralnick, R.P., Borges, L.M. (preprint) Phylogenetic diversity and regionalization of root nodule symbiosis. [bioRxiv 2023.09.08.556918](https://doi.org/10.1101/2023.09.08.556918).
 
+  * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2024)  Hotspot getting hotter: Increased knowledge on Tetrapod endemism, habitat loss and the plight of the Cerrado savannas, the most threatened savanna in the world.  [SSRN 5056902](http://dx.doi.org/10.2139/ssrn.5056902).
+
 
 #### 2024 ####
 
