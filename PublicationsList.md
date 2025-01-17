@@ -13,8 +13,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
-  * Pio-Leon, J.F., Munguia-Lino, G, Gonzalez-Gallegos, J.G. and Gonzalez-Elizondo, M. (2024) Priority areas for conservation based on endemic vascular plant species and their biocultural attributes: a case study in Sinaloa, Mexico. [Revista Mexicana De Biodiversidad, e955446](https://doi.org/10.22201/ib.20078706e.2024.95.5446).
-
   * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (in press), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography](https://doi.org/10.1111/jbi.15066).
 
   * Zhao, S., Guo, Y., Zhao, X. (in press) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
@@ -66,6 +64,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
   * Pérez-Aragón M, Escribano R, Rivera R, Hidalgo P (2024) Biodiversity patterns of epipelagic copepods in the South Pacific Ocean: Strengths and limitations of current data bases. [PLOS ONE 19, e0306440](https://doi.org/10.1371/journal.pone.0306440).
 
   * Pinedo-Escatel, J.A., Dietrich, C.H., Aragon-Parada, J. (2024). Natural History Collections as Resources for Assessing Biodiversity Hotspots and Insect Declines: Case Studies, Opportunities, and Challenges. pp275–299 in León-Cortés, J.L., Córdoba-Aguilar, A. (eds) [Insect Decline and Conservation in the Neotropics. Springer, Cham](https://doi.org/10.1007/978-3-031-49255-6_14). 
+
+  * Pio-Leon, J.F., Munguia-Lino, G, Gonzalez-Gallegos, J.G. and Gonzalez-Elizondo, M. (2024) Priority areas for conservation based on endemic vascular plant species and their biocultural attributes: a case study in Sinaloa, Mexico. [Revista Mexicana De Biodiversidad, 95, e955446](https://doi.org/10.22201/ib.20078706e.2024.95.5446).
 
   * Radbouchoom, S., delos Angeles, M. D., Phutthai, T. & Schneider, H. (2024) Towards zero extinction—a case study focusing on the plant genus _Begonia_ in Thailand. [Integrative Conservation, 3, 244-256](https://doi.org/10.1002/inc3.67).
 
