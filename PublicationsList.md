@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
+
   * Saqib, S. et al. (2025) Identifying hotspots and climate drivers of alien plant species for conservation prioritization across the Pan-Himalaya.  [Biological Conservation, 302, 110994](https://doi.org/10.1016/j.biocon.2025.110994).
 
   * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (in press), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography](https://doi.org/10.1111/jbi.15066).
