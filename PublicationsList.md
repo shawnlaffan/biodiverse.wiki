@@ -15,10 +15,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
 
-  * Saqib, S. et al. (2025) Identifying hotspots and climate drivers of alien plant species for conservation prioritization across the Pan-Himalaya.  [Biological Conservation, 302, 110994](https://doi.org/10.1016/j.biocon.2025.110994).
-
-  * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (in press), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography](https://doi.org/10.1111/jbi.15066).
-
   * Zhao, S., Guo, Y., Zhao, X. (in press) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
 
 
@@ -29,6 +25,12 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
   * Folk, R.A., Belitz, M.W., Siniscalchi, C.M., Kates, H.R., Soltis, D.E., Soltis, P.S., Guralnick, R.P., Borges, L.M. (preprint) Phylogenetic diversity and regionalization of root nodule symbiosis. [bioRxiv 2023.09.08.556918](https://doi.org/10.1101/2023.09.08.556918).
 
   * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2024)  Hotspot getting hotter: Increased knowledge on Tetrapod endemism, habitat loss and the plight of the Cerrado savannas, the most threatened savanna in the world.  [SSRN 5056902](http://dx.doi.org/10.2139/ssrn.5056902).
+
+#### 2025 ####
+
+  * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (2025), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography, 52, 641-656](https://doi.org/10.1111/jbi.15066).
+
+  * Saqib, S. et al. (2025) Identifying hotspots and climate drivers of alien plant species for conservation prioritization across the Pan-Himalaya.  [Biological Conservation, 302, 110994](https://doi.org/10.1016/j.biocon.2025.110994).
 
 
 #### 2024 ####
