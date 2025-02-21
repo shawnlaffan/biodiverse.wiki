@@ -28,7 +28,6 @@ These also assume you have [downloaded](https://github.com/shawnlaffan/biodivers
   #  For online docs
   sudo apt-get install libssl-dev
   #  Gtk:
-  sudo apt install libgnome2-canvas-perl
   sudo apt install libcairo2-dev libpango1.0-dev libgtk2.0-dev libgnomecanvas2-dev
   sudo apt install libcanberra-gtk-module
   # GDAL deps:
