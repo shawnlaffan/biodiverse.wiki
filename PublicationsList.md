@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * delos Angeles MD, Radbouchoom S, Ngarega BK, Lapuz RS and Schneider H (2025) Spatial diversity and distribution of fern and lycophyte species in karst and non-karst landscapes towards conservation needs. [Frontiers in Plant Science, 16, 1495796](https://doi.org/10.3389/fpls.2025.1495796). 
+
   * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
 
   * Zhao, S., Guo, Y., Zhao, X. (in press) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
