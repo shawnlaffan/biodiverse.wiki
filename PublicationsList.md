@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2024)  Hotspot getting hotter: Increased knowledge on tetrapod endemism, habitat loss and the plight of the most threatened savanna in the world.  [Biological Conservation, 305, 111087](https://doi.org/10.1016/j.biocon.2025.111087).
+
   * delos Angeles MD, Radbouchoom S, Ngarega BK, Lapuz RS and Schneider H (2025) Spatial diversity and distribution of fern and lycophyte species in karst and non-karst landscapes towards conservation needs. [Frontiers in Plant Science, 16, 1495796](https://doi.org/10.3389/fpls.2025.1495796). 
 
   * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
@@ -26,7 +28,7 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Folk, R.A., Belitz, M.W., Siniscalchi, C.M., Kates, H.R., Soltis, D.E., Soltis, P.S., Guralnick, R.P., Borges, L.M. (preprint) Phylogenetic diversity and regionalization of root nodule symbiosis. [bioRxiv 2023.09.08.556918](https://doi.org/10.1101/2023.09.08.556918).
 
-  * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2024)  Hotspot getting hotter: Increased knowledge on Tetrapod endemism, habitat loss and the plight of the Cerrado savannas, the most threatened savanna in the world.  [SSRN 5056902](http://dx.doi.org/10.2139/ssrn.5056902).
+
 
 #### 2025 ####
 
