@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Camacho, G.P., Loss, A.C., Fisher, B.L. and Blaimer, B.B. (2025) A zoogeographic model for the evolution of diversity and endemism in Madagascar. [Ecography, e07661](https://doi.org/10.1002/ecog.07661). 
+
   * Ramírez-García, E. and Krömer, T. (2025) Distribution and conservation status of species of the genus Bartlettina (Eupatorieae, Asteraceae) endemic to Mexico. [Botanical Sciences, 103, 524-543](https://doi.org/10.17129/botsci.3585).
 
   * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2024)  Hotspot getting hotter: Increased knowledge on tetrapod endemism, habitat loss and the plight of the most threatened savanna in the world.  [Biological Conservation, 305, 111087](https://doi.org/10.1016/j.biocon.2025.111087).
