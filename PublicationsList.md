@@ -17,15 +17,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Camacho, G.P., Loss, A.C., Fisher, B.L. and Blaimer, B.B. (2025) A zoogeographic model for the evolution of diversity and endemism in Madagascar. [Ecography, e07661](https://doi.org/10.1002/ecog.07661). 
 
-  * Ramírez-García, E. and Krömer, T. (2025) Distribution and conservation status of species of the genus Bartlettina (Eupatorieae, Asteraceae) endemic to Mexico. [Botanical Sciences, 103, 524-543](https://doi.org/10.17129/botsci.3585).
-
-  * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2024)  Hotspot getting hotter: Increased knowledge on tetrapod endemism, habitat loss and the plight of the most threatened savanna in the world.  [Biological Conservation, 305, 111087](https://doi.org/10.1016/j.biocon.2025.111087).
-
-  * delos Angeles MD, Radbouchoom S, Ngarega BK, Lapuz RS and Schneider H (2025) Spatial diversity and distribution of fern and lycophyte species in karst and non-karst landscapes towards conservation needs. [Frontiers in Plant Science, 16, 1495796](https://doi.org/10.3389/fpls.2025.1495796). 
-
-  * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
-
-  * Zhao, S., Guo, Y., Zhao, X. (in press) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
 
 
 #### preprints ####
@@ -38,10 +29,19 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### 2025 ####
 
+  * delos Angeles MD, Radbouchoom S, Ngarega BK, Lapuz RS and Schneider H (2025) Spatial diversity and distribution of fern and lycophyte species in karst and non-karst landscapes towards conservation needs. [Frontiers in Plant Science, 16, 1495796](https://doi.org/10.3389/fpls.2025.1495796). 
+
   * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (2025), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography, 52, 641-656](https://doi.org/10.1111/jbi.15066).
+
+  * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
+
+  * Ramírez-García, E. and Krömer, T. (2025) Distribution and conservation status of species of the genus Bartlettina (Eupatorieae, Asteraceae) endemic to Mexico. [Botanical Sciences, 103, 524-543](https://doi.org/10.17129/botsci.3585).
 
   * Saqib, S. et al. (2025) Identifying hotspots and climate drivers of alien plant species for conservation prioritization across the Pan-Himalaya.  [Biological Conservation, 302, 110994](https://doi.org/10.1016/j.biocon.2025.110994).
 
+  * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2025)  Hotspot getting hotter: Increased knowledge on tetrapod endemism, habitat loss and the plight of the most threatened savanna in the world.  [Biological Conservation, 305, 111087](https://doi.org/10.1016/j.biocon.2025.111087).
+
+  * Zhao, S., Guo, Y., Zhao, X. (2025) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 6, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
 
 #### 2024 ####
 
