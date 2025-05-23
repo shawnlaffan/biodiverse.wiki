@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  *  Jaén Molina, R., Patiño, J., de la Cruz, S., Olangua-Corral, M., Marrero, Á., García-Verdugo, C., & Caujapé-Castells, J. (2025). Integrating a phylogenetic framework for mapping biodiversity patterns to set conservation priorities for an oceanic island flora. [Conservation Science and Practice, e70023](https://doi.org/10.1111/csp2.70023). 
+
  * Morales-Garduño, L and Villaseñor, J.L. (2025) Spatial and phylogenetic distribution of the genera of the Heliantheae tribe (Asteraceae) in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3661). 
 
   * Camacho, G.P., Loss, A.C., Fisher, B.L. and Blaimer, B.B. (2025) A zoogeographic model for the evolution of diversity and endemism in Madagascar. [Ecography, e07661](https://doi.org/10.1002/ecog.07661). 
