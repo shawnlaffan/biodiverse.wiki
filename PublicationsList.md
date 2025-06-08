@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Pérez-Aragón, M., Rivera R., Oerder V., González, C.E., Hernández, C.E. and Escribano, R. (2025) The influence of environmental stability and upwelling variation on copepod diversity in the Humboldt Current System off Chile. [Frontiers in Ecology and Evolution, 13:1527735](https://doi.org/10.3389/fevo.2025.1527735).
+
   *  Jaén Molina, R., Patiño, J., de la Cruz, S., Olangua-Corral, M., Marrero, Á., García-Verdugo, C., & Caujapé-Castells, J. (2025). Integrating a phylogenetic framework for mapping biodiversity patterns to set conservation priorities for an oceanic island flora. [Conservation Science and Practice, e70023](https://doi.org/10.1111/csp2.70023). 
 
  * Morales-Garduño, L and Villaseñor, J.L. (2025) Spatial and phylogenetic distribution of the genera of the Heliantheae tribe (Asteraceae) in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3661). 
