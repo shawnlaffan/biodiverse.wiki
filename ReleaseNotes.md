@@ -46,6 +46,9 @@ This is a development release series, leading towards version 5.0.
 
 For the full list of issues and changes leading to the 5.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/18
 
+Major change:
+  * The GUI has been ported from Gtk2 to Gtk3.  As part of this the plotting engine (trees, grids, matrices) has been completely rewritten.
+
 Main changes:
   * Data import
     * Spreadsheet imports from XLSX files are now substantially faster.  Details are in [Issue 882](https://github.com/shawnlaffan/biodiverse/issues/882).
