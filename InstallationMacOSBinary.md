@@ -15,12 +15,12 @@ To install the pre-build (binary) version for Biodiverse follow these instructio
 
 To keep Biodiverse attached to your Dock:
 
-* If you have already opened Biodiverse, control-click on the Biodiverse icon in the Dock. Then selection "Options" and then "Keep in Dock".
+* If you have already opened Biodiverse, control-click on the Biodiverse icon in the Dock. Then select "Options" and then "Keep in Dock".
 
    ![Keep in Dock](https://github.com/shawnlaffan/biodiverse/blob/mac_build/etc/mmb/images/KeepinDock.jpeg)
 
 * If you have not launched Biodiverse, drag the Biodiverse icon from the Application folder to a suitable location on the Dock.
 
-Once you have downloaded and installed Biodiverse remember to read the [Quick Start Guide](http://biodiverse.unsw.edu.au/downloads/Biodiverse_Quick_Start_Guide_2018-09-05.pdf).
+Once you have downloaded and installed Biodiverse remember to read the [Quick Start Guide](https://biogeospatial.github.io/biodiverse-quick-start/).
 
 If you need to install Biodiverse for source follow the relevant [instructions](https://github.com/shawnlaffan/biodiverse/wiki/Installation).
