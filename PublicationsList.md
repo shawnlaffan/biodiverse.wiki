@@ -17,15 +17,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Ruiz-Valdez, M.V. et al. (2025) Richness, distribution and endemism of the genus Brickellia (Asteraceae, Eupatorieae). [Botanical Sciences, 103, 794-807](https://doi.org/10.17129/botsci.3705). 
 
-  * Pérez-Aragón, M., Rivera R., Oerder V., González, C.E., Hernández, C.E. and Escribano, R. (2025) The influence of environmental stability and upwelling variation on copepod diversity in the Humboldt Current System off Chile. [Frontiers in Ecology and Evolution, 13:1527735](https://doi.org/10.3389/fevo.2025.1527735).
-
-  *  Jaén Molina, R., Patiño, J., de la Cruz, S., Olangua-Corral, M., Marrero, Á., García-Verdugo, C., & Caujapé-Castells, J. (2025). Integrating a phylogenetic framework for mapping biodiversity patterns to set conservation priorities for an oceanic island flora. [Conservation Science and Practice, e70023](https://doi.org/10.1111/csp2.70023). 
-
- * Morales-Garduño, L and Villaseñor, J.L. (2025) Spatial and phylogenetic distribution of the genera of the Heliantheae tribe (Asteraceae) in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3661). 
-
-  * Camacho, G.P., Loss, A.C., Fisher, B.L. and Blaimer, B.B. (2025) A zoogeographic model for the evolution of diversity and endemism in Madagascar. [Ecography, e07661](https://doi.org/10.1002/ecog.07661). 
-
-
 
 #### preprints ####
 
@@ -37,11 +28,19 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### 2025 ####
 
+  * Camacho, G.P., Loss, A.C., Fisher, B.L. and Blaimer, B.B. (2025) A zoogeographic model for the evolution of diversity and endemism in Madagascar. [Ecography, e07661](https://doi.org/10.1002/ecog.07661). 
+
   * delos Angeles MD, Radbouchoom S, Ngarega BK, Lapuz RS and Schneider H (2025) Spatial diversity and distribution of fern and lycophyte species in karst and non-karst landscapes towards conservation needs. [Frontiers in Plant Science, 16, 1495796](https://doi.org/10.3389/fpls.2025.1495796). 
 
   * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (2025), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography, 52, 641-656](https://doi.org/10.1111/jbi.15066).
 
+  *  Jaén Molina, R., Patiño, J., de la Cruz, S., Olangua-Corral, M., Marrero, Á., García-Verdugo, C., & Caujapé-Castells, J. (2025). Integrating a phylogenetic framework for mapping biodiversity patterns to set conservation priorities for an oceanic island flora. [Conservation Science and Practice, e70023](https://doi.org/10.1111/csp2.70023). 
+
   * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
+
+ * Morales-Garduño, L and Villaseñor, J.L. (2025) Spatial and phylogenetic distribution of the genera of the Heliantheae tribe (Asteraceae) in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3661). 
+
+  * Pérez-Aragón, M., Rivera R., Oerder V., González, C.E., Hernández, C.E. and Escribano, R. (2025) The influence of environmental stability and upwelling variation on copepod diversity in the Humboldt Current System off Chile. [Frontiers in Ecology and Evolution, 13:1527735](https://doi.org/10.3389/fevo.2025.1527735).
 
   * Ramírez-García, E. and Krömer, T. (2025) Distribution and conservation status of species of the genus Bartlettina (Eupatorieae, Asteraceae) endemic to Mexico. [Botanical Sciences, 103, 524-543](https://doi.org/10.17129/botsci.3585).
 
