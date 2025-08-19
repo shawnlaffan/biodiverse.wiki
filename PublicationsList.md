@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  *  Villaseñor, J.L., Ortiz-Bermúdez, E. and Meave, J.A. (2025) Floristic diversity of the Tropical Rainforest in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3681).
+
   * Yusupov, Z., Turginov, O., Karimov, B., Buxorov, G. and Tojibaev, K. (2025), _Fritillaria yakutiae_ sp. nov. (Liliaceae) from Surkhandarya, Uzbekistan. [Nordic Journal of Botany, e04813](https://doi.org/10.1002/njb.04813). 
 
   * Samayoa A.P., Aguirre J.D., Smith A.N.H., Liggins L. (2025) Centres of species richness, neoendemism, and paleoendemism for marine fishes occur in different regions of Aotearoa New Zealand. [Frontiers of Biogeography 18: e134560](https://doi.org/10.21425/fob.18.134560). 
