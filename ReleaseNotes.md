@@ -55,11 +55,12 @@ Main changes:
     * Shapefile imports are now slightly faster.  Details are in [Issue 885](https://github.com/shawnlaffan/biodiverse/issues/885).
   * Randomisations
     * The Curveball algorithm is now available.  [Issue 882](https://github.com/shawnlaffan/biodiverse/issues/822), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/11/randomisations-curveball-algorithm-now.html).
-    * The spatial partitioning, defintion query and other options are available to more algorithms in the GUI.  [Issue 946](https://github.com/shawnlaffan/biodiverse/issues/946).
+    * The spatial partitioning, definition query and other options are available to more algorithms in the GUI.  [Issue 946](https://github.com/shawnlaffan/biodiverse/issues/946).
   * Indices:
     * The CANAPE super class is now calculated and plotted.  [Issue 890](https://github.com/shawnlaffan/biodiverse/issues/890), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/02/biodiverse-now-calculates-canape-super.html)
     * Indices for the Hurlbert species richness estimator are now available.  The set of sample numbers may be changed or made more flexible in the future.  [Implementation is under issue 871](https://github.com/shawnlaffan/biodiverse/issues/871).
     * The phylogenetic and range weighted turnover indices are now faster, particularly when used in pairwise mode such as when building a cluster matrix.
+    * The hierarchical label calculations now return lists instead of the complex system that was previously in use.  [issue 900](https://github.com/shawnlaffan/biodiverse/issues/900)
   * GUI
     * A basedata can be trimmed using another basedata (previously only matrices and trees could be used).  The basedata trimming interface has been streamlined as part of this process.  [Issue 880](https://github.com/shawnlaffan/biodiverse/issues/880), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/02/trimming-basedatas-has-been-generalised.html)
     * The tree being displayed in any of the visualisation tabs can now be exported.  [Issue 902](https://github.com/shawnlaffan/biodiverse/issues/902).
@@ -67,6 +68,14 @@ Main changes:
     * The tree plot control menu options are now a separate submenu.  [Issue 905](https://github.com/shawnlaffan/biodiverse/issues/905), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/02/map-side-menu-tree-plot-controls-are.html)
     * Better colour schemes are now used by default when plotting indices that are zero-centred divergent and ratio based.  [Issue 820](https://github.com/shawnlaffan/biodiverse/issues/820), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/11/plotting-indices-with-divergent-colour.html)
     * Polygon overlays can now be plotted as solid fills, and overlays can be plotted under the cells.  [Issue 891](https://github.com/shawnlaffan/biodiverse/issues/820), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/11/gui-polygon-overlays-and-underlays.html)
+    * The overlay interface has been completely rewritten.  
+      * Geopackage and geodtabase feature classes are now supported.
+      * Multiple overlays can be plotted on each map.
+      * Overlays can be made partially transparent.
+      * Line widths can be adjusted.
+      * Polygon holes are respected.
+    * The scree plot under the tree is no longer zoomable. It now provides an overview of the zoom extent of the tree plot.  
+    * Panning and zooming on plots can be done using the mouse scroll wheel.
     * Spatial tab
       * Tree branches can be coloured using list indices from any spatial output in the project.  [Issue 833](https://github.com/shawnlaffan/biodiverse/issues/833), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/02/tree-panels-colour-tree-using-any-list.html)  
 
