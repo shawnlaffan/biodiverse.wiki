@@ -38,12 +38,11 @@ All versions are for 64 bit architectures.
 #### Known issues ####
 
   * Macs: If you have issues accessing files in your Documents folder then you will need to give access to the app.  See https://support.apple.com/en-au/guide/mac-help/mchld5a35146/mac 
-  * Macs: There is currently no update for Macs using Intel chips.  If you are using such a machine then [4.0 can be used](https://github.com/shawnlaffan/biodiverse/releases/tag/r4.0).  
   * There may be problems with the cp936 locale, and probably other CJK character set locales.  The workaround for now is to set your locale and region to US (see details in [Issue 506](/shawnlaffan/biodiverse/issues/506)).
 
 ### Development Release ###
 
-The 4.99_010 development releae is available at https://github.com/shawnlaffan/biodiverse/releases/tag/r4.99_010
+The 4.99_010 development release is available at https://github.com/shawnlaffan/biodiverse/releases/tag/r4.99_010
 
 
 ## Site Pair Sampler ##
