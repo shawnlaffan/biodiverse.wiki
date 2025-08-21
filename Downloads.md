@@ -43,7 +43,7 @@ All versions are for 64 bit architectures.
 
 ### Development Release ###
 
-The 4.99 development series has yet to begin.
+The 4.99_010 development releae is available at https://github.com/shawnlaffan/biodiverse/releases/tag/r4.99_010
 
 
 ## Site Pair Sampler ##
