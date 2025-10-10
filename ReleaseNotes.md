@@ -69,7 +69,7 @@ Main changes:
     * Better colour schemes are now used by default when plotting indices that are zero-centred divergent and ratio based.  [Issue 820](https://github.com/shawnlaffan/biodiverse/issues/820), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/11/plotting-indices-with-divergent-colour.html)
     * Polygon overlays can now be plotted as solid fills, and overlays can be plotted under the cells.  [Issue 891](https://github.com/shawnlaffan/biodiverse/issues/820), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/11/gui-polygon-overlays-and-underlays.html)
     * The overlay interface has been completely rewritten.  
-      * Geopackage and geodtabase feature classes are now supported.
+      * Geopackage and geodatabase feature classes are now supported.
       * Multiple overlays can be plotted on each map.
       * Overlays can be made partially transparent.
       * Line widths can be adjusted.
