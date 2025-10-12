@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Montemayor, S.I., Castro-Huertas, V., Minghetti, E. et al. (in press) Identifying high-priority conservation areas in the Atlantic forest: a multicriteria approach using water striders. [Biodiversity and Conservation](https://doi.org/10.1007/s10531-025-03142-6). 
+
   *  Villaseñor, J.L., Ortiz-Bermúdez, E. and Meave, J.A. (2025) Floristic diversity of the Tropical Rainforest in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3681).
 
   * Yusupov, Z., Turginov, O., Karimov, B., Buxorov, G. and Tojibaev, K. (2025), _Fritillaria yakutiae_ sp. nov. (Liliaceae) from Surkhandarya, Uzbekistan. [Nordic Journal of Botany, e04813](https://doi.org/10.1002/njb.04813). 
