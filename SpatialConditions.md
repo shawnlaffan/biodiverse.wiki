@@ -1,45 +1,4 @@
 **Table of contents:**
-* [Introduction](#introduction)
-* [Uses for spatial conditions](#uses-for-spatial-conditions)
-  * [Neighbourhoods](#neighbourhoods)
-  * [Definition Queries](#definition-queries)
-* [Some details](#some-details)
-  * [Locale issues](#locale-issues)
-* [Evaluation](#evaluation)
-* [Functions](#functions)
-  * [Available functions](#available-functions)
-    * [sp_annulus](#sp_annulus)
-    * [sp_block](#sp_block)
-    * [sp_circle](#sp_circle)
-    * [sp_circle_cell](#sp_circle_cell)
-    * [sp_ellipse](#sp_ellipse)
-    * [sp_get_spatial_output_list_value](#sp_get_spatial_output_list_value)
-    * [sp_group_not_empty](#sp_group_not_empty)
-    * [sp_in_label_range](#sp_in_label_range)
-    * [sp_in_line_with](#sp_in_line_with)
-    * [sp_is_left_of](#sp_is_left_of)
-    * [sp_is_right_of](#sp_is_right_of)
-    * [sp_match_regex](#sp_match_regex)
-    * [sp_match_text](#sp_match_text)
-    * [sp_point_in_cluster](#sp_point_in_cluster)
-    * [sp_point_in_poly](#sp_point_in_poly)
-    * [sp_point_in_poly_shape](#sp_point_in_poly_shape)
-    * [sp_points_in_same_cluster](#sp_points_in_same_cluster)
-    * [sp_points_in_same_poly_shape](#sp_points_in_same_poly_shape)
-    * [sp_rectangle](#sp_rectangle)
-    * [sp_redundancy_greater_than](#sp_redundancy_greater_than)
-    * [sp_richness_greater_than](#sp_richness_greater_than)
-    * [sp_select_all](#sp_select_all)
-    * [sp_select_block](#sp_select_block)
-    * [sp_select_element](#sp_select_element)
-    * [sp_select_sequence](#sp_select_sequence)
-    * [sp_self_only](#sp_self_only)
-    * [sp_spatial_output_passed_defq](#sp_spatial_output_passed_defq)
-    * [sp_square](#sp_square)
-    * [sp_square_cell](#sp_square_cell)
-* [Variables](#variables)
-  * [Examples using variables](#examples-using-variables)
-* [Declaring variables and using more complex functions](#declaring-variables-and-using-more-complex-functions)
 
 
 # Introduction #
@@ -52,7 +11,7 @@ Spatial conditions are used both to define the neighbourhoods of the spatial ana
 
 ## Neighbourhoods ##
 
-Neighbourhoods are essential for any spatial analysis, as it is through these that one can define the set of groups to be considered in an analysis.  In the moving window analyses these determine which groups are compared with which other groups.  In the cluster analyses they determine which groups are considered candidates to be clustered together.  It is also possible to define neighbourhoods for spatially constrained randomisations (see [Laffan and Crisp, 2003, J Biogeog](http://www3.interscience.wiley.com/journal/118882020/abstract)), although this is yet to be implemented (see [issue #76](/shawnlaffan/biodiverse/issues/76)).
+Neighbourhoods are essential for any spatial analysis, as it is through these that one can define the set of groups to be considered in an analysis.  In the moving window analyses these determine which groups are compared with which other groups.  In the cluster analyses they determine which groups are considered candidates to be clustered together.  It is also possible to define neighbourhoods for spatially constrained randomisations (see [Laffan and Crisp, 2003, J Biogeog](http://www3.interscience.wiley.com/journal/118882020/abstract)).
 
 Before we describe the process, some definitions are needed.  The **processing group** is the group being considered in the analysis at some iteration, and to which the results for that iteration are assigned.  A group is a member of the processing group's set of neighbours (is a **neighbouring group**) if the spatial condition evaluates to true.
 
@@ -93,7 +52,7 @@ Functions are the easiest way to specify conditions as one does not need to wres
 
 ## Available functions ##
 
-The available functions in version 4.0 are:
+The available functions in version 5.0 are:
   [*sp_annulus*](#sp_annulus),   [*sp_block*](#sp_block),   [*sp_circle*](#sp_circle),   [*sp_circle_cell*](#sp_circle_cell),   [*sp_ellipse*](#sp_ellipse),   [*sp_get_spatial_output_list_value*](#sp_get_spatial_output_list_value),   [*sp_group_not_empty*](#sp_group_not_empty),   [*sp_in_label_range*](#sp_in_label_range),   [*sp_in_line_with*](#sp_in_line_with),   [*sp_is_left_of*](#sp_is_left_of),   [*sp_is_right_of*](#sp_is_right_of),   [*sp_match_regex*](#sp_match_regex),   [*sp_match_text*](#sp_match_text),   [*sp_point_in_cluster*](#sp_point_in_cluster),   [*sp_point_in_poly*](#sp_point_in_poly),   [*sp_point_in_poly_shape*](#sp_point_in_poly_shape),   [*sp_points_in_same_cluster*](#sp_points_in_same_cluster),   [*sp_points_in_same_poly_shape*](#sp_points_in_same_poly_shape),   [*sp_rectangle*](#sp_rectangle),   [*sp_redundancy_greater_than*](#sp_redundancy_greater_than),   [*sp_richness_greater_than*](#sp_richness_greater_than),   [*sp_select_all*](#sp_select_all),   [*sp_select_block*](#sp_select_block),   [*sp_select_element*](#sp_select_element),   [*sp_select_sequence*](#sp_select_sequence),   [*sp_self_only*](#sp_self_only),   [*sp_spatial_output_passed_defq*](#sp_spatial_output_passed_defq),   [*sp_square*](#sp_square),   [*sp_square_cell*](#sp_square_cell), 
 
 ### sp_annulus ###
@@ -867,7 +826,7 @@ Note the use of the word `my`. This is required to declare your own variables in
 
 If you wish to know if your function works with the spatial index then run a moving window analysis twice, once with and once without the spatial index, using the list indices generated by the [Element Counts](Indices#element-counts) calculations to get the lists of neighbours. Export the results to CSV and use a difference tool to compare the results.
 
-Functions available by default are those in the [Math::Trig library](https://perldoc.perl.org/Math/Trig.html), plus [POSIX::fmod()](https://perldoc.perl.org/POSIX.html#fmod).
+Functions available by default are those in the [Math::Trig library](http://perldoc.perl.org/Math/Trig.html), plus [POSIX::fmod()](http://perldoc.perl.org/POSIX.html#fmod).
 
 
 To access environment variables you have set, just use `$ENV{variable_name}`, eg `$ENV{my_default_radius}`.
