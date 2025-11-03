@@ -1,6 +1,6 @@
 
 # Indices available in Biodiverse 
-_Generated GMT Fri Nov 25 07:18:43 2022 using build_indices_table.pl, Biodiverse version 4.0._
+_Generated GMT Mon Nov  3 22:45:54 2025 using build_indices_table.pl, Biodiverse version 5.0._
 
 
 This is a listing of the indices available in Biodiverse,
@@ -14,8 +14,8 @@ Most of the headings are self-explanatory.  For the others:
   * *Grouping?* states whether or not the index can be used to define the grouping for a cluster or region grower analysis.  A blank value means it cannot be used for either.
   * The *Minimum number of neighbour sets* dictates whether or not a calculation or index will be run.  If you specify only one neighbour set then all those calculations that require two sets will be dropped from the analysis.  (This is always the case for calculations applied to cluster nodes as there is only one neighbour set, defined by the set of groups linked to the terminal nodes below a cluster node).  Note that many of the calculations lump neighbour sets 1 and 2 together.  See the [SpatialConditions](SpatialConditions.md) page for more details on neighbour sets.
 
-Note that calculations can provide different numbers of indices depending on the nature of the BaseData set used.
-This currently applies to the hierarchically partitioned endemism calculations (both [central](#endemism-central-hierarchical-partition) and [whole](#endemism-whole-hierarchical-partition)) and [hierarchical labels](#hierarchical-labels).
+Note that some calculations can provide different numbers of indices depending on the nature of the BaseData set used.
+This currently applies to the hierarchically partitioned endemism calculations (both [central](#endemism-central-hierarchical-partition) and [whole](#endemism-whole-hierarchical-partition)).
 
 
 **Indices available in Biodiverse:**
@@ -52,6 +52,7 @@ This currently applies to the hierarchically partitioned endemism calculations (
     * [Label counts](#label-counts)
     * [Label counts not in sample](#label-counts-not-in-sample)
     * [Element lists](#element-lists)
+    * [Element arrays](#element-arrays)
     * [Element counts](#element-counts)
     * [Rank relative sample counts per label](#rank-relative-sample-counts-per-label)
     * [Local range lists](#local-range-lists)
@@ -96,6 +97,7 @@ This currently applies to the hierarchically partitioned endemism calculations (
     * [Phylogenetic Endemism single](#phylogenetic-endemism-single)
     * [Corrected weighted phylogenetic endemism](#corrected-weighted-phylogenetic-endemism)
     * [Corrected weighted phylogenetic rarity](#corrected-weighted-phylogenetic-rarity)
+    * [RWiBaLD](#rwibald)
   * [Phylogenetic Indices](#phylogenetic-indices)
     * [Count labels on tree](#count-labels-on-tree)
     * [Labels not on tree](#labels-not-on-tree)
@@ -136,6 +138,7 @@ This currently applies to the hierarchically partitioned endemism calculations (
     * [ACE](#ace)
     * [Chao1](#chao1)
     * [Chao2](#chao2)
+    * [Hurlbert richness estimation](#hurlbert-richness-estimation)
     * [ICE](#ice)
   * [Taxonomic Dissimilarity and Comparison](#taxonomic-dissimilarity-and-comparison)
     * [Beta diversity](#beta-diversity)
@@ -472,7 +475,8 @@ hash values are the property value frequencies.
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 31 | ENDC_CWE | Corrected weighted endemism |   | 1 |  ![= \\frac{ENDC\\_WE}{ENDC\\_RICHNESS}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BENDC%5C_WE%7D%7BENDC%5C_RICHNESS%7D)   |   |
 | 32 | ENDC_RICHNESS | Richness used in ENDC_CWE (same as index RICHNESS_SET1) |   | 1 |   |   |
-| 33 | ENDC_SINGLE | Endemism unweighted by the number of neighbours. Counts each label only once, regardless of how many groups in the neighbourhood it is found in.   Useful if your data have sampling biases and best applied with a small window. |   | 1 |  ![= \\sum_{t \\in T} \\frac {1} {R_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7B1%7D%20%7BR_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  in neighbour set 1, and  ![R_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}R_t)  is the global range of label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the data set (the number of groups it is found in, unless the range is specified at import).  | Slatyer et al. (2007) J. Biogeog https://doi.org/10.1111/j.1365-2699.2006.01647.x |
+| 33 | ENDC_SINGLE | Endemism unweighted by the number of neighbours. Counts each label only once, regardless of how many groups in the neighbourhood it is found in.  
+Useful if your data have sampling biases and best applied with a small window. |   | 1 |  ![= \\sum_{t \\in T} \\frac {1} {R_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7B1%7D%20%7BR_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  in neighbour set 1, and  ![R_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}R_t)  is the global range of label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the data set (the number of groups it is found in, unless the range is specified at import).  | Slatyer et al. (2007) J. Biogeog https://doi.org/10.1111/j.1365-2699.2006.01647.x |
 | 34 | ENDC_WE | Weighted endemism |   | 1 |  ![= \\sum_{t \\in T} \\frac {r_t} {R_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7Br_t%7D%20%7BR_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  in neighbour set 1,  ![r_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}r_t)  is the local range (the number of elements containing label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  within neighbour sets 1 & 2, this is also its value in list ABC2_LABELS_ALL), and  ![R_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}R_t)  is the global range of label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the data set (the number of groups it is found in, unless the range is specified at import).  |   |
 
 
@@ -553,7 +557,8 @@ hash values are the property value frequencies.
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | 47 | ENDW_CWE | Corrected weighted endemism | region grower | 1 |  ![= \\frac{ENDW\\_WE}{ENDW\\_RICHNESS}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BENDW%5C_WE%7D%7BENDW%5C_RICHNESS%7D)   |   |
 | 48 | ENDW_RICHNESS | Richness used in ENDW_CWE (same as index RICHNESS_ALL) | region grower | 1 |   |   |
-| 49 | ENDW_SINGLE | Endemism unweighted by the number of neighbours. Counts each label only once, regardless of how many groups in the neighbourhood it is found in.   Useful if your data have sampling biases and best applied with a small window. | region grower | 1 |  ![= \\sum_{t \\in T} \\frac {1} {R_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7B1%7D%20%7BR_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across neighbour sets 1 & 2, and  ![R_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}R_t)  is the global range of label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the data set (the number of groups it is found in, unless the range is specified at import).  | Slatyer et al. (2007) J. Biogeog https://doi.org/10.1111/j.1365-2699.2006.01647.x |
+| 49 | ENDW_SINGLE | Endemism unweighted by the number of neighbours. Counts each label only once, regardless of how many groups in the neighbourhood it is found in.  
+Useful if your data have sampling biases and best applied with a small window. | region grower | 1 |  ![= \\sum_{t \\in T} \\frac {1} {R_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7B1%7D%20%7BR_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across neighbour sets 1 & 2, and  ![R_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}R_t)  is the global range of label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the data set (the number of groups it is found in, unless the range is specified at import).  | Slatyer et al. (2007) J. Biogeog https://doi.org/10.1111/j.1365-2699.2006.01647.x |
 | 50 | ENDW_WE | Weighted endemism | region grower | 1 |  ![= \\sum_{t \\in T} \\frac {r_t} {R_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7Br_t%7D%20%7BR_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across both neighbour sets,  ![r_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}r_t)  is the local range (the number of elements containing label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  within neighbour sets 1 & 2, this is also its value in list ABC2_LABELS_ALL), and  ![R_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}R_t)  is the global range of label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the data set (the number of groups it is found in, unless the range is specified at import).  |   |
 
 
@@ -631,10 +636,13 @@ The A, B and C scores are the same as in the Label Counts analysis (calc_label_c
 but calculated for each hierarchical level, e.g. for three axes one could have
 A0 as the Family level, A1 for the Family:Genus level,
 and A2 for the Family:Genus:Species level.
-The number of indices generated depends on how many axes are used in the labels.
-In this case there are 2.  Axes are numbered from zero
-as the highest level in the hierarchy, so level 0 is the top level
-of the hierarchy.
+The number of list elements generated depends on how many axes are used in the labels.
+Axes are order from zero as the highest level in the hierarchy,
+so index 0 is the top level of the hierarchy.
+
+Note that this calculation produces lists since version 4.99_002
+so one can no longer use the SUMRAT indices for clustering.
+This can be re-enabled if there is a need.
 
 
 **Subroutine:**   calc_hierarchical_label_ratios
@@ -644,21 +652,36 @@ of the hierarchy.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 63 | HIER_A0 | A score for level 0 |   | 1 |
-| 64 | HIER_A1 | A score for level 1 |   | 1 |
-| 65 | HIER_ARAT1_0 | Ratio of A scores, (HIER_A1 / HIER_A0) |   | 1 |
-| 66 | HIER_ASUM0 | Sum of shared label sample counts, level 0 |   | 1 |
-| 67 | HIER_ASUM1 | Sum of shared label sample counts, level 1 |   | 1 |
-| 68 | HIER_ASUMRAT1_0 | 1 - Ratio of shared label sample counts, (HIER_ASUM1 / HIER_ASUM0) | cluster metric | 1 |
-| 69 | HIER_B0 | B score  for level 0 |   | 1 |
-| 70 | HIER_B1 | B score  for level 1 |   | 1 |
-| 71 | HIER_BRAT1_0 | Ratio of B scores, (HIER_B1 / HIER_B0) |   | 1 |
-| 72 | HIER_C0 | C score for level 0 |   | 1 |
-| 73 | HIER_C1 | C score for level 1 |   | 1 |
-| 74 | HIER_CRAT1_0 | Ratio of C scores, (HIER_C1 / HIER_C0) |   | 1 |
+| 63 | HIER_A | A score for each level |   | 1 |
+| 64 | HIER_ARAT | Ratio of A scores between adjacent levels |   | 1 |
+| 65 | HIER_ASUM | Sum of shared label sample counts |   | 1 |
+| 66 | HIER_ASUMRAT | 1 - Ratio of shared label sample counts between adjacent levels |   | 1 |
+| 67 | HIER_B | B score  for each level |   | 1 |
+| 68 | HIER_BRAT | Ratio of B scores between adjacent levels |   | 1 |
+| 69 | HIER_C | C score for each level |   | 1 |
+| 70 | HIER_CRAT | Ratio of C scores between adjacent levels |   | 1 |
 
 
 ## Lists and Counts ##
+ 
+ 
+
+ 
+### Element arrays ###
+ 
+**Description:**   Arrays of elements used in neighbour sets 1 and 2.
+These form the basis for all the spatial calculations.
+
+**Subroutine:**   calc_element_lists_used_as_arrays
+
+| *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
+| ---- | ---- | ---- | ---- | ---- |
+| 71 | EL_ARRAY_ALL | Array of elements in both neighbour sets |   | 2 |
+| 72 | EL_ARRAY_SET1 | Array of elements in neighbour set 1 |   | 1 |
+| 73 | EL_ARRAY_SET2 | Array of elements in neighbour set 2 |   | 2 |
+
+
+
  
  
 
@@ -672,9 +695,9 @@ of the hierarchy.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 75 | EL_COUNT_ALL | Count of elements in both neighbour sets | region grower | 1 |
-| 76 | EL_COUNT_SET1 | Count of elements in neighbour set 1 |   | 1 |
-| 77 | EL_COUNT_SET2 | Count of elements in neighbour set 2 |   | 2 |
+| 74 | EL_COUNT_ALL | Count of elements in both neighbour sets | region grower | 1 |
+| 75 | EL_COUNT_SET1 | Count of elements in neighbour set 1 |   | 1 |
+| 76 | EL_COUNT_SET2 | Count of elements in neighbour set 2 |   | 2 |
 
 
 
@@ -684,16 +707,16 @@ of the hierarchy.
  
 ### Element lists ###
  
-**Description:**   Lists of elements used in neighbour sets 1 and 2.
-These form the basis for all the spatial calculations.
+**Description:**   [DEPRECATED] Lists of elements used in neighbour sets 1 and 2.
+These form the basis for all the spatial calculations. The return types are inconsistent. New code should use calc_element_lists_used_as_arrays
 
 **Subroutine:**   calc_element_lists_used
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 78 | EL_LIST_ALL | List of elements in both neighour sets |   | 2 |
-| 79 | EL_LIST_SET1 | List of elements in neighbour set 1 |   | 1 |
-| 80 | EL_LIST_SET2 | List of elements in neighbour set 2 |   | 2 |
+| 77 | EL_LIST_ALL | List of elements in both neighour sets |   | 2 |
+| 78 | EL_LIST_SET1 | List of elements in neighbour set 1 |   | 1 |
+| 79 | EL_LIST_SET2 | List of elements in neighbour set 2 |   | 2 |
 
 
 
@@ -710,10 +733,10 @@ These form the basis for the Taxonomic Dissimilarity and Comparison indices.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 81 | ABC_A | Count of labels common to both neighbour sets | region grower | 1 |
-| 82 | ABC_ABC | Total label count across both neighbour sets (same as RICHNESS_ALL) | region grower | 1 |
-| 83 | ABC_B | Count of labels unique to neighbour set 1 | region grower | 1 |
-| 84 | ABC_C | Count of labels unique to neighbour set 2 | region grower | 1 |
+| 80 | ABC_A | Count of labels common to both neighbour sets | region grower | 1 |
+| 81 | ABC_ABC | Total label count across both neighbour sets (same as RICHNESS_ALL) | region grower | 1 |
+| 82 | ABC_B | Count of labels unique to neighbour set 1 | region grower | 1 |
+| 83 | ABC_C | Count of labels unique to neighbour set 2 | region grower | 1 |
 
 
 
@@ -730,7 +753,7 @@ Used in some of the dissimilarity metrics.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 85 | ABC_D | Count of labels not in either neighbour set (D score) | region grower | 1 |
+| 84 | ABC_D | Count of labels not in either neighbour set (D score) | region grower | 1 |
 
 
 
@@ -747,9 +770,9 @@ The local ranges are the number of elements in which each label is found in each
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 86 | ABC2_LABELS_ALL | List of labels in both neighbour sets |   | 2 |
-| 87 | ABC2_LABELS_SET1 | List of labels in neighbour set 1 |   | 1 |
-| 88 | ABC2_LABELS_SET2 | List of labels in neighbour set 2 |   | 2 |
+| 85 | ABC2_LABELS_ALL | List of labels in both neighbour sets |   | 2 |
+| 86 | ABC2_LABELS_SET1 | List of labels in neighbour set 1 |   | 1 |
+| 87 | ABC2_LABELS_SET2 | List of labels in neighbour set 2 |   | 2 |
 
 
 
@@ -765,12 +788,12 @@ The local ranges are the number of elements in which each label is found in each
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 89 | ABC2_MEAN_ALL | Mean label range in both element sets | region grower | 1 |
-| 90 | ABC2_MEAN_SET1 | Mean label range in neighbour set 1 |   | 1 |
-| 91 | ABC2_MEAN_SET2 | Mean label range in neighbour set 2 |   | 2 |
-| 92 | ABC2_SD_ALL | Standard deviation of label ranges in both element sets | region grower | 2 |
-| 93 | ABC2_SD_SET1 | Standard deviation of label ranges in neighbour set 1 |   | 1 |
-| 94 | ABC2_SD_SET2 | Standard deviation of label ranges in neighbour set 2 |   | 2 |
+| 88 | ABC2_MEAN_ALL | Mean label range in both element sets | region grower | 1 |
+| 89 | ABC2_MEAN_SET1 | Mean label range in neighbour set 1 |   | 1 |
+| 90 | ABC2_MEAN_SET2 | Mean label range in neighbour set 2 |   | 2 |
+| 91 | ABC2_SD_ALL | Standard deviation of label ranges in both element sets | region grower | 2 |
+| 92 | ABC2_SD_SET1 | Standard deviation of label ranges in neighbour set 1 |   | 1 |
+| 93 | ABC2_SD_SET2 | Standard deviation of label ranges in neighbour set 2 |   | 2 |
 
 
 
@@ -787,9 +810,9 @@ The local ranges are the number of elements in which each label is found in each
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 95 | EL_COUNT_NONEMPTY_ALL | Count of non-empty elements in both neighbour sets | region grower | 1 |
-| 96 | EL_COUNT_NONEMPTY_SET1 | Count of non-empty elements in neighbour set 1 |   | 1 |
-| 97 | EL_COUNT_NONEMPTY_SET2 | Count of non-empty elements in neighbour set 2 |   | 2 |
+| 94 | EL_COUNT_NONEMPTY_ALL | Count of non-empty elements in both neighbour sets | region grower | 1 |
+| 95 | EL_COUNT_NONEMPTY_SET1 | Count of non-empty elements in neighbour set 1 |   | 1 |
+| 96 | EL_COUNT_NONEMPTY_SET2 | Count of non-empty elements in neighbour set 2 |   | 2 |
 
 
 
@@ -805,7 +828,7 @@ The local ranges are the number of elements in which each label is found in each
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 98 | LABEL_COUNT_RANK_PCT | List of percentile ranks for each label's sample count |   | 1 |
+| 97 | LABEL_COUNT_RANK_PCT | List of percentile ranks for each label's sample count |   | 1 |
 
 
 
@@ -830,9 +853,9 @@ there is no redundancy in the sampling
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 99 | REDUNDANCY_ALL | for both neighbour sets | region grower | 1 |  ![= 1 - \\frac{RICHNESS\\_ALL}{ABC3\\_SUM\\_ALL}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%5Cfrac%7BRICHNESS%5C_ALL%7D%7BABC3%5C_SUM%5C_ALL%7D)   |
-| 100 | REDUNDANCY_SET1 | for neighour set 1 |   | 1 |  ![= 1 - \\frac{RICHNESS\\_SET1}{ABC3\\_SUM\\_SET1}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%5Cfrac%7BRICHNESS%5C_SET1%7D%7BABC3%5C_SUM%5C_SET1%7D)   |
-| 101 | REDUNDANCY_SET2 | for neighour set 2 |   | 2 |  ![= 1 - \\frac{RICHNESS\\_SET2}{ABC3\\_SUM\\_SET2}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%5Cfrac%7BRICHNESS%5C_SET2%7D%7BABC3%5C_SUM%5C_SET2%7D)   |
+| 98 | REDUNDANCY_ALL | for both neighbour sets | region grower | 1 |  ![= 1 - \\frac{RICHNESS\\_ALL}{ABC3\\_SUM\\_ALL}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%5Cfrac%7BRICHNESS%5C_ALL%7D%7BABC3%5C_SUM%5C_ALL%7D)   |
+| 99 | REDUNDANCY_SET1 | for neighour set 1 |   | 1 |  ![= 1 - \\frac{RICHNESS\\_SET1}{ABC3\\_SUM\\_SET1}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%5Cfrac%7BRICHNESS%5C_SET1%7D%7BABC3%5C_SUM%5C_SET1%7D)   |
+| 100 | REDUNDANCY_SET2 | for neighour set 2 |   | 2 |  ![= 1 - \\frac{RICHNESS\\_SET2}{ABC3\\_SUM\\_SET2}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%5Cfrac%7BRICHNESS%5C_SET2%7D%7BABC3%5C_SUM%5C_SET2%7D)   |
 
 
 
@@ -848,9 +871,9 @@ there is no redundancy in the sampling
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 102 | RICHNESS_ALL | for both sets of neighbours | region grower | 1 |
-| 103 | RICHNESS_SET1 | for neighbour set 1 |   | 1 |
-| 104 | RICHNESS_SET2 | for neighbour set 2 |   | 2 |
+| 101 | RICHNESS_ALL | for both sets of neighbours | region grower | 1 |
+| 102 | RICHNESS_SET1 | for neighbour set 1 |   | 1 |
+| 103 | RICHNESS_SET2 | for neighbour set 2 |   | 2 |
 
 
 
@@ -867,9 +890,9 @@ These form the basis of the sample indices.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 105 | ABC3_LABELS_ALL | List of labels in both neighbour sets with their sample counts as the values. |   | 2 |
-| 106 | ABC3_LABELS_SET1 | List of labels in neighbour set 1. Values are the sample counts.   |   | 1 |
-| 107 | ABC3_LABELS_SET2 | List of labels in neighbour set 2. Values are the sample counts. |   | 2 |
+| 104 | ABC3_LABELS_ALL | List of labels in both neighbour sets with their sample counts as the values. |   | 2 |
+| 105 | ABC3_LABELS_SET1 | List of labels in neighbour set 1. Values are the sample counts.   |   | 1 |
+| 106 | ABC3_LABELS_SET2 | List of labels in neighbour set 2. Values are the sample counts. |   | 2 |
 
 
 
@@ -886,9 +909,9 @@ These form the basis of the sample indices.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 108 | ABC3_QUANTILES_ALL | List of quantiles for both neighbour sets |   | 2 |
-| 109 | ABC3_QUANTILES_SET1 | List of quantiles for neighbour set 1 |   | 1 |
-| 110 | ABC3_QUANTILES_SET2 | List of quantiles for neighbour set 2 |   | 2 |
+| 107 | ABC3_QUANTILES_ALL | List of quantiles for both neighbour sets |   | 2 |
+| 108 | ABC3_QUANTILES_SET1 | List of quantiles for neighbour set 1 |   | 1 |
+| 109 | ABC3_QUANTILES_SET2 | List of quantiles for neighbour set 2 |   | 2 |
 
 
 
@@ -905,15 +928,15 @@ These form the basis of the sample indices.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 111 | ABC3_MEAN_ALL | Mean of label sample counts across both element sets. | region grower | 2 |
-| 112 | ABC3_MEAN_SET1 | Mean of label sample counts in neighbour set1. |   | 1 |
-| 113 | ABC3_MEAN_SET2 | Mean of label sample counts in neighbour set 2. |   | 2 |
-| 114 | ABC3_SD_ALL | Standard deviation of label sample counts in both element sets. | region grower | 2 |
-| 115 | ABC3_SD_SET1 | Standard deviation of sample counts in neighbour set 1. |   | 1 |
-| 116 | ABC3_SD_SET2 | Standard deviation of label sample counts in neighbour set 2. |   | 2 |
-| 117 | ABC3_SUM_ALL | Sum of the label sample counts across both neighbour sets. | region grower | 2 |
-| 118 | ABC3_SUM_SET1 | Sum of the label sample counts across both neighbour sets. |   | 1 |
-| 119 | ABC3_SUM_SET2 | Sum of the label sample counts in neighbour set2. |   | 2 |
+| 110 | ABC3_MEAN_ALL | Mean of label sample counts across both element sets. | region grower | 2 |
+| 111 | ABC3_MEAN_SET1 | Mean of label sample counts in neighbour set1. |   | 1 |
+| 112 | ABC3_MEAN_SET2 | Mean of label sample counts in neighbour set 2. |   | 2 |
+| 113 | ABC3_SD_ALL | Standard deviation of label sample counts in both element sets. | region grower | 2 |
+| 114 | ABC3_SD_SET1 | Standard deviation of sample counts in neighbour set 1. |   | 1 |
+| 115 | ABC3_SD_SET2 | Standard deviation of label sample counts in neighbour set 2. |   | 2 |
+| 116 | ABC3_SUM_ALL | Sum of the label sample counts across both neighbour sets. | region grower | 2 |
+| 117 | ABC3_SUM_SET1 | Sum of the label sample counts across both neighbour sets. |   | 1 |
+| 118 | ABC3_SUM_SET2 | Sum of the label sample counts in neighbour set2. |   | 2 |
 
 
 ## Matrix ##
@@ -929,11 +952,15 @@ These form the basis of the sample indices.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 120 | MXD_COUNT | Count of comparisons used. | region grower | 1 |
-| 121 | MXD_LIST1 | List of the labels used from neighbour set 1 (those in the matrix). The list values are the number of times each label was used in the calculations. This will always be 1 for labels in neighbour set 1. |   | 1 |
-| 122 | MXD_LIST2 | List of the labels used from neighbour set 2 (those in the matrix). The list values are the number of times each label was used in the calculations. This will equal the number of labels used from neighbour set 1. |   | 1 |
-| 123 | MXD_MEAN | Mean dissimilarity of labels in set 1 to those in set 2. | cluster metric | 1 |
-| 124 | MXD_VARIANCE | Variance of the dissimilarity values, set 1 vs set 2. | cluster metric | 1 |
+| 119 | MXD_COUNT | Count of comparisons used. | region grower | 1 |
+| 120 | MXD_LIST1 | List of the labels used from neighbour set 1 (those in the matrix).
+The list values are the number of times each label was used in the calculations.
+This will always be 1 for labels in neighbour set 1. |   | 1 |
+| 121 | MXD_LIST2 | List of the labels used from neighbour set 2 (those in the matrix).
+The list values are the number of times each label was used in the calculations.
+This will equal the number of labels used from neighbour set 1. |   | 1 |
+| 122 | MXD_MEAN | Mean dissimilarity of labels in set 1 to those in set 2. | cluster metric | 1 |
+| 123 | MXD_VARIANCE | Variance of the dissimilarity values, set 1 vs set 2. | cluster metric | 1 |
 
 
 
@@ -950,21 +977,21 @@ Labels not in the matrix are ignored.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 125 | MX_KURT | Kurtosis | region grower | 1 |
-| 126 | MX_LABELS | List of the matrix labels in the neighbour sets |   | 1 |
-| 127 | MX_MAXVALUE | Maximum value | region grower | 1 |
-| 128 | MX_MEAN | Mean | region grower | 1 |
-| 129 | MX_MEDIAN | Median | region grower | 1 |
-| 130 | MX_MINVALUE | Minimum value | region grower | 1 |
-| 131 | MX_N | Number of samples (matrix elements, not labels) | region grower | 1 |
-| 132 | MX_PCT05 | 5th percentile value | region grower | 1 |
-| 133 | MX_PCT25 | First quartile (25th percentile) | region grower | 1 |
-| 134 | MX_PCT75 | Third quartile (75th percentile) | region grower | 1 |
-| 135 | MX_PCT95 | 95th percentile value | region grower | 1 |
-| 136 | MX_RANGE | Range (max-min) | region grower | 1 |
-| 137 | MX_SD | Standard deviation | region grower | 1 |
-| 138 | MX_SKEW | Skewness | region grower | 1 |
-| 139 | MX_VALUES | List of the matrix values |   | 1 |
+| 124 | MX_KURT | Kurtosis | region grower | 1 |
+| 125 | MX_LABELS | List of the matrix labels in the neighbour sets |   | 1 |
+| 126 | MX_MAXVALUE | Maximum value | region grower | 1 |
+| 127 | MX_MEAN | Mean | region grower | 1 |
+| 128 | MX_MEDIAN | Median | region grower | 1 |
+| 129 | MX_MINVALUE | Minimum value | region grower | 1 |
+| 130 | MX_N | Number of samples (matrix elements, not labels) | region grower | 1 |
+| 131 | MX_PCT05 | 5th percentile value | region grower | 1 |
+| 132 | MX_PCT25 | First quartile (25th percentile) | region grower | 1 |
+| 133 | MX_PCT75 | Third quartile (75th percentile) | region grower | 1 |
+| 134 | MX_PCT95 | 95th percentile value | region grower | 1 |
+| 135 | MX_RANGE | Range (max-min) | region grower | 1 |
+| 136 | MX_SD | Standard deviation | region grower | 1 |
+| 137 | MX_SKEW | Skewness | region grower | 1 |
+| 138 | MX_VALUES | List of the matrix values |   | 1 |
 
 
 
@@ -984,9 +1011,9 @@ BaseData labels not in the matrix are ignored
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 140 | MX_RAO_QE | Matrix weighted quadratic entropy | region grower | 1 |
-| 141 | MX_RAO_TLABELS | List of labels and values used in the MX_RAO_QE calculations |   | 1 |
-| 142 | MX_RAO_TN | Count of comparisons used to calculate MX_RAO_QE | region grower | 1 |
+| 139 | MX_RAO_QE | Matrix weighted quadratic entropy | region grower | 1 |
+| 140 | MX_RAO_TLABELS | List of labels and values used in the MX_RAO_QE calculations |   | 1 |
+| 141 | MX_RAO_TN | Count of comparisons used to calculate MX_RAO_QE | region grower | 1 |
 
 
 ## Numeric Labels ##
@@ -1003,7 +1030,7 @@ For the hash form, use the ABC3_LABELS_ALL index from the 'Sample count lists' c
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 143 | NUM_DATA_ARRAY | Numeric label data in array form.  Multiple occurrences are repeated based on their sample counts. |   | 1 |
+| 142 | NUM_DATA_ARRAY | Numeric label data in array form.  Multiple occurrences are repeated based on their sample counts. |   | 1 |
 
 
 
@@ -1019,9 +1046,9 @@ For the hash form, use the ABC3_LABELS_ALL index from the 'Sample count lists' c
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 144 | NUMD_ABSMEAN | Mean absolute dissimilarity of labels in set 1 to those in set 2. | cluster metric | 1 |  ![= \\frac{\\sum_{l_{1i} \\in L_1} \\sum_{l_{2j} \\in L_2} abs (l_{1i} - l_{2j})(w_{1i} \\times w_{2j})}{n_1 \\times n_2}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7B%5Csum_%7Bl_%7B1i%7D%20%5Cin%20L_1%7D%20%5Csum_%7Bl_%7B2j%7D%20%5Cin%20L_2%7D%20abs%20%28l_%7B1i%7D%20-%20l_%7B2j%7D%29%28w_%7B1i%7D%20%5Ctimes%20w_%7B2j%7D%29%7D%7Bn_1%20%5Ctimes%20n_2%7D) where ![L1](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L1)  and  ![L2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L2)  are the labels in neighbour sets 1 and 2 respectively, and  ![n1](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}n1)  and  ![n2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}n2)  are the sample counts in neighbour sets 1 and 2  |
-| 145 | NUMD_COUNT | Count of comparisons used. | region grower | 1 |  ![= n1 * n2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dn1%20%2A%20n2) where values are as for  ![NUMD\\_ABSMEAN](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NUMD%5C_ABSMEAN)   |
-| 146 | NUMD_VARIANCE | Variance of the dissimilarity values (mean squared deviation), set 1 vs set 2. | cluster metric | 1 |  ![= \\frac{\\sum_{l_{1i} \\in L_1} \\sum_{l_{2j} \\in L_2} (l_{1i} - l_{2j})^2(w_{1i} \\times w_{2j})}{n_1 \\times n_2}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7B%5Csum_%7Bl_%7B1i%7D%20%5Cin%20L_1%7D%20%5Csum_%7Bl_%7B2j%7D%20%5Cin%20L_2%7D%20%28l_%7B1i%7D%20-%20l_%7B2j%7D%29%5E2%28w_%7B1i%7D%20%5Ctimes%20w_%7B2j%7D%29%7D%7Bn_1%20%5Ctimes%20n_2%7D) where values are as for  ![NUMD\\_ABSMEAN](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NUMD%5C_ABSMEAN)   |
+| 143 | NUMD_ABSMEAN | Mean absolute dissimilarity of labels in set 1 to those in set 2. | cluster metric | 1 |  ![= \\frac{\\sum_{l_{1i} \\in L_1} \\sum_{l_{2j} \\in L_2} abs (l_{1i} - l_{2j})(w_{1i} \\times w_{2j})}{n_1 \\times n_2}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7B%5Csum_%7Bl_%7B1i%7D%20%5Cin%20L_1%7D%20%5Csum_%7Bl_%7B2j%7D%20%5Cin%20L_2%7D%20abs%20%28l_%7B1i%7D%20-%20l_%7B2j%7D%29%28w_%7B1i%7D%20%5Ctimes%20w_%7B2j%7D%29%7D%7Bn_1%20%5Ctimes%20n_2%7D) where ![L1](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L1)  and  ![L2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L2)  are the labels in neighbour sets 1 and 2 respectively, and  ![n1](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}n1)  and  ![n2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}n2)  are the sample counts in neighbour sets 1 and 2  |
+| 144 | NUMD_COUNT | Count of comparisons used. | region grower | 1 |  ![= n1 * n2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dn1%20%2A%20n2) where values are as for  ![NUMD\\_ABSMEAN](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NUMD%5C_ABSMEAN)   |
+| 145 | NUMD_VARIANCE | Variance of the dissimilarity values (mean squared deviation), set 1 vs set 2. | cluster metric | 1 |  ![= \\frac{\\sum_{l_{1i} \\in L_1} \\sum_{l_{2j} \\in L_2} (l_{1i} - l_{2j})^2(w_{1i} \\times w_{2j})}{n_1 \\times n_2}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7B%5Csum_%7Bl_%7B1i%7D%20%5Cin%20L_1%7D%20%5Csum_%7Bl_%7B2j%7D%20%5Cin%20L_2%7D%20%28l_%7B1i%7D%20-%20l_%7B2j%7D%29%5E2%28w_%7B1i%7D%20%5Ctimes%20w_%7B2j%7D%29%7D%7Bn_1%20%5Ctimes%20n_2%7D) where values are as for  ![NUMD\\_ABSMEAN](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NUMD%5C_ABSMEAN)   |
 
 
 
@@ -1038,8 +1065,8 @@ For the hash form, use the ABC3_LABELS_ALL index from the 'Sample count lists' c
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 147 | NUM_GMEAN | Geometric mean | region grower | 1 |
-| 148 | NUM_HMEAN | Harmonic mean | region grower | 1 |
+| 146 | NUM_GMEAN | Geometric mean | region grower | 1 |
+| 147 | NUM_HMEAN | Harmonic mean | region grower | 1 |
 
 
 
@@ -1057,25 +1084,25 @@ Weights by samples so multiple occurrences are accounted for.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 149 | NUM_Q005 | 5th percentile | region grower | 1 |
-| 150 | NUM_Q010 | 10th percentile | region grower | 1 |
-| 151 | NUM_Q015 | 15th percentile | region grower | 1 |
-| 152 | NUM_Q020 | 20th percentile | region grower | 1 |
-| 153 | NUM_Q025 | 25th percentile | region grower | 1 |
-| 154 | NUM_Q030 | 30th percentile | region grower | 1 |
-| 155 | NUM_Q035 | 35th percentile | region grower | 1 |
-| 156 | NUM_Q040 | 40th percentile | region grower | 1 |
-| 157 | NUM_Q045 | 45th percentile | region grower | 1 |
-| 158 | NUM_Q050 | 50th percentile | region grower | 1 |
-| 159 | NUM_Q055 | 55th percentile | region grower | 1 |
-| 160 | NUM_Q060 | 60th percentile | region grower | 1 |
-| 161 | NUM_Q065 | 65th percentile | region grower | 1 |
-| 162 | NUM_Q070 | 70th percentile | region grower | 1 |
-| 163 | NUM_Q075 | 75th percentile | region grower | 1 |
-| 164 | NUM_Q080 | 80th percentile | region grower | 1 |
-| 165 | NUM_Q085 | 85th percentile | region grower | 1 |
-| 166 | NUM_Q090 | 90th percentile | region grower | 1 |
-| 167 | NUM_Q095 | 95th percentile | region grower | 1 |
+| 148 | NUM_Q005 | 5th percentile | region grower | 1 |
+| 149 | NUM_Q010 | 10th percentile | region grower | 1 |
+| 150 | NUM_Q015 | 15th percentile | region grower | 1 |
+| 151 | NUM_Q020 | 20th percentile | region grower | 1 |
+| 152 | NUM_Q025 | 25th percentile | region grower | 1 |
+| 153 | NUM_Q030 | 30th percentile | region grower | 1 |
+| 154 | NUM_Q035 | 35th percentile | region grower | 1 |
+| 155 | NUM_Q040 | 40th percentile | region grower | 1 |
+| 156 | NUM_Q045 | 45th percentile | region grower | 1 |
+| 157 | NUM_Q050 | 50th percentile | region grower | 1 |
+| 158 | NUM_Q055 | 55th percentile | region grower | 1 |
+| 159 | NUM_Q060 | 60th percentile | region grower | 1 |
+| 160 | NUM_Q065 | 65th percentile | region grower | 1 |
+| 161 | NUM_Q070 | 70th percentile | region grower | 1 |
+| 162 | NUM_Q075 | 75th percentile | region grower | 1 |
+| 163 | NUM_Q080 | 80th percentile | region grower | 1 |
+| 164 | NUM_Q085 | 85th percentile | region grower | 1 |
+| 165 | NUM_Q090 | 90th percentile | region grower | 1 |
+| 166 | NUM_Q095 | 95th percentile | region grower | 1 |
 
 
 
@@ -1093,15 +1120,15 @@ Weights by samples so multiple occurrences are accounted for.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 168 | NUM_CV | Coefficient of variation (NUM_SD / NUM_MEAN) | region grower | 1 |
-| 169 | NUM_KURT | Kurtosis | region grower | 1 |
-| 170 | NUM_MAX | Maximum value (100th quantile) | region grower | 1 |
-| 171 | NUM_MEAN | Mean | region grower | 1 |
-| 172 | NUM_MIN | Minimum value (zero quantile) | region grower | 1 |
-| 173 | NUM_N | Number of samples | region grower | 1 |
-| 174 | NUM_RANGE | Range (max - min) | region grower | 1 |
-| 175 | NUM_SD | Standard deviation | region grower | 1 |
-| 176 | NUM_SKEW | Skewness | region grower | 1 |
+| 167 | NUM_CV | Coefficient of variation (NUM_SD / NUM_MEAN) | region grower | 1 |
+| 168 | NUM_KURT | Kurtosis | region grower | 1 |
+| 169 | NUM_MAX | Maximum value (100th quantile) | region grower | 1 |
+| 170 | NUM_MEAN | Mean | region grower | 1 |
+| 171 | NUM_MIN | Minimum value (zero quantile) | region grower | 1 |
+| 172 | NUM_N | Number of samples | region grower | 1 |
+| 173 | NUM_RANGE | Range (max - min) | region grower | 1 |
+| 174 | NUM_SD | Standard deviation | region grower | 1 |
+| 175 | NUM_SKEW | Skewness | region grower | 1 |
 
 
 
@@ -1120,7 +1147,7 @@ Weights by samples so multiple occurrences are accounted for.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 177 | NUM_GISTAR | List of Gi* scores | region grower | 1 |
+| 176 | NUM_GISTAR | List of Gi* scores | region grower | 1 |
 
 
 ## PhyloCom Indices ##
@@ -1148,11 +1175,11 @@ completely different.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 178 | PHYLO_NRI_NTI_SAMPLE_N | Number of random resamples used | region grower | 1 |   |
-| 179 | PHYLO_NRI_SAMPLE_MEAN | Expected mean of pair-wise distances | region grower | 1 |   |
-| 180 | PHYLO_NRI_SAMPLE_SD | Expected standard deviation of pair-wise distances | region grower | 1 |   |
-| 181 | PHYLO_NTI_SAMPLE_MEAN | Expected mean of nearest taxon distances | region grower | 1 |   |
-| 182 | PHYLO_NTI_SAMPLE_SD | Expected standard deviation of nearest taxon distances | region grower | 1 |   |
+| 177 | PHYLO_NRI_NTI_SAMPLE_N | Number of random resamples used | region grower | 1 |   |
+| 178 | PHYLO_NRI_SAMPLE_MEAN | Expected mean of pair-wise distances | region grower | 1 |   |
+| 179 | PHYLO_NRI_SAMPLE_SD | Expected standard deviation of pair-wise distances | region grower | 1 |   |
+| 180 | PHYLO_NTI_SAMPLE_MEAN | Expected mean of nearest taxon distances | region grower | 1 |   |
+| 181 | PHYLO_NTI_SAMPLE_SD | Expected standard deviation of nearest taxon distances | region grower | 1 |   |
 
 
 
@@ -1172,8 +1199,8 @@ so values >0 have longer branches than expected.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 183 | PHYLO_NRI3 | Net Relatedness Index, abundance weighted | region grower | 1 |   |
-| 184 | PHYLO_NTI3 | Nearest Taxon Index, abundance weighted | region grower | 1 |   |
+| 182 | PHYLO_NRI3 | Net Relatedness Index, abundance weighted | region grower | 1 |   |
+| 183 | PHYLO_NTI3 | Nearest Taxon Index, abundance weighted | region grower | 1 |   |
 
 
 
@@ -1193,8 +1220,8 @@ so values >0 have longer branches than expected.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 185 | PHYLO_NRI2 | Net Relatedness Index, local range weighted | region grower | 1 |   |
-| 186 | PHYLO_NTI2 | Nearest Taxon Index, local range weighted | region grower | 1 |   |
+| 184 | PHYLO_NRI2 | Net Relatedness Index, local range weighted | region grower | 1 |   |
+| 185 | PHYLO_NTI2 | Nearest Taxon Index, local range weighted | region grower | 1 |   |
 
 
 
@@ -1214,8 +1241,8 @@ so values >0 have longer branches than expected.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 187 | PHYLO_NRI1 | Net Relatedness Index, unweighted | region grower | 1 |  ![NRI = \\frac{MPD_{obs} - mean(MPD_{rand})}{sd(MPD_{rand})}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NRI%20%3D%20%5Cfrac%7BMPD_%7Bobs%7D%20-%20mean%28MPD_%7Brand%7D%29%7D%7Bsd%28MPD_%7Brand%7D%29%7D)   |
-| 188 | PHYLO_NTI1 | Nearest Taxon Index, unweighted | region grower | 1 |  ![NTI = \\frac{MNTD_{obs} - mean(MNTD_{rand})}{sd(MNTD_{rand})}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NTI%20%3D%20%5Cfrac%7BMNTD_%7Bobs%7D%20-%20mean%28MNTD_%7Brand%7D%29%7D%7Bsd%28MNTD_%7Brand%7D%29%7D)   |
+| 186 | PHYLO_NRI1 | Net Relatedness Index, unweighted | region grower | 1 |  ![NRI = \\frac{MPD_{obs} - mean(MPD_{rand})}{sd(MPD_{rand})}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NRI%20%3D%20%5Cfrac%7BMPD_%7Bobs%7D%20-%20mean%28MPD_%7Brand%7D%29%7D%7Bsd%28MPD_%7Brand%7D%29%7D)   |
+| 187 | PHYLO_NTI1 | Nearest Taxon Index, unweighted | region grower | 1 |  ![NTI = \\frac{MNTD_{obs} - mean(MNTD_{rand})}{sd(MNTD_{rand})}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}NTI%20%3D%20%5Cfrac%7BMNTD_%7Bobs%7D%20-%20mean%28MNTD_%7Brand%7D%29%7D%7Bsd%28MNTD_%7Brand%7D%29%7D)   |
 
 
 
@@ -1234,9 +1261,9 @@ so values >0 have longer branches than expected.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 189 | PHYLO_NET_VPD_SAMPLE_MEAN | Expected mean of pair-wise variance (VPD) | region grower | 1 |   |
-| 190 | PHYLO_NET_VPD_SAMPLE_N | Number of random resamples used to calculate expected pair-wise variance scores(will equal PHYLO_NRI_NTI_SAMPLE_N for non-ultrametric trees) | region grower | 1 |   |
-| 191 | PHYLO_NET_VPD_SAMPLE_SD | Expected standard deviation of pair-wise variance (VPD) | region grower | 1 |   |
+| 188 | PHYLO_NET_VPD_SAMPLE_MEAN | Expected mean of pair-wise variance (VPD) | region grower | 1 |   |
+| 189 | PHYLO_NET_VPD_SAMPLE_N | Number of random resamples used to calculate expected pair-wise variance scores(will equal PHYLO_NRI_NTI_SAMPLE_N for non-ultrametric trees) | region grower | 1 |   |
+| 190 | PHYLO_NET_VPD_SAMPLE_SD | Expected standard deviation of pair-wise variance (VPD) | region grower | 1 |   |
 
 
 
@@ -1252,7 +1279,7 @@ so values >0 have longer branches than expected.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 192 | PHYLO_NET_VPD | Net variance of pair-wise phylogenetic distances, unweighted | region grower | 1 |
+| 191 | PHYLO_NET_VPD | Net variance of pair-wise phylogenetic distances, unweighted | region grower | 1 |
 
 
 
@@ -1272,18 +1299,19 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 193 | PMPD3_MAX | Maximum of pairwise phylogenetic distances | region grower | 1 |   |
-| 194 | PMPD3_MEAN | Mean of pairwise phylogenetic distances | region grower | 1 |  ![MPD = \\frac {\\sum_{t_i = 1}^{n_t-1} \\sum_{t_j = 1}^{n_t} d_{t_i \\leftrightarrow t_j}}{(n_t-1)^2}, i \\neq j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}MPD%20%3D%20%5Cfrac%20%7B%5Csum_%7Bt_i%20%3D%201%7D%5E%7Bn_t-1%7D%20%5Csum_%7Bt_j%20%3D%201%7D%5E%7Bn_t%7D%20d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%7B%28n_t-1%29%5E2%7D%2C%20i%20%5Cneq%20j) where  ![d_{t_i \\leftrightarrow t_j} = \\sum_{b \\in B_{t_i \\leftrightarrow t_j}} L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%20%3D%20%5Csum_%7Bb%20%5Cin%20B_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%20L_b) is the sum of the branch lengths along the path connecting  ![t_i](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_i) and ![t_j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_j) such that  ![L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_b) is the length of each branch in the set of branches ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)   |
-| 195 | PMPD3_MIN | Minimum of pairwise phylogenetic distances | region grower | 1 |   |
-| 196 | PMPD3_N | Count of pairwise phylogenetic distances | region grower | 1 |   |
-| 197 | PMPD3_RMSD | Root mean squared pairwise phylogenetic distances | region grower | 1 |   |
-| 198 | PMPD3_VARIANCE | Variance of pairwise phylogenetic distances, similar to Clarke and Warwick (2001; http://dx.doi.org/10.3354/meps216265) but uses tip-to-tip distances instead of tip to most recent common ancestor. | region grower | 1 |   |
-| 199 | PNTD3_MAX | Maximum of nearest taxon distances | region grower | 1 |   |
-| 200 | PNTD3_MEAN | Mean of nearest taxon distances | region grower | 1 |   |
-| 201 | PNTD3_MIN | Minimum of nearest taxon distances | region grower | 1 |   |
-| 202 | PNTD3_N | Count of nearest taxon distances | region grower | 1 |   |
-| 203 | PNTD3_RMSD | Root mean squared nearest taxon distances | region grower | 1 |   |
-| 204 | PNTD3_VARIANCE | Variance of nearest taxon distances | region grower | 1 |   |
+| 192 | PMPD3_MAX | Maximum of pairwise phylogenetic distances | region grower | 1 |   |
+| 193 | PMPD3_MEAN | Mean of pairwise phylogenetic distances | region grower | 1 |  ![MPD = \\frac {\\sum_{t_i = 1}^{n_t-1} \\sum_{t_j = 1}^{n_t} d_{t_i \\leftrightarrow t_j}}{(n_t-1)^2}, i \\neq j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}MPD%20%3D%20%5Cfrac%20%7B%5Csum_%7Bt_i%20%3D%201%7D%5E%7Bn_t-1%7D%20%5Csum_%7Bt_j%20%3D%201%7D%5E%7Bn_t%7D%20d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%7B%28n_t-1%29%5E2%7D%2C%20i%20%5Cneq%20j) where  ![d_{t_i \\leftrightarrow t_j} = \\sum_{b \\in B_{t_i \\leftrightarrow t_j}} L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%20%3D%20%5Csum_%7Bb%20%5Cin%20B_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%20L_b) is the sum of the branch lengths along the path connecting  ![t_i](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_i) and ![t_j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_j) such that  ![L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_b) is the length of each branch in the set of branches ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)   |
+| 194 | PMPD3_MIN | Minimum of pairwise phylogenetic distances | region grower | 1 |   |
+| 195 | PMPD3_N | Count of pairwise phylogenetic distances | region grower | 1 |   |
+| 196 | PMPD3_RMSD | Root mean squared pairwise phylogenetic distances | region grower | 1 |   |
+| 197 | PMPD3_VARIANCE | Variance of pairwise phylogenetic distances,
+similar to Clarke and Warwick (2001; http://dx.doi.org/10.3354/meps216265) but uses tip-to-tip distances instead of tip to most recent common ancestor. | region grower | 1 |   |
+| 198 | PNTD3_MAX | Maximum of nearest taxon distances | region grower | 1 |   |
+| 199 | PNTD3_MEAN | Mean of nearest taxon distances | region grower | 1 |   |
+| 200 | PNTD3_MIN | Minimum of nearest taxon distances | region grower | 1 |   |
+| 201 | PNTD3_N | Count of nearest taxon distances | region grower | 1 |   |
+| 202 | PNTD3_RMSD | Root mean squared nearest taxon distances | region grower | 1 |   |
+| 203 | PNTD3_VARIANCE | Variance of nearest taxon distances | region grower | 1 |   |
 
 
 
@@ -1303,18 +1331,19 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 205 | PMPD2_MAX | Maximum of pairwise phylogenetic distances | region grower | 1 |   |
-| 206 | PMPD2_MEAN | Mean of pairwise phylogenetic distances | region grower | 1 |  ![MPD = \\frac {\\sum_{t_i = 1}^{n_t-1} \\sum_{t_j = 1}^{n_t} d_{t_i \\leftrightarrow t_j}}{(n_t-1)^2}, i \\neq j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}MPD%20%3D%20%5Cfrac%20%7B%5Csum_%7Bt_i%20%3D%201%7D%5E%7Bn_t-1%7D%20%5Csum_%7Bt_j%20%3D%201%7D%5E%7Bn_t%7D%20d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%7B%28n_t-1%29%5E2%7D%2C%20i%20%5Cneq%20j) where  ![d_{t_i \\leftrightarrow t_j} = \\sum_{b \\in B_{t_i \\leftrightarrow t_j}} L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%20%3D%20%5Csum_%7Bb%20%5Cin%20B_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%20L_b) is the sum of the branch lengths along the path connecting  ![t_i](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_i) and ![t_j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_j) such that  ![L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_b) is the length of each branch in the set of branches ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)   |
-| 207 | PMPD2_MIN | Minimum of pairwise phylogenetic distances | region grower | 1 |   |
-| 208 | PMPD2_N | Count of pairwise phylogenetic distances | region grower | 1 |   |
-| 209 | PMPD2_RMSD | Root mean squared pairwise phylogenetic distances | region grower | 1 |   |
-| 210 | PMPD2_VARIANCE | Variance of pairwise phylogenetic distances, similar to Clarke and Warwick (2001; http://dx.doi.org/10.3354/meps216265) but uses tip-to-tip distances instead of tip to most recent common ancestor. | region grower | 1 |   |
-| 211 | PNTD2_MAX | Maximum of nearest taxon distances | region grower | 1 |   |
-| 212 | PNTD2_MEAN | Mean of nearest taxon distances | region grower | 1 |   |
-| 213 | PNTD2_MIN | Minimum of nearest taxon distances | region grower | 1 |   |
-| 214 | PNTD2_N | Count of nearest taxon distances | region grower | 1 |   |
-| 215 | PNTD2_RMSD | Root mean squared nearest taxon distances | region grower | 1 |   |
-| 216 | PNTD2_VARIANCE | Variance of nearest taxon distances | region grower | 1 |   |
+| 204 | PMPD2_MAX | Maximum of pairwise phylogenetic distances | region grower | 1 |   |
+| 205 | PMPD2_MEAN | Mean of pairwise phylogenetic distances | region grower | 1 |  ![MPD = \\frac {\\sum_{t_i = 1}^{n_t-1} \\sum_{t_j = 1}^{n_t} d_{t_i \\leftrightarrow t_j}}{(n_t-1)^2}, i \\neq j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}MPD%20%3D%20%5Cfrac%20%7B%5Csum_%7Bt_i%20%3D%201%7D%5E%7Bn_t-1%7D%20%5Csum_%7Bt_j%20%3D%201%7D%5E%7Bn_t%7D%20d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%7B%28n_t-1%29%5E2%7D%2C%20i%20%5Cneq%20j) where  ![d_{t_i \\leftrightarrow t_j} = \\sum_{b \\in B_{t_i \\leftrightarrow t_j}} L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%20%3D%20%5Csum_%7Bb%20%5Cin%20B_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%20L_b) is the sum of the branch lengths along the path connecting  ![t_i](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_i) and ![t_j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_j) such that  ![L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_b) is the length of each branch in the set of branches ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)   |
+| 206 | PMPD2_MIN | Minimum of pairwise phylogenetic distances | region grower | 1 |   |
+| 207 | PMPD2_N | Count of pairwise phylogenetic distances | region grower | 1 |   |
+| 208 | PMPD2_RMSD | Root mean squared pairwise phylogenetic distances | region grower | 1 |   |
+| 209 | PMPD2_VARIANCE | Variance of pairwise phylogenetic distances,
+similar to Clarke and Warwick (2001; http://dx.doi.org/10.3354/meps216265) but uses tip-to-tip distances instead of tip to most recent common ancestor. | region grower | 1 |   |
+| 210 | PNTD2_MAX | Maximum of nearest taxon distances | region grower | 1 |   |
+| 211 | PNTD2_MEAN | Mean of nearest taxon distances | region grower | 1 |   |
+| 212 | PNTD2_MIN | Minimum of nearest taxon distances | region grower | 1 |   |
+| 213 | PNTD2_N | Count of nearest taxon distances | region grower | 1 |   |
+| 214 | PNTD2_RMSD | Root mean squared nearest taxon distances | region grower | 1 |   |
+| 215 | PNTD2_VARIANCE | Variance of nearest taxon distances | region grower | 1 |   |
 
 
 
@@ -1334,18 +1363,19 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 217 | PMPD1_MAX | Maximum of pairwise phylogenetic distances | region grower | 1 |   |
-| 218 | PMPD1_MEAN | Mean of pairwise phylogenetic distances | region grower | 1 |  ![MPD = \\frac {\\sum_{t_i = 1}^{n_t-1} \\sum_{t_j = 1}^{n_t} d_{t_i \\leftrightarrow t_j}}{(n_t-1)^2}, i \\neq j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}MPD%20%3D%20%5Cfrac%20%7B%5Csum_%7Bt_i%20%3D%201%7D%5E%7Bn_t-1%7D%20%5Csum_%7Bt_j%20%3D%201%7D%5E%7Bn_t%7D%20d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%7B%28n_t-1%29%5E2%7D%2C%20i%20%5Cneq%20j) where  ![d_{t_i \\leftrightarrow t_j} = \\sum_{b \\in B_{t_i \\leftrightarrow t_j}} L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%20%3D%20%5Csum_%7Bb%20%5Cin%20B_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%20L_b) is the sum of the branch lengths along the path connecting  ![t_i](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_i) and ![t_j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_j) such that  ![L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_b) is the length of each branch in the set of branches ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)   |
-| 219 | PMPD1_MIN | Minimum of pairwise phylogenetic distances | region grower | 1 |   |
-| 220 | PMPD1_N | Count of pairwise phylogenetic distances | region grower | 1 |   |
-| 221 | PMPD1_RMSD | Root mean squared pairwise phylogenetic distances | region grower | 1 |   |
-| 222 | PMPD1_VARIANCE | Variance of pairwise phylogenetic distances, similar to Clarke and Warwick (2001; http://dx.doi.org/10.3354/meps216265) but uses tip-to-tip distances instead of tip to most recent common ancestor. | region grower | 1 |   |
-| 223 | PNTD1_MAX | Maximum of nearest taxon distances | region grower | 1 |   |
-| 224 | PNTD1_MEAN | Mean of nearest taxon distances | region grower | 1 |   |
-| 225 | PNTD1_MIN | Minimum of nearest taxon distances | region grower | 1 |   |
-| 226 | PNTD1_N | Count of nearest taxon distances | region grower | 1 |   |
-| 227 | PNTD1_RMSD | Root mean squared nearest taxon distances | region grower | 1 |   |
-| 228 | PNTD1_VARIANCE | Variance of nearest taxon distances | region grower | 1 |   |
+| 216 | PMPD1_MAX | Maximum of pairwise phylogenetic distances | region grower | 1 |   |
+| 217 | PMPD1_MEAN | Mean of pairwise phylogenetic distances | region grower | 1 |  ![MPD = \\frac {\\sum_{t_i = 1}^{n_t-1} \\sum_{t_j = 1}^{n_t} d_{t_i \\leftrightarrow t_j}}{(n_t-1)^2}, i \\neq j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}MPD%20%3D%20%5Cfrac%20%7B%5Csum_%7Bt_i%20%3D%201%7D%5E%7Bn_t-1%7D%20%5Csum_%7Bt_j%20%3D%201%7D%5E%7Bn_t%7D%20d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%7B%28n_t-1%29%5E2%7D%2C%20i%20%5Cneq%20j) where  ![d_{t_i \\leftrightarrow t_j} = \\sum_{b \\in B_{t_i \\leftrightarrow t_j}} L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}d_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%20%3D%20%5Csum_%7Bb%20%5Cin%20B_%7Bt_i%20%5Cleftrightarrow%20t_j%7D%7D%20L_b) is the sum of the branch lengths along the path connecting  ![t_i](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_i) and ![t_j](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t_j) such that  ![L_b](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_b) is the length of each branch in the set of branches ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)   |
+| 218 | PMPD1_MIN | Minimum of pairwise phylogenetic distances | region grower | 1 |   |
+| 219 | PMPD1_N | Count of pairwise phylogenetic distances | region grower | 1 |   |
+| 220 | PMPD1_RMSD | Root mean squared pairwise phylogenetic distances | region grower | 1 |   |
+| 221 | PMPD1_VARIANCE | Variance of pairwise phylogenetic distances,
+similar to Clarke and Warwick (2001; http://dx.doi.org/10.3354/meps216265) but uses tip-to-tip distances instead of tip to most recent common ancestor. | region grower | 1 |   |
+| 222 | PNTD1_MAX | Maximum of nearest taxon distances | region grower | 1 |   |
+| 223 | PNTD1_MEAN | Mean of nearest taxon distances | region grower | 1 |   |
+| 224 | PNTD1_MIN | Minimum of nearest taxon distances | region grower | 1 |   |
+| 225 | PNTD1_N | Count of nearest taxon distances | region grower | 1 |   |
+| 226 | PNTD1_RMSD | Root mean squared nearest taxon distances | region grower | 1 |   |
+| 227 | PNTD1_VARIANCE | Variance of nearest taxon distances | region grower | 1 |   |
 
 
 ## Phylogenetic Endemism Indices ##
@@ -1361,7 +1391,7 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 229 | PE_CWE | Corrected weighted endemism.  This is the phylogenetic analogue of corrected weighted endemism. | region grower | 1 |  ![PE\\_WE / PD](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}PE%5C_WE%20%2F%20PD)   |   |
+| 228 | PE_CWE | Corrected weighted endemism.  This is the phylogenetic analogue of corrected weighted endemism. | region grower | 1 |  ![PE\\_WE / PD](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}PE%5C_WE%20%2F%20PD)   |   |
 
 
 
@@ -1377,8 +1407,8 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 230 | PEC_CWE | Corrected weighted phylogenetic endemism, central variant | region grower | 1 |
-| 231 | PEC_CWE_PD | PD used in the PEC_CWE index. | region grower | 1 |
+| 229 | PEC_CWE | Corrected weighted phylogenetic endemism, central variant | region grower | 1 |
+| 230 | PEC_CWE_PD | PD used in the PEC_CWE index. | region grower | 1 |
 
 
 
@@ -1394,7 +1424,7 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 232 | PHYLO_RARITY_CWR | Corrected weighted phylogenetic rarity.  This is the phylogenetic rarity analogue of corrected weighted endemism. | region grower | 1 |  ![AED_T / PD](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}AED_T%20%2F%20PD)   |   |
+| 231 | PHYLO_RARITY_CWR | Corrected weighted phylogenetic rarity.  This is the phylogenetic rarity analogue of corrected weighted endemism. | region grower | 1 |  ![AED_T / PD](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}AED_T%20%2F%20PD)   |   |
 
 
 
@@ -1413,9 +1443,9 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 233 | PD_ENDEMISM | Phylogenetic Diversity Endemism | region grower | 1 |
-| 234 | PD_ENDEMISM_P | Phylogenetic Diversity Endemism, as a proportion of the whole tree | region grower | 1 |
-| 235 | PD_ENDEMISM_WTS | Phylogenetic Diversity Endemism weights per node found only in the neighbour set |   | 1 |
+| 232 | PD_ENDEMISM | Phylogenetic Diversity Endemism | region grower | 1 |
+| 233 | PD_ENDEMISM_P | Phylogenetic Diversity Endemism, as a proportion of the whole tree | region grower | 1 |
+| 234 | PD_ENDEMISM_WTS | Phylogenetic Diversity Endemism weights per node found only in the neighbour set |   | 1 |
 
 
 
@@ -1431,9 +1461,9 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 236 | PE_CLADE_CONTR | List of node (clade) contributions to the PE calculation |   | 1 |
-| 237 | PE_CLADE_CONTR_P | List of node (clade) contributions to the PE calculation, proportional to the entire tree |   | 1 |
-| 238 | PE_CLADE_SCORE | List of PE scores for each node (clade), being the sum of all descendent PE weights |   | 1 |
+| 235 | PE_CLADE_CONTR | List of node (clade) contributions to the PE calculation |   | 1 |
+| 236 | PE_CLADE_CONTR_P | List of node (clade) contributions to the PE calculation, proportional to the entire tree |   | 1 |
+| 237 | PE_CLADE_SCORE | List of PE scores for each node (clade), being the sum of all descendent PE weights |   | 1 |
 
 
 
@@ -1449,9 +1479,9 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 239 | PE_CLADE_LOSS_CONTR | List of the proportion of the PE score which would be lost if each clade were removed. |   | 1 |
-| 240 | PE_CLADE_LOSS_CONTR_P | As per PE_CLADE_LOSS but proportional to the entire tree |   | 1 |
-| 241 | PE_CLADE_LOSS_SCORE | List of how much PE would be lost if each clade were removed. |   | 1 |
+| 238 | PE_CLADE_LOSS_CONTR | List of the proportion of the PE score which would be lost if each clade were removed. |   | 1 |
+| 239 | PE_CLADE_LOSS_CONTR_P | As per PE_CLADE_LOSS but proportional to the entire tree |   | 1 |
+| 240 | PE_CLADE_LOSS_SCORE | List of how much PE would be lost if each clade were removed. |   | 1 |
 
 
 
@@ -1467,8 +1497,8 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 242 | PE_CLADE_LOSS_ANC | List of how much ancestral PE would be lost if each clade were removed.  The value is 0 when no ancestral PE is lost. |   | 1 |
-| 243 | PE_CLADE_LOSS_ANC_P | List of the proportion of the clade's PE loss that is due to the ancestral branches. |   | 1 |
+| 241 | PE_CLADE_LOSS_ANC | List of how much ancestral PE would be lost if each clade were removed.  The value is 0 when no ancestral PE is lost. |   | 1 |
+| 242 | PE_CLADE_LOSS_ANC_P | List of the proportion of the clade's PE loss that is due to the ancestral branches. |   | 1 |
 
 
 
@@ -1490,8 +1520,8 @@ Warwick & Clarke (2001) https://dx.doi.org/10.3354/meps216265
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 244 | PE_WE | Phylogenetic endemism | region grower | 1 |   |
-| 245 | PE_WE_P | Phylogenetic weighted endemism as a proportion of the total tree length | region grower | 1 |  ![PE\\_WE / L](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}PE%5C_WE%20%2F%20L)  where L is the sum of all branch lengths in the trimmed tree  |
+| 243 | PE_WE | Phylogenetic endemism | region grower | 1 |   |
+| 244 | PE_WE_P | Phylogenetic weighted endemism as a proportion of the total tree length | region grower | 1 |  ![PE\\_WE / L](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}PE%5C_WE%20%2F%20L)  where L is the sum of all branch lengths in the trimmed tree  |
 
 
 
@@ -1517,8 +1547,8 @@ one neighbour set is specified.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 246 | PEC_WE | Phylogenetic endemism, central variant | region grower | 1 |
-| 247 | PEC_WE_P | Phylogenetic weighted endemism as a proportion of the total tree length, central variant | region grower | 1 |
+| 245 | PEC_WE | Phylogenetic endemism, central variant | region grower | 1 |
+| 246 | PEC_WE_P | Phylogenetic weighted endemism as a proportion of the total tree length, central variant | region grower | 1 |
 
 
 
@@ -1540,9 +1570,9 @@ both neighbour sets.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 248 | PEC_LOCAL_RANGELIST | Phylogenetic endemism local range lists, central variant |   | 1 |
-| 249 | PEC_RANGELIST | Phylogenetic endemism global range lists, central variant |   | 1 |
-| 250 | PEC_WTLIST | Phylogenetic endemism weights, central variant |   | 1 |
+| 247 | PEC_LOCAL_RANGELIST | Phylogenetic endemism local range lists, central variant |   | 1 |
+| 248 | PEC_RANGELIST | Phylogenetic endemism global range lists, central variant |   | 1 |
+| 249 | PEC_WTLIST | Phylogenetic endemism weights, central variant |   | 1 |
 
 
 
@@ -1561,9 +1591,9 @@ both neighbour sets.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 251 | PE_LOCAL_RANGELIST | Local node ranges used in PE calculations (number of groups in which a node is found) |   | 1 |
-| 252 | PE_RANGELIST | Node ranges used in PE calculations |   | 1 |
-| 253 | PE_WTLIST | Node weights used in PE calculations |   | 1 |
+| 250 | PE_LOCAL_RANGELIST | Local node ranges used in PE calculations (number of groups in which a node is found) |   | 1 |
+| 251 | PE_RANGELIST | Node ranges used in PE calculations |   | 1 |
+| 252 | PE_WTLIST | Node weights used in PE calculations |   | 1 |
 
 
 
@@ -1587,8 +1617,36 @@ that is found in the sample window (see formula for PE_WE).
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 254 | PE_WE_SINGLE | Phylogenetic endemism unweighted by the number of neighbours. Counts each label only once, regardless of how many groups in the neighbourhood it is found in. Useful if your data have sampling biases. Better with small sample windows. | region grower | 1 |
-| 255 | PE_WE_SINGLE_P | Phylogenetic endemism unweighted by the number of neighbours as a proportion of the total tree length. Counts each label only once, regardless of how many groups in the neighbourhood it is found. Useful if your data have sampling biases. | region grower | 1 |
+| 253 | PE_WE_SINGLE | Phylogenetic endemism unweighted by the number of neighbours.
+Counts each label only once, regardless of how many groups in the neighbourhood it is found in.
+Useful if your data have sampling biases. Better with small sample windows. | region grower | 1 |
+| 254 | PE_WE_SINGLE_P | Phylogenetic endemism unweighted by the number of neighbours as a proportion of the total tree length.
+Counts each label only once, regardless of how many groups in the neighbourhood it is found.
+Useful if your data have sampling biases. | region grower | 1 |
+
+
+
+ 
+ 
+
+ 
+### RWiBaLD ###
+ 
+**Description:**   Range weighted branch length differences.
+Values are spatially constant, only the subsets change
+
+**Subroutine:**   calc_rwibald
+
+**Reference:**   Mishler et al. (in review)
+ 
+
+| *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
+| ---- | ---- | ---- | ---- | ---- |
+| 255 | RWIBALD_CODES | RWiBaLD codes, 1=palaeo, 2=neo, 3=meso |   | 1 |
+| 256 | RWIBALD_CODE_COUNTS | Counts of branches in each RWiBaLD category |   | 1 |
+| 257 | RWIBALD_DIFFS | RWiBaLD scores (continuous differences) |   | 1 |
+| 258 | RWIBALD_METADATA | General metadata for the RWiBaLD calculations |   | 1 |
+| 259 | RWIBALD_RR_DIFFS | RWiBaLD scores for the range restricted subset (continuous differences) |   | 1 |
 
 
 ## Phylogenetic Indices ##
@@ -1604,7 +1662,7 @@ that is found in the sample window (see formula for PE_WE).
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 256 | PHYLO_LABELS_ON_TREE_COUNT | The number of labels that are found on the tree, across both neighbour sets | region grower | 1 |
+| 260 | PHYLO_LABELS_ON_TREE_COUNT | The number of labels that are found on the tree, across both neighbour sets | region grower | 1 |
 
 
 
@@ -1624,9 +1682,9 @@ Label values are constant for all neighbourhoods in which each label is found.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 257 | PHYLO_AED_LIST | Abundance weighted ED per terminal label |   | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
-| 258 | PHYLO_ED_LIST | "Fair proportion" partitioning of PD per terminal label |   | 1 | Isaac et al. (2007) https://doi.org/10.1371/journal.pone.0000296 |
-| 259 | PHYLO_ES_LIST | Equal splits partitioning of PD per terminal label |   | 1 | Redding & Mooers (2006) https://doi.org/10.1111%2Fj.1523-1739.2006.00555.x |
+| 261 | PHYLO_AED_LIST | Abundance weighted ED per terminal label |   | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
+| 262 | PHYLO_ED_LIST | "Fair proportion" partitioning of PD per terminal label |   | 1 | Isaac et al. (2007) https://doi.org/10.1371/journal.pone.0000296 |
+| 263 | PHYLO_ES_LIST | Equal splits partitioning of PD per terminal label |   | 1 | Redding & Mooers (2006) https://doi.org/10.1111%2Fj.1523-1739.2006.00555.x |
 
 
 
@@ -1645,7 +1703,7 @@ Label values are constant for all neighbourhoods in which each label is found.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 260 | PHYLO_AED_T | Abundance weighted ED_t (sum of values in PHYLO_AED_LIST times their abundances). This is equivalent to a phylogenetic rarity score (see phylogenetic endemism) | region grower | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
+| 264 | PHYLO_AED_T | Abundance weighted ED_t (sum of values in PHYLO_AED_LIST times their abundances). This is equivalent to a phylogenetic rarity score (see phylogenetic endemism) | region grower | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
 
 
 
@@ -1664,8 +1722,8 @@ Label values are constant for all neighbourhoods in which each label is found.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 261 | PHYLO_AED_T_WTLIST | Abundance weighted ED per terminal taxon (the AED score of each taxon multiplied by its abundance in the sample) |   | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
-| 262 | PHYLO_AED_T_WTLIST_P | Proportional contribution of each terminal taxon to the AED_T score |   | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
+| 265 | PHYLO_AED_T_WTLIST | Abundance weighted ED per terminal taxon (the AED score of each taxon multiplied by its abundance in the sample) |   | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
+| 266 | PHYLO_AED_T_WTLIST_P | Proportional contribution of each terminal taxon to the AED_T score |   | 1 | Cadotte & Davies (2010) https://doi.org/10.1111/j.1472-4642.2010.00650.x |
 
 
 
@@ -1681,9 +1739,9 @@ Label values are constant for all neighbourhoods in which each label is found.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 263 | PHYLO_LABELS_NOT_ON_TREE | A hash of labels that are not found on the tree, across both neighbour sets |   | 1 |
-| 264 | PHYLO_LABELS_NOT_ON_TREE_N | Number of labels not on the tree | region grower | 1 |
-| 265 | PHYLO_LABELS_NOT_ON_TREE_P | Proportion of labels not on the tree | region grower | 1 |
+| 267 | PHYLO_LABELS_NOT_ON_TREE | A hash of labels that are not found on the tree, across both neighbour sets |   | 1 |
+| 268 | PHYLO_LABELS_NOT_ON_TREE_N | Number of labels not on the tree | region grower | 1 |
+| 269 | PHYLO_LABELS_NOT_ON_TREE_P | Proportion of labels not on the tree | region grower | 1 |
 
 
 
@@ -1699,7 +1757,7 @@ Label values are constant for all neighbourhoods in which each label is found.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 266 | PHYLO_LABELS_ON_TREE | A hash of labels that are found on the tree, across both neighbour sets |   | 1 |
+| 270 | PHYLO_LABELS_ON_TREE | A hash of labels that are found on the tree, across both neighbour sets |   | 1 |
 
 
 
@@ -1716,11 +1774,15 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 267 | LAST_SHARED_ANCESTOR_DEPTH | Depth of last shared ancestor from the root. The root has a depth of zero. | region grower | 1 |
-| 268 | LAST_SHARED_ANCESTOR_DIST_TO_ROOT | Distance along the tree from the last shared ancestor to the root.   Includes the shared ancestor's length. | region grower | 1 |
-| 269 | LAST_SHARED_ANCESTOR_DIST_TO_TIP | Distance along the tree from the last shared ancestor to the furthest tip in the sample. This is calculated from the point at which the lineages merge, which is the branch end further from the root | region grower | 1 |
-| 270 | LAST_SHARED_ANCESTOR_LENGTH | Branch length of last shared ancestor | region grower | 1 |
-| 271 | LAST_SHARED_ANCESTOR_POS_REL | Relative position of the last shared ancestor. Value is the fraction of the distance from the root to the furthest terminal.This uses the point at which the lineages merge, and is the branch end further from the root | region grower | 1 |
+| 271 | LAST_SHARED_ANCESTOR_DEPTH | Depth of last shared ancestor from the root.
+The root has a depth of zero. | region grower | 1 |
+| 272 | LAST_SHARED_ANCESTOR_DIST_TO_ROOT | Distance along the tree from the last shared ancestor to the root.  
+Includes the shared ancestor's length. | region grower | 1 |
+| 273 | LAST_SHARED_ANCESTOR_DIST_TO_TIP | Distance along the tree from the last shared ancestor to the furthest tip in the sample.
+This is calculated from the point at which the lineages merge, which is the branch end further from the root | region grower | 1 |
+| 274 | LAST_SHARED_ANCESTOR_LENGTH | Branch length of last shared ancestor | region grower | 1 |
+| 275 | LAST_SHARED_ANCESTOR_POS_REL | Relative position of the last shared ancestor.
+Value is the fraction of the distance from the root to the furthest terminal.This uses the point at which the lineages merge, and is the branch end further from the root | region grower | 1 |
 
 
 
@@ -1736,9 +1798,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 272 | PD_CLADE_CONTR | List of node (clade) contributions to the PD calculation |   | 1 |
-| 273 | PD_CLADE_CONTR_P | List of node (clade) contributions to the PD calculation, proportional to the entire tree |   | 1 |
-| 274 | PD_CLADE_SCORE | List of PD scores for each node (clade), being the sum of all descendent branch lengths |   | 1 |
+| 276 | PD_CLADE_CONTR | List of node (clade) contributions to the PD calculation |   | 1 |
+| 277 | PD_CLADE_CONTR_P | List of node (clade) contributions to the PD calculation, proportional to the entire tree |   | 1 |
+| 278 | PD_CLADE_SCORE | List of PD scores for each node (clade), being the sum of all descendent branch lengths |   | 1 |
 
 
 
@@ -1754,9 +1816,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 275 | PD_CLADE_LOSS_CONTR | List of the proportion of the PD score which would be lost if each clade were removed. |   | 1 |
-| 276 | PD_CLADE_LOSS_CONTR_P | As per PD_CLADE_LOSS but proportional to the entire tree |   | 1 |
-| 277 | PD_CLADE_LOSS_SCORE | List of how much PD would be lost if each clade were removed. |   | 1 |
+| 279 | PD_CLADE_LOSS_CONTR | List of the proportion of the PD score which would be lost if each clade were removed. |   | 1 |
+| 280 | PD_CLADE_LOSS_CONTR_P | As per PD_CLADE_LOSS but proportional to the entire tree |   | 1 |
+| 281 | PD_CLADE_LOSS_SCORE | List of how much PD would be lost if each clade were removed. |   | 1 |
 
 
 
@@ -1772,8 +1834,8 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 278 | PD_CLADE_LOSS_ANC | List of how much ancestral PE would be lost if each clade were removed.  The value is 0 when no ancestral PD is lost. |   | 1 |
-| 279 | PD_CLADE_LOSS_ANC_P | List of the proportion of the clade's PD loss that is due to the ancestral branches. |   | 1 |
+| 282 | PD_CLADE_LOSS_ANC | List of how much ancestral PE would be lost if each clade were removed.  The value is 0 when no ancestral PD is lost. |   | 1 |
+| 283 | PD_CLADE_LOSS_ANC_P | List of the proportion of the clade's PD loss that is due to the ancestral branches. |   | 1 |
 
 
 
@@ -1790,8 +1852,8 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 280 | PHYLO_ABUNDANCE | Phylogenetic abundance | region grower | 1 |  ![= \\sum_{c \\in C} A \\times L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bc%20%5Cin%20C%7D%20A%20%5Ctimes%20L_c)  where  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) is the set of branches in the minimum spanning path joining the labels in both neighbour sets to the root of the tree, ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c)  is a branch (a single segment between two nodes) in the spanning path  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) , and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  is the length of branch  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) , and  ![A](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}A)  is the abundance of that branch (the sum of its descendant label abundances).  |   |
-| 281 | PHYLO_ABUNDANCE_BRANCH_HASH | Phylogenetic abundance per branch |   | 1 |   |   |
+| 284 | PHYLO_ABUNDANCE | Phylogenetic abundance | region grower | 1 |  ![= \\sum_{c \\in C} A \\times L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bc%20%5Cin%20C%7D%20A%20%5Ctimes%20L_c)  where  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) is the set of branches in the minimum spanning path joining the labels in both neighbour sets to the root of the tree, ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c)  is a branch (a single segment between two nodes) in the spanning path  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) , and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  is the length of branch  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) , and  ![A](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}A)  is the abundance of that branch (the sum of its descendant label abundances).  |   |
+| 285 | PHYLO_ABUNDANCE_BRANCH_HASH | Phylogenetic abundance per branch |   | 1 |   |   |
 
 
 
@@ -1808,10 +1870,10 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 282 | PD | Phylogenetic diversity | region grower | 1 |  ![= \\sum_{c \\in C} L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bc%20%5Cin%20C%7D%20L_c)  where  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) is the set of branches in the minimum spanning path joining the labels in both neighbour sets to the root of the tree, ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c)  is a branch (a single segment between two nodes) in the spanning path  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) , and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  is the length of branch  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) .  | Faith (1992) Biol. Cons. https://doi.org/10.1016/0006-3207(92)91201-3 |
-| 283 | PD_P | Phylogenetic diversity as a proportion of total tree length | region grower | 1 |  ![= \\frac { PD }{ \\sum_{c \\in C} L_c }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%20%7D%7B%20%5Csum_%7Bc%20%5Cin%20C%7D%20L_c%20%7D)  where terms are the same as for PD, but  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) ,  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C)  and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  are calculated for all nodes in the tree.  |   |
-| 284 | PD_P_per_taxon | Phylogenetic diversity per taxon as a proportion of total tree length | region grower | 1 |  ![= \\frac { PD\\_P }{ RICHNESS\\_ALL }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%5C_P%20%7D%7B%20RICHNESS%5C_ALL%20%7D)   |   |
-| 285 | PD_per_taxon | Phylogenetic diversity per taxon | region grower | 1 |  ![= \\frac { PD }{ RICHNESS\\_ALL }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%20%7D%7B%20RICHNESS%5C_ALL%20%7D)   |   |
+| 286 | PD | Phylogenetic diversity | region grower | 1 |  ![= \\sum_{c \\in C} L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bc%20%5Cin%20C%7D%20L_c)  where  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) is the set of branches in the minimum spanning path joining the labels in both neighbour sets to the root of the tree, ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c)  is a branch (a single segment between two nodes) in the spanning path  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) , and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  is the length of branch  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) .  | Faith (1992) Biol. Cons. https://doi.org/10.1016/0006-3207(92)91201-3 |
+| 287 | PD_P | Phylogenetic diversity as a proportion of total tree length | region grower | 1 |  ![= \\frac { PD }{ \\sum_{c \\in C} L_c }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%20%7D%7B%20%5Csum_%7Bc%20%5Cin%20C%7D%20L_c%20%7D)  where terms are the same as for PD, but  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) ,  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C)  and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  are calculated for all nodes in the tree.  |   |
+| 288 | PD_P_per_taxon | Phylogenetic diversity per taxon as a proportion of total tree length | region grower | 1 |  ![= \\frac { PD\\_P }{ RICHNESS\\_ALL }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%5C_P%20%7D%7B%20RICHNESS%5C_ALL%20%7D)   |   |
+| 289 | PD_per_taxon | Phylogenetic diversity per taxon | region grower | 1 |  ![= \\frac { PD }{ RICHNESS\\_ALL }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%20%7D%7B%20RICHNESS%5C_ALL%20%7D)   |   |
 
 
 
@@ -1828,8 +1890,8 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 286 | PD_LOCAL | Phylogenetic diversity calculated to last shared ancestor | region grower | 1 |  ![= \\sum_{c \\in C} L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bc%20%5Cin%20C%7D%20L_c)  where  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) is the set of branches in the minimum spanning path joining the labels in both neighbour sets to the last shared ancestor, ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c)  is a branch (a single segment between two nodes) in the spanning path  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) , and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  is the length of branch  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) .  |
-| 287 | PD_LOCAL_P | Phylogenetic diversity as a proportion of total tree length | region grower | 1 |  ![= \\frac { PD }{ \\sum_{c \\in C} L_c }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%20%7D%7B%20%5Csum_%7Bc%20%5Cin%20C%7D%20L_c%20%7D)  where terms are the same as for PD, but  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) ,  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C)  and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  are calculated for all nodes in the tree.  |
+| 290 | PD_LOCAL | Phylogenetic diversity calculated to last shared ancestor | region grower | 1 |  ![= \\sum_{c \\in C} L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bc%20%5Cin%20C%7D%20L_c)  where  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) is the set of branches in the minimum spanning path joining the labels in both neighbour sets to the last shared ancestor, ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c)  is a branch (a single segment between two nodes) in the spanning path  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C) , and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  is the length of branch  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) .  |
+| 291 | PD_LOCAL_P | Phylogenetic diversity as a proportion of total tree length | region grower | 1 |  ![= \\frac { PD }{ \\sum_{c \\in C} L_c }](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%20%7B%20PD%20%7D%7B%20%5Csum_%7Bc%20%5Cin%20C%7D%20L_c%20%7D)  where terms are the same as for PD, but  ![c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}c) ,  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C)  and  ![L_c](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}L_c)  are calculated for all nodes in the tree.  |
 
 
 
@@ -1845,7 +1907,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 288 | PD_INCLUDED_NODE_LIST | List of tree nodes included in the PD calculations |   | 1 |
+| 292 | PD_INCLUDED_NODE_LIST | List of tree nodes included in the PD calculations |   | 1 |
 
 
 
@@ -1861,7 +1923,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 289 | PD_INCLUDED_TERMINAL_NODE_COUNT | Count of tree terminal nodes included in the PD calculations | region grower | 1 |
+| 293 | PD_INCLUDED_TERMINAL_NODE_COUNT | Count of tree terminal nodes included in the PD calculations | region grower | 1 |
 
 
 
@@ -1877,7 +1939,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 290 | PD_INCLUDED_TERMINAL_NODE_LIST | List of tree terminal nodes included in the PD calculations |   | 1 |
+| 294 | PD_INCLUDED_TERMINAL_NODE_LIST | List of tree terminal nodes included in the PD calculations |   | 1 |
 
 
 ## Phylogenetic Indices (relative) ##
@@ -1893,9 +1955,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 291 | PHYLO_LABELS_NOT_ON_TRIMMED_TREE | A hash of labels that are not found on the tree after it has been trimmed to the basedata, across both neighbour sets |   | 1 |
-| 292 | PHYLO_LABELS_NOT_ON_TRIMMED_TREE_N | Number of labels not on the trimmed tree | region grower | 1 |
-| 293 | PHYLO_LABELS_NOT_ON_TRIMMED_TREE_P | Proportion of labels not on the trimmed tree | region grower | 1 |
+| 295 | PHYLO_LABELS_NOT_ON_TRIMMED_TREE | A hash of labels that are not found on the tree after it has been trimmed to the basedata, across both neighbour sets |   | 1 |
+| 296 | PHYLO_LABELS_NOT_ON_TRIMMED_TREE_N | Number of labels not on the trimmed tree | region grower | 1 |
+| 297 | PHYLO_LABELS_NOT_ON_TRIMMED_TREE_P | Proportion of labels not on the trimmed tree | region grower | 1 |
 
 
 
@@ -1911,7 +1973,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 294 | PHYLO_LABELS_ON_TRIMMED_TREE | A hash of labels that are found on the tree after it has been trimmed to match the basedata, across both neighbour sets |   | 1 |
+| 298 | PHYLO_LABELS_ON_TRIMMED_TREE | A hash of labels that are found on the tree after it has been trimmed to match the basedata, across both neighbour sets |   | 1 |
 
 
 
@@ -1927,9 +1989,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 295 | PHYLO_RPD1 | RPD1 | region grower | 1 |   |
-| 296 | PHYLO_RPD_DIFF1 | How much more or less PD is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PD\\_P - PHYLO\\_RPD\\_NULL1)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PD%5C_P%20-%20PHYLO%5C_RPD%5C_NULL1%29)   |
-| 297 | PHYLO_RPD_NULL1 | Null model score used as the denominator in the RPD1 calculations | region grower | 1 |   |
+| 299 | PHYLO_RPD1 | RPD1 | region grower | 1 |   |
+| 300 | PHYLO_RPD_DIFF1 | How much more or less PD is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PD\\_P - PHYLO\\_RPD\\_NULL1)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PD%5C_P%20-%20PHYLO%5C_RPD%5C_NULL1%29)   |
+| 301 | PHYLO_RPD_NULL1 | Null model score used as the denominator in the RPD1 calculations | region grower | 1 |   |
 
 
 
@@ -1948,9 +2010,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 298 | PHYLO_RPD2 | RPD2 | region grower | 1 |   |
-| 299 | PHYLO_RPD_DIFF2 | How much more or less PD is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PD\\_P - PHYLO\\_RPD\\_NULL2)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PD%5C_P%20-%20PHYLO%5C_RPD%5C_NULL2%29)   |
-| 300 | PHYLO_RPD_NULL2 | Null model score used as the denominator in the RPD2 calculations | region grower | 1 |   |
+| 302 | PHYLO_RPD2 | RPD2 | region grower | 1 |   |
+| 303 | PHYLO_RPD_DIFF2 | How much more or less PD is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PD\\_P - PHYLO\\_RPD\\_NULL2)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PD%5C_P%20-%20PHYLO%5C_RPD%5C_NULL2%29)   |
+| 304 | PHYLO_RPD_NULL2 | Null model score used as the denominator in the RPD2 calculations | region grower | 1 |   |
 
 
 
@@ -1969,9 +2031,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 301 | PHYLO_RPEC | Relative Phylogenetic Endemism score, central | region grower | 1 |   |
-| 302 | PHYLO_RPE_DIFFC | How much more or less PE is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PE\\_WEC\\_P - PHYLO\\_RPE\\_NULLC)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PE%5C_WEC%5C_P%20-%20PHYLO%5C_RPE%5C_NULLC%29)   |
-| 303 | PHYLO_RPE_NULLC | Null score used as the denominator in the PHYLO_RPEC calculations | region grower | 1 |   |
+| 305 | PHYLO_RPEC | Relative Phylogenetic Endemism score, central | region grower | 1 |   |
+| 306 | PHYLO_RPE_DIFFC | How much more or less PE is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PE\\_WEC\\_P - PHYLO\\_RPE\\_NULLC)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PE%5C_WEC%5C_P%20-%20PHYLO%5C_RPE%5C_NULLC%29)   |
+| 307 | PHYLO_RPE_NULLC | Null score used as the denominator in the PHYLO_RPEC calculations | region grower | 1 |   |
 
 
 
@@ -1987,9 +2049,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 304 | PHYLO_RPE1 | Relative Phylogenetic Endemism score | region grower | 1 |   |
-| 305 | PHYLO_RPE_DIFF1 | How much more or less PE is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PE\\_WE\\_P - PHYLO\\_RPE\\_NULL1)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PE%5C_WE%5C_P%20-%20PHYLO%5C_RPE%5C_NULL1%29)   |
-| 306 | PHYLO_RPE_NULL1 | Null score used as the denominator in the RPE calculations | region grower | 1 |   |
+| 308 | PHYLO_RPE1 | Relative Phylogenetic Endemism score | region grower | 1 |   |
+| 309 | PHYLO_RPE_DIFF1 | How much more or less PE is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PE\\_WE\\_P - PHYLO\\_RPE\\_NULL1)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PE%5C_WE%5C_P%20-%20PHYLO%5C_RPE%5C_NULL1%29)   |
+| 310 | PHYLO_RPE_NULL1 | Null score used as the denominator in the RPE calculations | region grower | 1 |   |
 
 
 
@@ -2008,9 +2070,9 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 307 | PHYLO_RPE2 | Relative Phylogenetic Endemism score, type 2 | region grower | 1 |   |
-| 308 | PHYLO_RPE_DIFF2 | How much more or less PE is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PE\\_WE\\_P - PHYLO\\_RPE\\_NULL2)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PE%5C_WE%5C_P%20-%20PHYLO%5C_RPE%5C_NULL2%29)   |
-| 309 | PHYLO_RPE_NULL2 | Null score used as the denominator in the RPE2 calculations | region grower | 1 |   |
+| 311 | PHYLO_RPE2 | Relative Phylogenetic Endemism score, type 2 | region grower | 1 |   |
+| 312 | PHYLO_RPE_DIFF2 | How much more or less PE is there than expected, in original tree units. | region grower | 1 |  ![= tree\\_length \\times (PE\\_WE\\_P - PHYLO\\_RPE\\_NULL2)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3Dtree%5C_length%20%5Ctimes%20%28PE%5C_WE%5C_P%20-%20PHYLO%5C_RPE%5C_NULL2%29)   |
+| 313 | PHYLO_RPE_NULL2 | Null score used as the denominator in the RPE2 calculations | region grower | 1 |   |
 
 
 ## Phylogenetic Turnover ##
@@ -2030,7 +2092,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 310 | PHYLO_JACCARD | Phylo Jaccard score | cluster metric | 1 |  ![= 1 - (A / (A + B + C))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%28A%20%2F%20%28A%20%2B%20B%20%2B%20C%29%29)  where A is the length of shared branches, and B and C are the length of branches found only in neighbour sets 1 and 2  |
+| 314 | PHYLO_JACCARD | Phylo Jaccard score | cluster metric | 1 |  ![= 1 - (A / (A + B + C))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%28A%20%2F%20%28A%20%2B%20B%20%2B%20C%29%29)  where A is the length of shared branches, and B and C are the length of branches found only in neighbour sets 1 and 2  |
 
 
 
@@ -2049,10 +2111,10 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 311 | PHYLO_RW_TURNOVER | Range weighted turnover | cluster metric | 1 |
-| 312 | PHYLO_RW_TURNOVER_A | Range weighted turnover, shared component | region grower | 1 |
-| 313 | PHYLO_RW_TURNOVER_B | Range weighted turnover, component found only in nbr set 1 | region grower | 1 |
-| 314 | PHYLO_RW_TURNOVER_C | Range weighted turnover, component found only in nbr set 2 | region grower | 1 |
+| 315 | PHYLO_RW_TURNOVER | Range weighted turnover | cluster metric | 1 |
+| 316 | PHYLO_RW_TURNOVER_A | Range weighted turnover, shared component | region grower | 1 |
+| 317 | PHYLO_RW_TURNOVER_B | Range weighted turnover, component found only in nbr set 1 | region grower | 1 |
+| 318 | PHYLO_RW_TURNOVER_C | Range weighted turnover, component found only in nbr set 2 | region grower | 1 |
 
 
 
@@ -2069,7 +2131,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 315 | PHYLO_S2 | Phylo S2 score | cluster metric | 1 |  ![= 1 - (A / (A + min (B, C)))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%28A%20%2F%20%28A%20%2B%20min%20%28B%2C%20C%29%29%29)  where A is the sum of shared branch lengths, and B and C are the sum of branch lengths foundonly in neighbour sets 1 and 2  |
+| 319 | PHYLO_S2 | Phylo S2 score | cluster metric | 1 |  ![= 1 - (A / (A + min (B, C)))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D1%20-%20%28A%20%2F%20%28A%20%2B%20min%20%28B%2C%20C%29%29%29)  where A is the sum of shared branch lengths, and B and C are the sum of branch lengths foundonly in neighbour sets 1 and 2  |
 
 
 
@@ -2089,7 +2151,7 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 316 | PHYLO_SORENSON | Phylo Sorenson score | cluster metric | 1 |  ![1 - (2A / (2A + B + C))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}1%20-%20%282A%20%2F%20%282A%20%2B%20B%20%2B%20C%29%29)  where A is the length of shared branches, and B and C are the length of branches found only in neighbour sets 1 and 2  |
+| 320 | PHYLO_SORENSON | Phylo Sorenson score | cluster metric | 1 |  ![1 - (2A / (2A + B + C))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}1%20-%20%282A%20%2F%20%282A%20%2B%20B%20%2B%20C%29%29)  where A is the length of shared branches, and B and C are the length of branches found only in neighbour sets 1 and 2  |
 
 
 
@@ -2105,10 +2167,10 @@ Uses labels in both neighbourhoods.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 317 | PHYLO_A | Length of branches shared by labels in nbr sets 1 and 2 | region grower | 1 |
-| 318 | PHYLO_ABC | Length of all branches associated with labels in nbr sets 1 and 2 | region grower | 1 |
-| 319 | PHYLO_B | Length of branches unique to labels in nbr set 1 |   | 1 |
-| 320 | PHYLO_C | Length of branches unique to labels in nbr set 2 |   | 1 |
+| 321 | PHYLO_A | Sum of branch lengths shared by labels in nbr sets 1 and 2 | region grower | 1 |
+| 322 | PHYLO_ABC | Sum of branch lengths associated with labels in nbr sets 1 and 2 | region grower | 1 |
+| 323 | PHYLO_B | Sum of branch lengths unique to labels in nbr set 1 |   | 1 |
+| 324 | PHYLO_C | Sum of branch lengths unique to labels in nbr set 2 |   | 1 |
 
 
 ## Rarity ##
@@ -2125,9 +2187,9 @@ Uses the same algorithm as the endemism indices but weights by sample counts ins
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 321 | RAREC_CWE | Corrected weighted rarity |   | 1 |  ![= \\frac{RAREC\\_WE}{RAREC\\_RICHNESS}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BRAREC%5C_WE%7D%7BRAREC%5C_RICHNESS%7D)   |
-| 322 | RAREC_RICHNESS | Richness used in RAREC_CWE (same as index RICHNESS_SET1). |   | 1 |   |
-| 323 | RAREC_WE | Weighted rarity |   | 1 |  ![= \\sum_{t \\in T} \\frac {s_t} {S_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7Bs_t%7D%20%7BS_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across neighbour set 1,  ![s_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}s_t)  is sum of the sample counts for  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the elements in neighbour sets 1 & 2 (its value in list ABC3_LABELS_ALL), and  ![S_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}S_t)  is the total number of samples across the data set for label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  (unless the total sample count is specified at import).  |
+| 325 | RAREC_CWE | Corrected weighted rarity |   | 1 |  ![= \\frac{RAREC\\_WE}{RAREC\\_RICHNESS}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BRAREC%5C_WE%7D%7BRAREC%5C_RICHNESS%7D)   |
+| 326 | RAREC_RICHNESS | Richness used in RAREC_CWE (same as index RICHNESS_SET1). |   | 1 |   |
+| 327 | RAREC_WE | Weighted rarity |   | 1 |  ![= \\sum_{t \\in T} \\frac {s_t} {S_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7Bs_t%7D%20%7BS_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across neighbour set 1,  ![s_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}s_t)  is sum of the sample counts for  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the elements in neighbour sets 1 & 2 (its value in list ABC3_LABELS_ALL), and  ![S_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}S_t)  is the total number of samples across the data set for label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  (unless the total sample count is specified at import).  |
 
 
 
@@ -2143,8 +2205,8 @@ Uses the same algorithm as the endemism indices but weights by sample counts ins
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 324 | RAREC_RANGELIST | List of ranges for each label used in the rarity central calculations |   | 1 |
-| 325 | RAREC_WTLIST | List of weights for each label used in therarity central calculations |   | 1 |
+| 328 | RAREC_RANGELIST | List of ranges for each label used in the rarity central calculations |   | 1 |
+| 329 | RAREC_WTLIST | List of weights for each label used in therarity central calculations |   | 1 |
 
 
 
@@ -2163,9 +2225,9 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 326 | RAREW_CWE | Corrected weighted rarity | region grower | 1 |  ![= \\frac{RAREW\\_WE}{RAREW\\_RICHNESS}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BRAREW%5C_WE%7D%7BRAREW%5C_RICHNESS%7D)   |
-| 327 | RAREW_RICHNESS | Richness used in RAREW_CWE (same as index RICHNESS_ALL). | region grower | 1 |   |
-| 328 | RAREW_WE | Weighted rarity | region grower | 1 |  ![= \\sum_{t \\in T} \\frac {s_t} {S_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7Bs_t%7D%20%7BS_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across both neighbour sets,  ![s_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}s_t)  is sum of the sample counts for  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the elements in neighbour sets 1 & 2 (its value in list ABC3_LABELS_ALL), and  ![S_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}S_t)  is the total number of samples across the data set for label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  (unless the total sample count is specified at import).  |
+| 330 | RAREW_CWE | Corrected weighted rarity | region grower | 1 |  ![= \\frac{RAREW\\_WE}{RAREW\\_RICHNESS}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BRAREW%5C_WE%7D%7BRAREW%5C_RICHNESS%7D)   |
+| 331 | RAREW_RICHNESS | Richness used in RAREW_CWE (same as index RICHNESS_ALL). | region grower | 1 |   |
+| 332 | RAREW_WE | Weighted rarity | region grower | 1 |  ![= \\sum_{t \\in T} \\frac {s_t} {S_t}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Csum_%7Bt%20%5Cin%20T%7D%20%5Cfrac%20%7Bs_t%7D%20%7BS_t%7D)  where  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  is a label (taxon) in the set of labels (taxa)  ![T](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}T)  across both neighbour sets,  ![s_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}s_t)  is sum of the sample counts for  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  across the elements in neighbour sets 1 & 2 (its value in list ABC3_LABELS_ALL), and  ![S_t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}S_t)  is the total number of samples across the data set for label  ![t](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}t)  (unless the total sample count is specified at import).  |
 
 
 
@@ -2181,8 +2243,8 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 329 | RAREW_RANGELIST | List of ranges for each label used in the rarity whole calculations |   | 1 |
-| 330 | RAREW_WTLIST | List of weights for each label used in therarity whole calculations |   | 1 |
+| 333 | RAREW_RANGELIST | List of ranges for each label used in the rarity whole calculations |   | 1 |
+| 334 | RAREW_WTLIST | List of weights for each label used in therarity whole calculations |   | 1 |
 
 
 ## Richness estimators ##
@@ -2201,14 +2263,14 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 331 | ACE_CI_LOWER | ACE lower confidence interval estimate | region grower | 1 |
-| 332 | ACE_CI_UPPER | ACE upper confidence interval estimate | region grower | 1 |
-| 333 | ACE_ESTIMATE | ACE score | region grower | 1 |
-| 334 | ACE_ESTIMATE_USED_CHAO | Set to 1 when ACE cannot be calculated and so Chao1 estimate is used | region grower | 1 |
-| 335 | ACE_INFREQUENT_COUNT | Count of infrequent species | region grower | 1 |
-| 336 | ACE_SE | ACE standard error | region grower | 1 |
-| 337 | ACE_UNDETECTED | Estimated number of undetected species | region grower | 1 |
-| 338 | ACE_VARIANCE | ACE variance | region grower | 1 |
+| 335 | ACE_CI_LOWER | ACE lower confidence interval estimate | region grower | 1 |
+| 336 | ACE_CI_UPPER | ACE upper confidence interval estimate | region grower | 1 |
+| 337 | ACE_ESTIMATE | ACE score | region grower | 1 |
+| 338 | ACE_ESTIMATE_USED_CHAO | Set to 1 when ACE cannot be calculated and so Chao1 estimate is used | region grower | 1 |
+| 339 | ACE_INFREQUENT_COUNT | Count of infrequent species | region grower | 1 |
+| 340 | ACE_SE | ACE standard error | region grower | 1 |
+| 341 | ACE_UNDETECTED | Estimated number of undetected species | region grower | 1 |
+| 342 | ACE_VARIANCE | ACE variance | region grower | 1 |
 
 
 
@@ -2224,15 +2286,15 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 339 | CHAO1_CI_LOWER | Lower confidence interval for the Chao1 estimate | region grower | 1 |   |   |
-| 340 | CHAO1_CI_UPPER | Upper confidence interval for the Chao1 estimate | region grower | 1 |   |   |
-| 341 | CHAO1_ESTIMATE | Chao1 index | region grower | 1 |   | NEEDED |
-| 342 | CHAO1_F1_COUNT | Number of singletons in the sample | region grower | 1 |   |   |
-| 343 | CHAO1_F2_COUNT | Number of doubletons in the sample | region grower | 1 |   |   |
-| 344 | CHAO1_META | Metadata indicating which formulae were used in the calculations. Numbers refer to EstimateS equations at http://viceroy.eeb.uconn.edu/EstimateS/EstimateSPages/EstSUsersGuide/EstimateSUsersGuide.htm |   | 1 |   |   |
-| 345 | CHAO1_SE | Standard error of the Chao1 estimator [= sqrt(variance)] | region grower | 1 |   |   |
-| 346 | CHAO1_UNDETECTED | Estimated number of undetected species | region grower | 1 |   |   |
-| 347 | CHAO1_VARIANCE | Variance of the Chao1 estimator | region grower | 1 |   |   |
+| 343 | CHAO1_CI_LOWER | Lower confidence interval for the Chao1 estimate | region grower | 1 |   |   |
+| 344 | CHAO1_CI_UPPER | Upper confidence interval for the Chao1 estimate | region grower | 1 |   |   |
+| 345 | CHAO1_ESTIMATE | Chao1 index | region grower | 1 |   | NEEDED |
+| 346 | CHAO1_F1_COUNT | Number of singletons in the sample | region grower | 1 |   |   |
+| 347 | CHAO1_F2_COUNT | Number of doubletons in the sample | region grower | 1 |   |   |
+| 348 | CHAO1_META | Metadata indicating which formulae were used in the calculations. Numbers refer to EstimateS equations at http://viceroy.eeb.uconn.edu/EstimateS/EstimateSPages/EstSUsersGuide/EstimateSUsersGuide.htm |   | 1 |   |   |
+| 349 | CHAO1_SE | Standard error of the Chao1 estimator [= sqrt(variance)] | region grower | 1 |   |   |
+| 350 | CHAO1_UNDETECTED | Estimated number of undetected species | region grower | 1 |   |   |
+| 351 | CHAO1_VARIANCE | Variance of the Chao1 estimator | region grower | 1 |   |   |
 
 
 
@@ -2248,15 +2310,35 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* | *Reference* |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 348 | CHAO2_CI_LOWER | Lower confidence interval for the Chao2 estimate | region grower | 1 |   |   |
-| 349 | CHAO2_CI_UPPER | Upper confidence interval for the Chao2 estimate | region grower | 1 |   |   |
-| 350 | CHAO2_ESTIMATE | Chao2 index | region grower | 1 |   | NEEDED |
-| 351 | CHAO2_META | Metadata indicating which formulae were used in the calculations. Numbers refer to EstimateS equations at http://viceroy.eeb.uconn.edu/EstimateS/EstimateSPages/EstSUsersGuide/EstimateSUsersGuide.htm |   | 1 |   |   |
-| 352 | CHAO2_Q1_COUNT | Number of uniques in the sample | region grower | 1 |   |   |
-| 353 | CHAO2_Q2_COUNT | Number of duplicates in the sample | region grower | 1 |   |   |
-| 354 | CHAO2_SE | Standard error of the Chao2 estimator [= sqrt (variance)] | region grower | 1 |   |   |
-| 355 | CHAO2_UNDETECTED | Estimated number of undetected species | region grower | 1 |   |   |
-| 356 | CHAO2_VARIANCE | Variance of the Chao2 estimator | region grower | 1 |   |   |
+| 352 | CHAO2_CI_LOWER | Lower confidence interval for the Chao2 estimate | region grower | 1 |   |   |
+| 353 | CHAO2_CI_UPPER | Upper confidence interval for the Chao2 estimate | region grower | 1 |   |   |
+| 354 | CHAO2_ESTIMATE | Chao2 index | region grower | 1 |   | NEEDED |
+| 355 | CHAO2_META | Metadata indicating which formulae were used in the calculations. Numbers refer to EstimateS equations at http://viceroy.eeb.uconn.edu/EstimateS/EstimateSPages/EstSUsersGuide/EstimateSUsersGuide.htm |   | 1 |   |   |
+| 356 | CHAO2_Q1_COUNT | Number of uniques in the sample | region grower | 1 |   |   |
+| 357 | CHAO2_Q2_COUNT | Number of duplicates in the sample | region grower | 1 |   |   |
+| 358 | CHAO2_SE | Standard error of the Chao2 estimator [= sqrt (variance)] | region grower | 1 |   |   |
+| 359 | CHAO2_UNDETECTED | Estimated number of undetected species | region grower | 1 |   |   |
+| 360 | CHAO2_VARIANCE | Variance of the Chao2 estimator | region grower | 1 |   |   |
+
+
+
+ 
+ 
+
+ 
+### Hurlbert richness estimation ###
+ 
+**Description:**   Hurlbert estimated species richness scores for given number of samples.
+
+
+**Subroutine:**   calc_hurlbert_es
+
+**Reference:**   Hurlbert, S.H. (1971) https://doi.org/10.2307/1934145
+ 
+
+| *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
+| ---- | ---- | ---- | ---- | ---- |
+| 361 | HURLBERT_ES | List of Hurlbert estimated species richness scores for given number of samples |   | 1 |
 
 
 
@@ -2272,14 +2354,14 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 357 | ICE_CI_LOWER | ICE lower confidence interval estimate | region grower | 1 |
-| 358 | ICE_CI_UPPER | ICE upper confidence interval estimate | region grower | 1 |
-| 359 | ICE_ESTIMATE | ICE score | region grower | 1 |
-| 360 | ICE_ESTIMATE_USED_CHAO | Set to 1 when ICE cannot be calculated and so Chao2 estimate is used | region grower | 1 |
-| 361 | ICE_INFREQUENT_COUNT | Count of infrequent species | region grower | 1 |
-| 362 | ICE_SE | ICE standard error | region grower | 1 |
-| 363 | ICE_UNDETECTED | Estimated number of undetected species | region grower | 1 |
-| 364 | ICE_VARIANCE | ICE variance | region grower | 1 |
+| 362 | ICE_CI_LOWER | ICE lower confidence interval estimate | region grower | 1 |
+| 363 | ICE_CI_UPPER | ICE upper confidence interval estimate | region grower | 1 |
+| 364 | ICE_ESTIMATE | ICE score | region grower | 1 |
+| 365 | ICE_ESTIMATE_USED_CHAO | Set to 1 when ICE cannot be calculated and so Chao2 estimate is used | region grower | 1 |
+| 366 | ICE_INFREQUENT_COUNT | Count of infrequent species | region grower | 1 |
+| 367 | ICE_SE | ICE standard error | region grower | 1 |
+| 368 | ICE_UNDETECTED | Estimated number of undetected species | region grower | 1 |
+| 369 | ICE_VARIANCE | ICE variance | region grower | 1 |
 
 
 ## Taxonomic Dissimilarity and Comparison ##
@@ -2296,7 +2378,7 @@ by sample counts instead of by groups occupied.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 365 | BETA_2 | The other beta | cluster metric | 1 |  ![= \\frac{A + B + C}{max((A+B), (A+C))} - 1](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BA%20%2B%20B%20%2B%20C%7D%7Bmax%28%28A%2BB%29%2C%20%28A%2BC%29%29%7D%20-%201)  where  ![A](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}A) is the count of labels found in both neighbour sets,  ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)  is the count unique to neighbour set 1, and  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C)  is the count unique to neighbour set 2. Use the [Label counts](#label-counts) calculation to derive these directly.  |
+| 370 | BETA_2 | The other beta | cluster metric | 1 |  ![= \\frac{A + B + C}{max((A+B), (A+C))} - 1](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}%3D%5Cfrac%7BA%20%2B%20B%20%2B%20C%7D%7Bmax%28%28A%2BB%29%2C%20%28A%2BC%29%29%7D%20-%201)  where  ![A](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}A) is the count of labels found in both neighbour sets,  ![B](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}B)  is the count unique to neighbour set 1, and  ![C](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}C)  is the count unique to neighbour set 2. Use the [Label counts](#label-counts) calculation to derive these directly.  |
 
 
 
@@ -2316,10 +2398,10 @@ Reduces to the Sorenson metric for binary data (where sample counts are 1 or 0).
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 366 | BC_A | The A factor used in calculations (see formula) |   | 1 |
-| 367 | BC_B | The B factor used in calculations (see formula) |   | 1 |
-| 368 | BC_W | The W factor used in calculations (see formula) | region grower | 1 |
-| 369 | BRAY_CURTIS | Bray Curtis dissimilarity | cluster metric | 1 |
+| 371 | BC_A | The A factor used in calculations (see formula) |   | 1 |
+| 372 | BC_B | The B factor used in calculations (see formula) |   | 1 |
+| 373 | BC_W | The W factor used in calculations (see formula) | region grower | 1 |
+| 374 | BRAY_CURTIS | Bray Curtis dissimilarity | cluster metric | 1 |
 
 
 
@@ -2342,10 +2424,10 @@ for unbalanced sizes.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 370 | BCN_A | The A factor used in calculations (see formula) |   | 1 |
-| 371 | BCN_B | The B factor used in calculations (see formula) |   | 1 |
-| 372 | BCN_W | The W factor used in calculations (see formula) | region grower | 1 |
-| 373 | BRAY_CURTIS_NORM | Bray Curtis dissimilarity normalised by groups | cluster metric | 1 |
+| 375 | BCN_A | The A factor used in calculations (see formula) |   | 1 |
+| 376 | BCN_B | The B factor used in calculations (see formula) |   | 1 |
+| 377 | BCN_W | The W factor used in calculations (see formula) | region grower | 1 |
+| 378 | BRAY_CURTIS_NORM | Bray Curtis dissimilarity normalised by groups | cluster metric | 1 |
 
 
 
@@ -2364,7 +2446,7 @@ for unbalanced sizes.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 374 | JACCARD | Jaccard value, 0 is identical, 1 is completely dissimilar | cluster metric | 1 |
+| 379 | JACCARD | Jaccard value, 0 is identical, 1 is completely dissimilar | cluster metric | 1 |
 
 
 
@@ -2384,7 +2466,7 @@ for unbalanced sizes.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 375 | KULCZYNSKI2 | Kulczynski 2 index | cluster metric | 1 |
+| 380 | KULCZYNSKI2 | Kulczynski 2 index | cluster metric | 1 |
 
 
 
@@ -2406,7 +2488,7 @@ for unbalanced sizes.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 376 | NEST_RESULTANT | Nestedness-resultant index | cluster metric | 1 |
+| 381 | NEST_RESULTANT | Nestedness-resultant index | cluster metric | 1 |
 
 
 
@@ -2425,10 +2507,10 @@ for unbalanced sizes.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 377 | RW_TURNOVER | Range weighted turnover | cluster metric | 1 |
-| 378 | RW_TURNOVER_A | Range weighted turnover, shared component | region grower | 1 |
-| 379 | RW_TURNOVER_B | Range weighted turnover, component found only in nbr set 1 | region grower | 1 |
-| 380 | RW_TURNOVER_C | Range weighted turnover, component found only in nbr set 2 | region grower | 1 |
+| 382 | RW_TURNOVER | Range weighted turnover | cluster metric | 1 |
+| 383 | RW_TURNOVER_A | Range weighted turnover, shared component | region grower | 1 |
+| 384 | RW_TURNOVER_B | Range weighted turnover, component found only in nbr set 1 | region grower | 1 |
+| 385 | RW_TURNOVER_C | Range weighted turnover, component found only in nbr set 2 | region grower | 1 |
 
 
 
@@ -2448,9 +2530,9 @@ Should collapse to be the Simpson index for presence/absence data.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 381 | TX_RAO_QE | Taxonomically weighted quadratic entropy | region grower | 1 |
-| 382 | TX_RAO_TLABELS | List of labels and values used in the TX_RAO_QE calculations |   | 1 |
-| 383 | TX_RAO_TN | Count of comparisons used to calculate TX_RAO_QE | region grower | 1 |
+| 386 | TX_RAO_QE | Taxonomically weighted quadratic entropy | region grower | 1 |
+| 387 | TX_RAO_TLABELS | List of labels and values used in the TX_RAO_QE calculations |   | 1 |
+| 388 | TX_RAO_TN | Count of comparisons used to calculate TX_RAO_QE | region grower | 1 |
 
 
 
@@ -2473,7 +2555,7 @@ Should collapse to be the Simpson index for presence/absence data.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 384 | S2 | S2 dissimilarity index | cluster metric | 1 |
+| 389 | S2 | S2 dissimilarity index | cluster metric | 1 |
 
 
 
@@ -2493,10 +2575,10 @@ Should collapse to be the Simpson index for presence/absence data.
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* | *Formula* |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| 385 | SHANNON_E | Shannon's evenness (H / HMAX) | region grower | 1 |  ![Evenness = \\frac{H}{HMAX}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}Evenness%20%3D%20%5Cfrac%7BH%7D%7BHMAX%7D)   |
-| 386 | SHANNON_H | Shannon's H | region grower | 1 |  ![H = - \\sum^n_{i=1} (p_i \\cdot ln (p_i))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}H%20%3D%20-%20%5Csum%5En_%7Bi%3D1%7D%20%28p_i%20%5Ccdot%20ln%20%28p_i%29%29)   |
-| 387 | SHANNON_HMAX | maximum possible value of Shannon's H | region grower | 1 |  ![HMAX = ln(richness)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}HMAX%20%3D%20ln%28richness%29)   |
-| 388 | SIMPSON_D | Simpson's D. A score of zero is more similar. | region grower | 1 |  ![D = 1 - \\sum^n_{i=1} p_i^2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}D%20%3D%201%20-%20%5Csum%5En_%7Bi%3D1%7D%20p_i%5E2)   |
+| 390 | SHANNON_E | Shannon's evenness (H / HMAX) | region grower | 1 |  ![Evenness = \\frac{H}{HMAX}](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}Evenness%20%3D%20%5Cfrac%7BH%7D%7BHMAX%7D)   |
+| 391 | SHANNON_H | Shannon's H | region grower | 1 |  ![H = - \\sum^n_{i=1} (p_i \\cdot ln (p_i))](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}H%20%3D%20-%20%5Csum%5En_%7Bi%3D1%7D%20%28p_i%20%5Ccdot%20ln%20%28p_i%29%29)   |
+| 392 | SHANNON_HMAX | maximum possible value of Shannon's H | region grower | 1 |  ![HMAX = ln(richness)](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}HMAX%20%3D%20ln%28richness%29)   |
+| 393 | SIMPSON_D | Simpson's D. A score of zero is more similar. | region grower | 1 |  ![D = 1 - \\sum^n_{i=1} p_i^2](http://latex.codecogs.com/png.latex?\inline&space;\bg{white}D%20%3D%201%20-%20%5Csum%5En_%7Bi%3D1%7D%20p_i%5E2)   |
 
 
 
@@ -2516,7 +2598,7 @@ It is the complement of the (unimplemented) Czechanowski index, and numerically 
 
 | *Index #* | *Index* | *Index description* | *Grouping metric?* | *Minimum number of neighbour sets* |
 | ---- | ---- | ---- | ---- | ---- |
-| 389 | SORENSON | Sorenson index | cluster metric | 1 |
+| 394 | SORENSON | Sorenson index | cluster metric | 1 |
 
 
 <img src="http://www.codecogs.com/images/poweredbycc.gif"
