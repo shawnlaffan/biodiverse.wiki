@@ -42,7 +42,7 @@ All versions are for 64 bit architectures.
 
 ### Development Release ###
 
-The 5._001 development release is yet to be started.
+The 5.0_001 development release is yet to be started.
 
 
 ## Site Pair Sampler ##
