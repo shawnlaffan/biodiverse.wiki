@@ -19,18 +19,18 @@ There is also a series of blog posts at http://biodiverse-analysis-software.blog
 
 ### Quick Start Guide ###
 
-A [quick start guide](https://github.com/shawnlaffan/biodiverse/releases/download/r4.2/Biodiverse.Quick.Start.Guide.v4.pdf) is available.  This has been updated for version 4.2.
+A [quick start guide](https://biogeospatial.github.io/biodiverse-quick-start/) is available.
 
 
 ### Stable Release ###
 
-_The current stable release is version 4.3, released 27-Apr-2023._
+_The current stable release is version 5.0, released 04-Nov-2025._
 
-The [release notes](https://github.com/shawnlaffan/biodiverse/wiki/ReleaseNotes#version-43) summarise the changes in this version.
+The [release notes](https://github.com/shawnlaffan/biodiverse/wiki/ReleaseNotes#version-50) summarise the changes in this version.
 
 All versions are for 64 bit architectures.  
 
-* DOWNLOAD LINK: [Windows, Mac and Ubuntu binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r4.3)
+* DOWNLOAD LINK: [Windows, Mac and Ubuntu binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r5.0)
 
 * [Installation instructions](https://github.com/shawnlaffan/biodiverse/wiki/Installation)
 
@@ -42,7 +42,7 @@ All versions are for 64 bit architectures.
 
 ### Development Release ###
 
-The 4.99_013 development release is available at https://github.com/shawnlaffan/biodiverse/releases/tag/r4.99_013
+The 5._001 development release is yet to be started.
 
 
 ## Site Pair Sampler ##
@@ -66,5 +66,5 @@ Di Virgilio, G., Laffan, S.W. & Ebach, M.C. (2012) Fine scale quantification of 
 
 ## Older versions ##
 
-* Older versions can be accessed via (http://biodiverse.unsw.edu.au/downloads/) or the [deprecated downloads URL](http://biodiverse.unsw.edu.au/downloads/deprecated/).
+* Older versions can be accessed via the [releases page](https://github.com/shawnlaffan/biodiverse/releases).
 
