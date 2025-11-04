@@ -1,4 +1,5 @@
 **Table of contents:**
+* [Version 5.0](#version-50)
 * [Version 4.99 dev series](#version-499-dev-series)
 * [Version 4.3](#version-43)
 * [Version 4.2](#version-42)
@@ -40,9 +41,7 @@
 * [Version 0.9.1185](#version-091185)
 
 
-# Version 4.99 dev series #
-
-This is a development release series, leading towards version 5.0.  
+# Version 5.0 #
 
 For the full list of issues and changes leading to the 5.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/18
 
@@ -78,6 +77,13 @@ Main changes:
     * Panning and zooming on plots can be done using the mouse scroll wheel.
     * Spatial tab
       * Tree branches can be coloured using list indices from any spatial output in the project.  [Issue 833](https://github.com/shawnlaffan/biodiverse/issues/833), [Blog post](https://biodiverse-analysis-software.blogspot.com/2024/02/tree-panels-colour-tree-using-any-list.html)  
+
+# Version 4.99 dev series #
+
+This was a development release series, leading towards version 5.0.  Changes are summarised under that release.  
+
+For the full list of issues and changes leading to the 5.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/18
+
 
 # Version 4.3 #
 
