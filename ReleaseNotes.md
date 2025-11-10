@@ -1,4 +1,5 @@
 **Table of contents:**
+* [Version 5.01](#version-501)
 * [Version 5.0](#version-50)
 * [Version 4.99 dev series](#version-499-dev-series)
 * [Version 4.3](#version-43)
@@ -39,6 +40,15 @@
 * [Version 0.11](#version-011)
 * [Version 0.10](#version-010)
 * [Version 0.9.1185](#version-091185)
+
+# Version 5.01 #
+
+Minor updates to the 5.0 release.  This version is currently in development.  
+
+The full list of related issues is at https://github.com/shawnlaffan/biodiverse/milestone/23
+
+Main changes:
+  * The BiodiverseGUI script now opens many basedata, tree and matrix files from the command line.  Projects can also be loaded, but later arguments override earlier ones.
 
 
 # Version 5.0 #
