@@ -13,8 +13,9 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
-  * Nge FJ et al. (2025) Phylogenomic incongruence leads to different spatial phylogenetic patterns: an Australian continental scale case study with _Isopogon_ and _Petrophile_ (Proteaceae). [Australian Systematic Botany 38, SB25001](https://doi.org/10.1071/SB25001).
+  * Li, B. et al. (in press) Implementing a 30% area-based target could achieve near-complete biodiversity representation in the Hengduan Mountains, China. [Global Ecology and Conservation, e03988](https://doi.org/10.1016/j.gecco.2025.e03988).
 
+  * Nge FJ et al. (2025) Phylogenomic incongruence leads to different spatial phylogenetic patterns: an Australian continental scale case study with _Isopogon_ and _Petrophile_ (Proteaceae). [Australian Systematic Botany 38, SB25001](https://doi.org/10.1071/SB25001).
 
   * Zheng, X., X. Chen, T. Qu, et al. 2025. Spatial Phylogenetics reveals endemism hotspots and conservation priorities in Chinese Asteraceae. [Ecology and Evolution, 15, e72403](https://doi.org/10.1002/ece3.72403). 
 
