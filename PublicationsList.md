@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Hao, DC., Wang, Y., Chen, ZD. et al. (2026) Spatial phylogenetics and biocultural conservation of medicinal plants in ethnic minority communities of china: implications for environmental sustainability. [Biodiversity and Conservation, 35, 18](https://doi.org/10.1007/s10531-025-03239-y). 
+
   * Fernandes, N.B.G., Moraes, A.M. & Milward-de-Azevedo, M.A. (2025) Diversity, distribution, and conservation of Passiflora species (_Passifloraceae_) in Serra da Bocaina, Brazil. [Rodriguésia, 76](http://dx.doi.org/10.1590/2175-7860202576060).
 
   * Li, B. et al. (in press) Implementing a 30% area-based target could achieve near-complete biodiversity representation in the Hengduan Mountains, China. [Global Ecology and Conservation, e03988](https://doi.org/10.1016/j.gecco.2025.e03988).
