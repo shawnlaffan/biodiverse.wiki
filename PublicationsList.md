@@ -17,8 +17,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Fernandes, N.B.G., Moraes, A.M. & Milward-de-Azevedo, M.A. (2025) Diversity, distribution, and conservation of Passiflora species (_Passifloraceae_) in Serra da Bocaina, Brazil. [Rodriguésia, 76](http://dx.doi.org/10.1590/2175-7860202576060).
 
-  * Villaseñor, J.L., Ortiz-Bermúdez, E. and Meave, J.A. (2025) Floristic diversity of the Tropical Rainforest in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3681).
-
 
 #### preprints ####
 
@@ -59,6 +57,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
   * Samayoa A.P., Aguirre J.D., Smith A.N.H., Liggins L. (2025) Centres of species richness, neoendemism, and paleoendemism for marine fishes occur in different regions of Aotearoa New Zealand. [Frontiers of Biogeography 18: e134560](https://doi.org/10.21425/fob.18.134560). 
 
   * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2025)  Hotspot getting hotter: Increased knowledge on tetrapod endemism, habitat loss and the plight of the most threatened savanna in the world.  [Biological Conservation, 305, 111087](https://doi.org/10.1016/j.biocon.2025.111087).
+
+  * Villaseñor, J.L., Ortiz-Bermúdez, E. and Meave, J.A. (2025) Floristic diversity of the Tropical Rainforest in Mexico. [Botanical Sciences, 103, 899-916](https://doi.org/10.17129/botsci.3681).
 
   * Yusupov, Z., Turginov, O., Karimov, B., Buxorov, G. and Tojibaev, K. (2025), _Fritillaria yakutiae_ sp. nov. (Liliaceae) from Surkhandarya, Uzbekistan. [Nordic Journal of Botany, e04813](https://doi.org/10.1002/njb.04813). 
 
