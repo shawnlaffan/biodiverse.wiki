@@ -17,21 +17,7 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Fernandes, N.B.G., Moraes, A.M. & Milward-de-Azevedo, M.A. (2025) Diversity, distribution, and conservation of Passiflora species (_Passifloraceae_) in Serra da Bocaina, Brazil. [Rodriguésia, 76](http://dx.doi.org/10.1590/2175-7860202576060).
 
-  * Li, B. et al. (in press) Implementing a 30% area-based target could achieve near-complete biodiversity representation in the Hengduan Mountains, China. [Global Ecology and Conservation, e03988](https://doi.org/10.1016/j.gecco.2025.e03988).
-
-  * Nge FJ et al. (2025) Phylogenomic incongruence leads to different spatial phylogenetic patterns: an Australian continental scale case study with _Isopogon_ and _Petrophile_ (Proteaceae). [Australian Systematic Botany 38, SB25001](https://doi.org/10.1071/SB25001).
-
-  * Zheng, X., X. Chen, T. Qu, et al. 2025. Spatial Phylogenetics reveals endemism hotspots and conservation priorities in Chinese Asteraceae. [Ecology and Evolution, 15, e72403](https://doi.org/10.1002/ece3.72403). 
-
-  * Montemayor, S.I., Castro-Huertas, V., Minghetti, E. et al. (in press) Identifying high-priority conservation areas in the Atlantic forest: a multicriteria approach using water striders. [Biodiversity and Conservation](https://doi.org/10.1007/s10531-025-03142-6). 
-
-  *  Villaseñor, J.L., Ortiz-Bermúdez, E. and Meave, J.A. (2025) Floristic diversity of the Tropical Rainforest in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3681).
-
-  * Yusupov, Z., Turginov, O., Karimov, B., Buxorov, G. and Tojibaev, K. (2025), _Fritillaria yakutiae_ sp. nov. (Liliaceae) from Surkhandarya, Uzbekistan. [Nordic Journal of Botany, e04813](https://doi.org/10.1002/njb.04813). 
-
-  * Samayoa A.P., Aguirre J.D., Smith A.N.H., Liggins L. (2025) Centres of species richness, neoendemism, and paleoendemism for marine fishes occur in different regions of Aotearoa New Zealand. [Frontiers of Biogeography 18: e134560](https://doi.org/10.21425/fob.18.134560). 
-
-  * Ruiz-Valdez, M.V. et al. (2025) Richness, distribution and endemism of the genus Brickellia (Asteraceae, Eupatorieae). [Botanical Sciences, 103, 794-807](https://doi.org/10.17129/botsci.3705). 
+  * Villaseñor, J.L., Ortiz-Bermúdez, E. and Meave, J.A. (2025) Floristic diversity of the Tropical Rainforest in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3681).
 
 
 #### preprints ####
@@ -50,21 +36,36 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (2025), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography, 52, 641-656](https://doi.org/10.1111/jbi.15066).
 
-  *  Jaén Molina, R., Patiño, J., de la Cruz, S., Olangua-Corral, M., Marrero, Á., García-Verdugo, C., & Caujapé-Castells, J. (2025). Integrating a phylogenetic framework for mapping biodiversity patterns to set conservation priorities for an oceanic island flora. [Conservation Science and Practice, e70023](https://doi.org/10.1111/csp2.70023). 
+  * Jaén Molina, R., Patiño, J., de la Cruz, S., Olangua-Corral, M., Marrero, Á., García-Verdugo, C., & Caujapé-Castells, J. (2025). Integrating a phylogenetic framework for mapping biodiversity patterns to set conservation priorities for an oceanic island flora. [Conservation Science and Practice, e70023](https://doi.org/10.1111/csp2.70023). 
+
+  * Li, B. et al. (2025) Implementing a 30% area-based target could achieve near-complete biodiversity representation in the Hengduan Mountains, China. [Global Ecology and Conservation, 64, e03988](https://doi.org/10.1016/j.gecco.2025.e03988).
 
   * Martínez de León, R. and Moreno-Letelier, A. (2025) Spatiotemporal Diversification of Global Junipers: Traces of Niche Conservatism and Trait-Dependent Diversification. [Ecology and Evolution, 15: e70910](https://doi.org/10.1002/ece3.70910). 
 
+  * Montemayor, S.I., Castro-Huertas, V., Minghetti, E. et al. (2025) Identifying high-priority conservation areas in the Atlantic forest: a multicriteria approach using water striders. [Biodiversity and Conservation, 34, 4335–4357](https://doi.org/10.1007/s10531-025-03142-6). 
+
  * Morales-Garduño, L and Villaseñor, J.L. (2025) Spatial and phylogenetic distribution of the genera of the Heliantheae tribe (Asteraceae) in Mexico. [Botanical Sciences, 103](https://doi.org/10.17129/botsci.3661). 
+
+  * Nge FJ et al. (2025) Phylogenomic incongruence leads to different spatial phylogenetic patterns: an Australian continental scale case study with _Isopogon_ and _Petrophile_ (Proteaceae). [Australian Systematic Botany 38, SB25001](https://doi.org/10.1071/SB25001).
 
   * Pérez-Aragón, M., Rivera R., Oerder V., González, C.E., Hernández, C.E. and Escribano, R. (2025) The influence of environmental stability and upwelling variation on copepod diversity in the Humboldt Current System off Chile. [Frontiers in Ecology and Evolution, 13:1527735](https://doi.org/10.3389/fevo.2025.1527735).
 
   * Ramírez-García, E. and Krömer, T. (2025) Distribution and conservation status of species of the genus Bartlettina (Eupatorieae, Asteraceae) endemic to Mexico. [Botanical Sciences, 103, 524-543](https://doi.org/10.17129/botsci.3585).
 
+  * Ruiz-Valdez, M.V. et al. (2025) Richness, distribution and endemism of the genus Brickellia (Asteraceae, Eupatorieae). [Botanical Sciences, 103, 794-807](https://doi.org/10.17129/botsci.3705). 
+
   * Saqib, S. et al. (2025) Identifying hotspots and climate drivers of alien plant species for conservation prioritization across the Pan-Himalaya.  [Biological Conservation, 302, 110994](https://doi.org/10.1016/j.biocon.2025.110994).
+
+  * Samayoa A.P., Aguirre J.D., Smith A.N.H., Liggins L. (2025) Centres of species richness, neoendemism, and paleoendemism for marine fishes occur in different regions of Aotearoa New Zealand. [Frontiers of Biogeography 18: e134560](https://doi.org/10.21425/fob.18.134560). 
 
   * Vieira-Alencar, J.P.S., Carmignotto, A.P., Sawaya, R.J., Silveira, L.F., Valdujo, P.H., Nogueira, C. (2025)  Hotspot getting hotter: Increased knowledge on tetrapod endemism, habitat loss and the plight of the most threatened savanna in the world.  [Biological Conservation, 305, 111087](https://doi.org/10.1016/j.biocon.2025.111087).
 
+  * Yusupov, Z., Turginov, O., Karimov, B., Buxorov, G. and Tojibaev, K. (2025), _Fritillaria yakutiae_ sp. nov. (Liliaceae) from Surkhandarya, Uzbekistan. [Nordic Journal of Botany, e04813](https://doi.org/10.1002/njb.04813). 
+
   * Zhao, S., Guo, Y., Zhao, X. (2025) Spatial mismatch between in-situ conservation and diversity hotspots of Chinese native useful vascular plants.  [Geography and Sustainability, 6, 100252](https://doi.org/10.1016/j.geosus.2024.100252).
+
+  * Zheng, X., X. Chen, T. Qu, et al. (2025) Spatial Phylogenetics reveals endemism hotspots and conservation priorities in Chinese Asteraceae. [Ecology and Evolution, 15, e72403](https://doi.org/10.1002/ece3.72403). 
+
 
 #### 2024 ####
 
