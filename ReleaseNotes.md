@@ -49,6 +49,10 @@ The full list of related issues is at https://github.com/shawnlaffan/biodiverse/
 
 Main changes:
   * The BiodiverseGUI script now opens many basedata, tree and matrix files from the command line.  Projects can also be loaded, but later arguments override earlier ones.
+  * Spatial conditions
+    * Two new conditions have been added.  `sp_in_label_range` returns true when the processing element is in a label's range.  `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  The default check is an exact one but the ranges can be generalised to their convex hulls or cirumscribing circles, with both of these types also supporting a buffer_dist option.
+  * GUI
+    * The branch ranges can be displayed as convex hulls or circumcircles when hovering over a branch.  This can be one polygon for each terminal, or a single union of the terminals.  
 
 
 # Version 5.0 #
