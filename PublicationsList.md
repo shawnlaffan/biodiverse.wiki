@@ -13,6 +13,11 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Roquer, F.T. et al. (2025) Contribution of Altos de Chicauma to the Protection of Phylogenetic Diversity of the Flora
+in the Metropolitan Region of Santiago, Chile. [Gayana Botanica, 82, 156-169](https://gayanabotanica.cl/index.php/gb/article/view/593).
+
+  * García, E.R., Mathieu, G., Krömer, T. (2026) Distribution and conservation status of the species of the genus Peperomia (Piperaceae) endemic to Mexico.  [Flora](https://doi.org/10.1016/j.flora.2026.152933).
+
   * Hao, DC., Wang, Y., Chen, ZD. et al. (2026) Spatial phylogenetics and biocultural conservation of medicinal plants in ethnic minority communities of china: implications for environmental sustainability. [Biodiversity and Conservation, 35, 18](https://doi.org/10.1007/s10531-025-03239-y). 
 
   * Fernandes, N.B.G., Moraes, A.M. & Milward-de-Azevedo, M.A. (2025) Diversity, distribution, and conservation of Passiflora species (_Passifloraceae_) in Serra da Bocaina, Brazil. [Rodriguésia, 76](http://dx.doi.org/10.1590/2175-7860202576060).
