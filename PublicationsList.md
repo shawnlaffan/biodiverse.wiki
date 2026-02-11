@@ -15,14 +15,7 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Song et al. (in press) The relative role of regional species pools in determining tree species richness and rarity in Chinese subtropical and tropical forests. [Plant Diversity](https://doi.org/10.1016/j.pld.2026.02.002).
 
-  * Roquer, F.T. et al. (2025) Contribution of Altos de Chicauma to the Protection of Phylogenetic Diversity of the Flora
-in the Metropolitan Region of Santiago, Chile. [Gayana Botanica, 82, 156-169](https://gayanabotanica.cl/index.php/gb/article/view/593).
-
   * García, E.R., Mathieu, G., Krömer, T. (2026) Distribution and conservation status of the species of the genus Peperomia (Piperaceae) endemic to Mexico.  [Flora](https://doi.org/10.1016/j.flora.2026.152933).
-
-  * Hao, DC., Wang, Y., Chen, ZD. et al. (2026) Spatial phylogenetics and biocultural conservation of medicinal plants in ethnic minority communities of china: implications for environmental sustainability. [Biodiversity and Conservation, 35, 18](https://doi.org/10.1007/s10531-025-03239-y). 
-
-  * Fernandes, N.B.G., Moraes, A.M. & Milward-de-Azevedo, M.A. (2025) Diversity, distribution, and conservation of Passiflora species (_Passifloraceae_) in Serra da Bocaina, Brazil. [Rodriguésia, 76](http://dx.doi.org/10.1590/2175-7860202576060).
 
 
 #### preprints ####
@@ -31,13 +24,17 @@ in the Metropolitan Region of Santiago, Chile. [Gayana Botanica, 82, 156-169](ht
 
   * Folk, R.A., Belitz, M.W., Siniscalchi, C.M., Kates, H.R., Soltis, D.E., Soltis, P.S., Guralnick, R.P., Borges, L.M. (preprint) Phylogenetic diversity and regionalization of root nodule symbiosis. [bioRxiv 2023.09.08.556918](https://doi.org/10.1101/2023.09.08.556918).
 
+#### 2026 ####
 
+  * Hao, DC., Wang, Y., Chen, ZD. et al. (2026) Spatial phylogenetics and biocultural conservation of medicinal plants in ethnic minority communities of china: implications for environmental sustainability. [Biodiversity and Conservation, 35, 18](https://doi.org/10.1007/s10531-025-03239-y). 
 
 #### 2025 ####
 
   * Camacho, G.P., Loss, A.C., Fisher, B.L. and Blaimer, B.B. (2025) A zoogeographic model for the evolution of diversity and endemism in Madagascar. [Ecography, e07661](https://doi.org/10.1002/ecog.07661). 
 
   * delos Angeles MD, Radbouchoom S, Ngarega BK, Lapuz RS and Schneider H (2025) Spatial diversity and distribution of fern and lycophyte species in karst and non-karst landscapes towards conservation needs. [Frontiers in Plant Science, 16, 1495796](https://doi.org/10.3389/fpls.2025.1495796). 
+
+  * Fernandes, N.B.G., Moraes, A.M. & Milward-de-Azevedo, M.A. (2025) Diversity, distribution, and conservation of Passiflora species (_Passifloraceae_) in Serra da Bocaina, Brazil. [Rodriguésia, 76](http://dx.doi.org/10.1590/2175-7860202576060).
 
   * Gómez-Martínez, R.F., Matamoros, W.A., Hoagstrom, C.W., López-Vila, J.M. and Bonilla, E.P.D.d. (2025), Phylogenetic Diversity of Live-Bearing Fishes (Poeciliidae) Peaks on Peninsulas, Isthmuses, and in Deserts. [Journal of Biogeography, 52, 641-656](https://doi.org/10.1111/jbi.15066).
 
@@ -56,6 +53,9 @@ in the Metropolitan Region of Santiago, Chile. [Gayana Botanica, 82, 156-169](ht
   * Pérez-Aragón, M., Rivera R., Oerder V., González, C.E., Hernández, C.E. and Escribano, R. (2025) The influence of environmental stability and upwelling variation on copepod diversity in the Humboldt Current System off Chile. [Frontiers in Ecology and Evolution, 13:1527735](https://doi.org/10.3389/fevo.2025.1527735).
 
   * Ramírez-García, E. and Krömer, T. (2025) Distribution and conservation status of species of the genus Bartlettina (Eupatorieae, Asteraceae) endemic to Mexico. [Botanical Sciences, 103, 524-543](https://doi.org/10.17129/botsci.3585).
+
+  * Roquer, F.T. et al. (2025) Contribution of Altos de Chicauma to the Protection of Phylogenetic Diversity of the Flora
+in the Metropolitan Region of Santiago, Chile. [Gayana Botanica, 82, 156-169](https://gayanabotanica.cl/index.php/gb/article/view/593).
 
   * Ruiz-Valdez, M.V. et al. (2025) Richness, distribution and endemism of the genus Brickellia (Asteraceae, Eupatorieae). [Botanical Sciences, 103, 794-807](https://doi.org/10.17129/botsci.3705). 
 
