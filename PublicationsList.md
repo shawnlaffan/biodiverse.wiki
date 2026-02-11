@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Song et al. (in press) The relative role of regional species pools in determining tree species richness and rarity in Chinese subtropical and tropical forests. [Plant Diversity](https://doi.org/10.1016/j.pld.2026.02.002).
+
   * Roquer, F.T. et al. (2025) Contribution of Altos de Chicauma to the Protection of Phylogenetic Diversity of the Flora
 in the Metropolitan Region of Santiago, Chile. [Gayana Botanica, 82, 156-169](https://gayanabotanica.cl/index.php/gb/article/view/593).
 
