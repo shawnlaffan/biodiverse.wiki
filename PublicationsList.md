@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Gonzalez-Orozco, C.E. (2026) Integrating biodiversity, biogeography, and agricultural data to prioritize conservation: a case study of six strategic páramo complexes in Colombia. [Discover Conservation, 3, 7](https://doi.org/10.1007/s44353-026-00077-z). 
+
   * Song et al. (in press) The relative role of regional species pools in determining tree species richness and rarity in Chinese subtropical and tropical forests. [Plant Diversity](https://doi.org/10.1016/j.pld.2026.02.002).
 
   * García, E.R., Mathieu, G., Krömer, T. (2026) Distribution and conservation status of the species of the genus Peperomia (Piperaceae) endemic to Mexico.  [Flora](https://doi.org/10.1016/j.flora.2026.152933).
