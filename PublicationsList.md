@@ -13,6 +13,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
 #### in press/recent ####
 
+  * Jongsma, G.F.M., Barve, N., Allen, J.M., Owens, H.L. and Blackburn, D.C. (2026) Pleistocene Forest Stability Predicts Patterns of Frog Diversity in Central Africa. [Ecology and Evolution, 16, e73207](https://doi.org/10.1002/ece3.73207).
+
   * Gonzalez-Orozco, C.E. (2026) Integrating biodiversity, biogeography, and agricultural data to prioritize conservation: a case study of six strategic páramo complexes in Colombia. [Discover Conservation, 3, 7](https://doi.org/10.1007/s44353-026-00077-z). 
 
   * Song et al. (in press) The relative role of regional species pools in determining tree species richness and rarity in Chinese subtropical and tropical forests. [Plant Diversity](https://doi.org/10.1016/j.pld.2026.02.002).
