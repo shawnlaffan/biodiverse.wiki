@@ -19,8 +19,6 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 
   * Song et al. (in press) The relative role of regional species pools in determining tree species richness and rarity in Chinese subtropical and tropical forests. [Plant Diversity](https://doi.org/10.1016/j.pld.2026.02.002).
 
-  * García, E.R., Mathieu, G., Krömer, T. (2026) Distribution and conservation status of the species of the genus Peperomia (Piperaceae) endemic to Mexico.  [Flora](https://doi.org/10.1016/j.flora.2026.152933).
-
 
 #### preprints ####
 
@@ -33,6 +31,8 @@ A list of articles citing the paper describing Biodiverse [can be found here](ht
 #### 2026 ####
 
   * Hao, DC., Wang, Y., Chen, ZD. et al. (2026) Spatial phylogenetics and biocultural conservation of medicinal plants in ethnic minority communities of china: implications for environmental sustainability. [Biodiversity and Conservation, 35, 18](https://doi.org/10.1007/s10531-025-03239-y). 
+
+  * Ramírez-García, E., Mathieu, G., Krömer, T. (2026) Distribution and conservation status of the species of the genus Peperomia (Piperaceae) endemic to Mexico.  [Flora, 337, 152933](https://doi.org/10.1016/j.flora.2026.152933).
 
 #### 2025 ####
 
