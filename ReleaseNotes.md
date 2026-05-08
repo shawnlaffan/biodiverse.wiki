@@ -41,7 +41,7 @@
 * [Version 0.10](#version-010)
 * [Version 0.9.1185](#version-091185)
 
-# Version 5.xx#
+# Version 5.xx #
 
 Updates to the 5.0 release.  This version is currently in development and may become version 6.0.
 
