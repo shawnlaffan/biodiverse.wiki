@@ -1,3 +1,9 @@
+# This page has been superseded.  
+
+The publication list can now be accessed through https://biogeospatial.github.io/biodiverse-publication-list/
+
+Old data is below.  It will be removed in future
+
 ## Primary citation ##
 To cite Biodiverse or acknowledge its use, cite this publication:
   * Laffan, S.W., Lubarsky, E. & Rosauer, D.F. (2010) Biodiverse, a tool for the spatial analysis of biological and related diversity.  [Ecography, 33, 643-647](https://doi.org/10.1111/j.1600-0587.2010.06237.x).   
