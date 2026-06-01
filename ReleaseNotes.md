@@ -52,7 +52,7 @@ Main changes:
   * Basedata imports
     * Raster imports are now much faster.  
   * Spatial conditions
-    * Two new conditions have been added.  `sp_in_label_range` returns true when the processing element is in a label's range.  `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  The default check is an exact one but the ranges can be generalised to their convex hulls or circumscribing circles, with both of these types also supporting a buffer_dist option.
+    * New conditions have been added.  `sp_in_label_range` returns true when the processing element is in a label's range.  `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  `sp_in_assemblage_range` uses the combined range of the labels in the processing group.  The default check for each is an exact one but the ranges can be generalised to their convex or concave hulls or circumscribing circles, with these polygon types also supporting a buffer_dist option.
   * Randomisations
     * The curveball algorithm has been made faster, and also supports options to use a hypergeometric sampler or to swap as many labels as possible each iteration.  
   * GUI
