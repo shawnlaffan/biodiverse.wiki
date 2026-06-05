@@ -57,6 +57,7 @@ Main changes:
     * The curveball algorithm has been made faster, and also supports options to use a hypergeometric sampler or to swap as many labels as possible each iteration.  
   * GUI
     * The branch ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a branch.  This can be one polygon for each terminal, or a single union of the terminals.  
+    * The legend font size can be user defined.  [PR#1126](https://github.com/shawnlaffan/biodiverse/pull/1126)
 
 
 # Version 5.0 #
