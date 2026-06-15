@@ -50,13 +50,16 @@ The full list of related issues is at https://github.com/shawnlaffan/biodiverse/
 Main changes:
   * The BiodiverseGUI script now opens many basedata, tree and matrix files from the command line.  Projects can also be loaded, but later arguments override earlier ones.
   * Basedata imports
-    * Raster imports are now much faster.  
+    * Raster imports are now much faster.
   * Spatial conditions
-    * New conditions have been added.  `sp_in_label_range` returns true when the processing element is in a label's range.  `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  `sp_in_assemblage_range` uses the combined range of the labels in the processing group.  The default check for each is an exact one but the ranges can be generalised to their convex or concave hulls or circumscribing circles, with these polygon types also supporting a buffer_dist option.
+    * New conditions have been added to use label ranges.  The default check for each is an exact one but the ranges can be generalised to their convex or concave hulls or circumscribing circles, with these polygon types also supporting a buffer_dist option.  
+      * `sp_in_label_range` returns true when the processing element is in a label's range.  
+      * `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  
+      * `sp_in_assemblage_range` uses the combined range of the labels in the processing group.  
   * Randomisations
     * The curveball algorithm has been made faster, and also supports options to use a hypergeometric sampler or to swap as many labels as possible each iteration.  
   * GUI
-    * The branch ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a branch.  This can be one polygon for each terminal, or a single union of the terminals.  
+    * Label ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a map cell or a tree branch.  This can be one polygon for each constituent label, or a single unioned polygon of the tip labels of the branch or in the cell's assemblage.  
     * The legend font size can be user defined.  [PR#1126](https://github.com/shawnlaffan/biodiverse/pull/1126)
 
 
