@@ -58,6 +58,7 @@ Main changes:
       * `sp_in_assemblage_range` uses the combined range of the labels in the processing group.  
   * Randomisations
     * The curveball algorithm has been made faster, and also supports options to use a hypergeometric sampler or to swap as many labels as possible each iteration.  
+    * Tree branch ranges can be constrained to match the observed ranges.  This is useful in randomisations that do not fully allocated the data, and also for PE calculations in general.
   * GUI
     * Label ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a map cell or a tree branch.  This can be one polygon for each constituent label, or a single unioned polygon of the tip labels of the branch or in the cell's assemblage.  
     * The legend font size can be user defined.  [PR#1126](https://github.com/shawnlaffan/biodiverse/pull/1126)
