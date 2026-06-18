@@ -42,16 +42,9 @@ All versions are for 64 bit architectures.
 
 ### Development Release ###
 
-The 5.0_001 development release is yet to be started.
+The current development release is 5.99_001.
 
-
-## Site Pair Sampler ##
-
-[Site pair sampler for GDM analyses](http://biodiverse.unsw.edu.au/downloads/site_pair_sample_64bit.7z).
-
-For further details, see:
-
-Rosauer, D.F., Ferrier, S., Williams, K.J., Manion, G, Keogh, S & Laffan, S.W. (2014), Phylogenetic Generalised Dissimilarity Modelling: a new approach to analysing and predicting spatial turnover in the phylogenetic composition of communities. Ecography.  http://dx.doi.org/10.1111/j.1600-0587.2013.00466.x
+[Windows and Mac binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r5.99_001)
 
 
 ## Utility scripts ##
