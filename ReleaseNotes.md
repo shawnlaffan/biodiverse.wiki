@@ -53,9 +53,9 @@ Main changes:
     * Raster imports are now much faster.
   * Spatial conditions
     * New conditions have been added to use label ranges.  The default check for each is an exact one but the ranges can be generalised to their convex or concave hulls or circumscribing circles, with these polygon types also supporting a buffer_dist option.  
-      * `sp_in_label_range` returns true when the processing element is in a label's range.  
-      * `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  
-      * `sp_in_assemblage_range` uses the combined range of the labels in the processing group.  
+      * [`sp_in_label_range`](https://biogeospatial.github.io/biodiverse-spatial-conditions/spatial_conditions.html#sp_in_label_range) returns true when the processing element is in a label's range.  
+      * [`sp_in_label_ancestor_range`](https://biogeospatial.github.io/biodiverse-spatial-conditions/spatial_conditions.html#sp_in_label_ancestor_range) does the same but for an ancestral node when a tree is assigned to the condition object.  
+      * [`sp_in_assemblage_range`](https://biogeospatial.github.io/biodiverse-spatial-conditions/spatial_conditions.html#sp_in_assemblage_range) uses the combined range of the labels in the processing group.  
   * Cluster analyses
     * Cluster analyses using simple taxon indices (Jaccard, Sorenson and S2) are now faster.  [PR 1138](https://github.com/shawnlaffan/biodiverse/pull/1138)
   * Randomisations
