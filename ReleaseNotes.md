@@ -56,12 +56,18 @@ Main changes:
       * `sp_in_label_range` returns true when the processing element is in a label's range.  
       * `sp_in_label_ancestor_range` does the same but for an ancestral node when a tree is assigned to the condition object.  
       * `sp_in_assemblage_range` uses the combined range of the labels in the processing group.  
+  * Cluster analyses
+    * Cluster analyses using simple taxon indices (Jaccard, Sorenson and S2) are now faster.  [PR 1138](https://github.com/shawnlaffan/biodiverse/pull/1138)
   * Randomisations
     * The curveball algorithm has been made faster, and also supports options to use a hypergeometric sampler or to swap as many labels as possible each iteration.  
     * Tree branch ranges can be constrained to match the observed ranges.  This is useful in randomisations that do not fully allocated the data, and also for PE calculations in general.
+  * Matrices
+    * Matrix exports are faster. [PR 1140](https://github.com/shawnlaffan/biodiverse/pull/1140)
+    * Stats calculations are now substantially faster.  [also PR 1140](https://github.com/shawnlaffan/biodiverse/pull/1140)
   * GUI
     * Label ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a map cell or a tree branch.  This can be one polygon for each constituent label, or a single unioned polygon of the tip labels of the branch or in the cell's assemblage.  
     * The legend font size can be user defined.  [PR#1126](https://github.com/shawnlaffan/biodiverse/pull/1126)
+    * Basedatas with a single group axis indexed by text are now plotted as a grid instead of a single row.  This makes visualisation much easier.  [PR 1139](https://github.com/shawnlaffan/biodiverse/pull/1139)
 
 
 # Version 5.0 #
