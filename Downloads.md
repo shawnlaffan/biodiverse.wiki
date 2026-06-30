@@ -42,9 +42,9 @@ All versions are for 64 bit architectures.
 
 ### Development Release ###
 
-The current development release is 5.99_001.
+The current development release is 5.99_002.
 
-[Windows and Mac binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r5.99_001)
+[Windows and Mac binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r5.99_002)
 
 
 ## Utility scripts ##
