@@ -65,7 +65,7 @@ Main changes:
     * Matrix exports are faster. [PR 1140](https://github.com/shawnlaffan/biodiverse/pull/1140)
     * Stats calculations are now substantially faster.  [also PR 1140](https://github.com/shawnlaffan/biodiverse/pull/1140)
   * GUI
-    * Label ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a map cell or a tree branch.  This can be one polygon for each constituent label, or a single unioned polygon of the tip labels of the branch or in the cell's assemblage.  
+    * Label ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a map cell or a tree branch.  This can be one polygon for each constituent label, or a single unioned polygon of the tip labels of the branch or in the cell's assemblage.  More details are in the [blog post](https://biodiverse-analysis-software.blogspot.com/2026/06/range-polygons.html).
     * The legend font size can be user defined.  [PR#1126](https://github.com/shawnlaffan/biodiverse/pull/1126)
     * Basedatas with a single group axis indexed by text are now plotted as a grid instead of a single row.  This makes visualisation much easier.  [PR 1139](https://github.com/shawnlaffan/biodiverse/pull/1139)
 
