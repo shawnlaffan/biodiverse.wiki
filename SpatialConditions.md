@@ -1,6 +1,8 @@
-This page has been superseded.  Please use the [new documentation](https://biogeospatial.github.io/biodiverse-spatial-conditions/). 
+# This page has been superseded.  Please use the [new documentation](https://biogeospatial.github.io/biodiverse-spatial-conditions/). 
 
-===================================================
+***
+
+
 
 **Table of contents:**
 * [Introduction](#introduction)
