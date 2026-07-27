@@ -1,3 +1,8 @@
+This page has been superseded.  Please see the new format documentation at [this link](https://biogeospatial.github.io/biodiverse-indices/).
+
+
+***
+
 
 # Indices available in Biodiverse 
 _Generated GMT Mon Nov  3 22:45:54 2025 using build_indices_table.pl, Biodiverse version 5.0._
