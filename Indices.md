@@ -1,4 +1,4 @@
-This page has been superseded.  Please see the new format documentation at [this link](https://biogeospatial.github.io/biodiverse-indices/).
+# This page has been superseded.  Please see the [new format documentation](https://biogeospatial.github.io/biodiverse-indices/).
 
 
 ***
