@@ -64,6 +64,10 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
   cd %BDV_PATH%
   cpanm --installdeps .
 
+  :: an extra dependency needed by the GUI
+  cpanm Browser::Start
+
+
 
 ```
 
