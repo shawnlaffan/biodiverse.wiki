@@ -30,7 +30,7 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
   c:\strawberry\portableshell.bat 
 ```
 
-*  Step 5.  Now we need to install some files using the ppm and cpanm utilities.  In the same command prompt that you ran the commands from step 1, run the ppm install command for all ppd files.  You can copy and paste these into the command prompt.  It is best to do them one block at a time as the comments list some conditional steps.  
+*  Step 6.  Now we need to install some files using the ppm and cpanm utilities.  In the same command prompt that you ran the commands from step 1, run the ppm install command for all ppd files.  You can copy and paste these into the command prompt.  It is best to do them one block at a time as the comments list some conditional steps.  
 
 ```cmd
   :: Install the precompiled binaries needed for the GUI.
