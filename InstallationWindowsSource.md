@@ -25,11 +25,9 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
 
 ```cmd
   set BDV_PATH=c:\biodiverse
-  set STRAWPATH=c:\strawberry
-  :: This next command should only be needed if the strawberry perl bin folders 
-  :: are not in your path already, or if Rtools (or some other c-compiler toolset) 
-  :: comes before the strawberry perl bin folders in the path.
-  set PATH=%STRAWPATH%\bin;%STRAWPATH%\perl\site\bin;%STRAWPATH%\perl\vendor\bin;%STRAWPATH%\perl\bin;%PATH%
+  :: Start a Strawberry Perl portable shell session if you downloaded a portable version
+  :: This will set the paths to find perl and related utilities.  
+  c:\strawberry\portableshell.bat 
 ```
 
 *  Step 5.  Now we need to install some files using the ppm and cpanm utilities.  In the same command prompt that you ran the commands from step 1, run the ppm install command for all ppd files.  You can copy and paste these into the command prompt.  It is best to do them one block at a time as the comments list some conditional steps.  
