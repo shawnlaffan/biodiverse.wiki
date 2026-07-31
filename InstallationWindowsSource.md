@@ -61,6 +61,7 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
   :: Ensure you are within the main Biodiverse directory 
   :: when running it, as it needs to find the file called `cpanfile`
   :: Note that the GDAL installation can take a _loooong_ time (>40 minutes)
+  cd %BDV_PATH%
   cpanm --installdeps .
 
 
