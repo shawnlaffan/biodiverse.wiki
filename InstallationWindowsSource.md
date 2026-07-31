@@ -35,12 +35,12 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
 ```cmd
   :: Install the precompiled binaries needed for the GUI.
   cpanm https://github.com/shawnlaffan/perl-alien-gtkstack-windows.git
-  ppm set repository biodiverse https://github.com/shawnlaffan/perl-alien-gtkstack-windows/releases/download/first_upload/
+  ppm set repository biodiverse https://github.com/shawnlaffan/perl-alien-gtkstack-windows/releases/download/Gtk3_20250624/
   ppm install Cairo
   ppm install Cairo-GObject
+  ppm install Glib-Object-Introspection
   ppm install Glib
-  ppm install Gnome2-Canvas
-  ppm install Gtk2
+  ppm install Gtk3
   ppm install Pango
   
   ::  This might no longer be necessary, but does not hurt.  
