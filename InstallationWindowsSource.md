@@ -63,11 +63,6 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
   :: Note that the GDAL installation can take a _loooong_ time (>40 minutes)
   cpanm --installdeps .
 
-  :: The next line is only needed for v3.1 and earlier.
-  :: You might need to re-run it a few times as 
-  :: anti-virus scanning can cause test failures due to 
-  :: file locks not being released.
-  cpanm Task::Biodiverse
 
 ```
 
