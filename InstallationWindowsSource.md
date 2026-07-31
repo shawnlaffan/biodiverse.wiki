@@ -19,7 +19,9 @@ _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file
 
 *  Step 3.  Open a command prompt.  The rest of these instructions assume you are at the prompt.
 
-*  Step 4.  Run these commands, editing the folder paths as needed to match your system.
+*  Step 4.  Make sure you have git installed on your system and available at the command line.  
+
+*  Step 5.  Run these commands, editing the folder paths as needed to match your system.
 
 ```cmd
   set BDV_PATH=c:\biodiverse
