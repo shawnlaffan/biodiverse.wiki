@@ -2,7 +2,7 @@ These instructions apply to version 2.99_001 and later.
 
 These assume you have saved the Biodiverse source code to C:\biodiverse.  If you have not then change the `C:\biodiverse\lib` path in the following to the appropriate path.
 
-_IMPORTANT_:  You need to be sure to run step 4 from the installation every time you want to run the system.  (This is until we develop a batch script to handle it).
+_IMPORTANT_:  You need to be sure to run step 5 from the installation every time you want to run the system.  (This is until we develop a batch script to handle it).
 
 _DO NOT USE A PATH WITH SPACES IN IT_.  This causes problems with the batch file used to run the source code version.  (This has no effect on the executable file).
 
