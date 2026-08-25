@@ -64,13 +64,18 @@ Main changes:
   * Matrices
     * Matrix exports are faster. [PR 1140](https://github.com/shawnlaffan/biodiverse/pull/1140)
     * Stats calculations are now substantially faster.  [also PR 1140](https://github.com/shawnlaffan/biodiverse/pull/1140)
+  * Indices
+    * The branch range sizes used in PE and related calculations can now be specified.  The GUI calculations list contains a widget that allows this to be uploaded from a table file, copied from tree branch properties, or copied from an already calculated spatial or cluster output.  
   * GUI
     * Label ranges can be displayed as convex hulls, concave hulls or circumcircles when hovering over a map cell or a tree branch.  This can be one polygon for each constituent label, or a single unioned polygon of the tip labels of the branch or in the cell's assemblage.  More details are in the [blog post](https://biodiverse-analysis-software.blogspot.com/2026/06/range-polygons.html).
     * The legend font size can be user defined.  [PR#1126](https://github.com/shawnlaffan/biodiverse/pull/1126)
     * Basedatas with a single group axis indexed by text are now plotted as a grid instead of a single row.  This makes visualisation much easier.  [PR 1139](https://github.com/shawnlaffan/biodiverse/pull/1139)
-    * The cluster slider bar can be set to not colour branches with fewer than a specified bumber of tips.  This is very useful for not colouring outliers in the dendrogram.
+    * The cluster slider bar can be set to not colour branches with fewer than a specified number of tips.  This is very useful for not colouring outliers in the dendrogram.
+    * The cluster slider bar can be set to only colour branches below the most recently selected.
     * The GUI now warns when a shapefile is missing the .shx file, giving the option to create it.
     * Labels tab: The dendrogram now fills most of the visible space in its pane.  There is no need for the scree plot to occupy half the starting space.  
+    * Outputs tab: control-clicking on an expander widget will expand or contract all rows at that level.
+
 
 
 # Version 5.0 #
