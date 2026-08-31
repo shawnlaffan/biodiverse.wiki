@@ -58,6 +58,7 @@ Main changes:
       * [`sp_in_assemblage_range`](https://biogeospatial.github.io/biodiverse-spatial-conditions/spatial_conditions.html#sp_in_assemblage_range) uses the combined range of the labels in the processing group.  
   * Cluster analyses
     * Cluster analyses using simple taxon indices (Jaccard, Sorenson and S2) are now faster.  [PR 1138](https://github.com/shawnlaffan/biodiverse/pull/1138)
+    * Cluster matrix builds are also now faster in general.  [PR 1173](https://github.com/shawnlaffan/biodiverse/pull/1173)
   * Randomisations
     * The curveball algorithm has been made faster, and also supports options to use a hypergeometric sampler or to swap as many labels as possible each iteration.  
     * Tree branch ranges can be constrained to match the observed ranges.  This is useful in randomisations that do not fully allocated the data, and also for PE calculations in general.
