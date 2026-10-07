@@ -1,5 +1,6 @@
 **Table of contents:**
-* [Version 5.xx](#version-5xx)
+* [Version 6.0](#version-60)
+* [Version 5.xx dev series](#version-599-dev-series)
 * [Version 5.0](#version-50)
 * [Version 4.99 dev series](#version-499-dev-series)
 * [Version 4.3](#version-43)
@@ -41,11 +42,9 @@
 * [Version 0.10](#version-010)
 * [Version 0.9.1185](#version-091185)
 
-# Version 5.xx #
+# Version 6.0 #
 
-Updates to the 5.0 release.  This version is currently in development and may become version 6.0.
-
-The full list of related issues is at https://github.com/shawnlaffan/biodiverse/milestone/23
+For the full list of issues and changes leading to the 6.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/23
 
 Main changes:
   * The BiodiverseGUI script now opens many basedata, tree and matrix files from the command line.  Projects can also be loaded, but later arguments override earlier ones.
@@ -77,6 +76,11 @@ Main changes:
     * Labels tab: The dendrogram now fills most of the visible space in its pane.  There is no need for the scree plot to occupy half the starting space.  
     * Outputs tab: control-clicking on an expander widget will expand or contract all rows at that level.
 
+# Version 5.99 dev series #
+
+This was a development release series, leading towards version 6.0.  Changes are summarised under that release.  
+
+For the full list of issues and changes leading to the 5.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/23
 
 
 # Version 5.0 #
