@@ -24,13 +24,13 @@ A [quick start guide](https://biogeospatial.github.io/biodiverse-quick-start/) i
 
 ### Stable Release ###
 
-_The current stable release is version 5.0, released 04-Nov-2025._
+_The current stable release is version 6.0, released 08-Oct-2026._
 
-The [release notes](https://github.com/shawnlaffan/biodiverse/wiki/ReleaseNotes#version-50) summarise the changes in this version.
+The [release notes](https://github.com/shawnlaffan/biodiverse/wiki/ReleaseNotes#version-60) summarise the changes in this version.
 
 All versions are for 64 bit architectures.  
 
-* DOWNLOAD LINK: [Windows, Mac and Ubuntu binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r5.0)
+* DOWNLOAD LINK: [Windows, Mac and Ubuntu binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r6.0)
 
 * [Installation instructions](https://github.com/shawnlaffan/biodiverse/wiki/Installation)
 
@@ -42,20 +42,9 @@ All versions are for 64 bit architectures.
 
 ### Development Release ###
 
-The current development release is 5.99_002.
-
-[Windows and Mac binaries as well as source code are available through GitHub](https://github.com/shawnlaffan/biodiverse/releases/tag/r5.99_002)
+The current development version is 6.99_001, and is yet to be released.
 
 
-## Utility scripts ##
-
-* [Multidirectional Turnover Analyser Perl Script](http://biodiverse.unsw.edu.au/downloads/multidirectional_turnover_analyser.pl).
-
-Requires a [source code installation](Installation).
-
-For further details, see:
-
-Di Virgilio, G., Laffan, S.W. & Ebach, M.C. (2012) Fine scale quantification of floral and faunal breaks and their geographic correlates, with an example from south-eastern Australia. Journal of Biogeography, 39, 1862-1876.  http://dx.doi.org/10.1111/j.1365-2699.2012.02739.x
 
 ## Older versions ##
 
