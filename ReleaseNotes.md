@@ -1,4 +1,5 @@
 **Table of contents:**
+* [Version 6.xx dev series](#version-699-dev-series)
 * [Version 6.0](#version-60)
 * [Version 5.xx dev series](#version-599-dev-series)
 * [Version 5.0](#version-50)
