@@ -42,6 +42,14 @@
 * [Version 0.10](#version-010)
 * [Version 0.9.1185](#version-091185)
 
+# Version 6.99 dev series #
+
+This is a development release series, leading towards version 7.0.  
+
+For the full list of issues and changes leading to the 7.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/25
+
+  * Feature data: .shz files are now supported.  These are compressed shapefiles, each containing a single shapefile and all its component files.  [PR 1187](https://github.com/shawnlaffan/biodiverse/pull/1187)
+
 # Version 6.0 #
 
 For the full list of issues and changes leading to the 6.0 release, see https://github.com/shawnlaffan/biodiverse/milestone/23
