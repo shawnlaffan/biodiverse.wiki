@@ -52,6 +52,7 @@ For the full list of issues and changes leading to the 7.0 release, see https://
   * Data:
     * Feature data: .shz files are now supported.  These are compressed shapefiles, each containing a single shapefile and all its component files.  [PR 1187](https://github.com/shawnlaffan/biodiverse/pull/1187)
     * Save to native format now compresses the data by default.  This can result in savings of 50-70% depending on the data set.  [PR 1194](https://github.com/shawnlaffan/biodiverse/pull/1194)
+    * Exporting to a HTML table is no longer available.  [PR 1199](https://github.com/shawnlaffan/biodiverse/pull/1199)
   * Analyses: 
     * Cluster matrix building and linkage has been reworked.  It is now faster, and the spatially structured clustering is more robust.  [PR 1184](https://github.com/shawnlaffan/biodiverse/pull/1184)
 
