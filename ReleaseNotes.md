@@ -55,6 +55,8 @@ For the full list of issues and changes leading to the 7.0 release, see https://
     * Exporting to a HTML table is no longer available.  [PR 1199](https://github.com/shawnlaffan/biodiverse/pull/1199)
   * Analyses: 
     * Cluster matrix building and linkage has been reworked.  It is now faster, and the spatially structured clustering is more robust.  [PR 1184](https://github.com/shawnlaffan/biodiverse/pull/1184)
+  * GUI
+    * Basedata imports from raster now set the minimum cell size based on the input rasters.  This can avoid some out-of-memory issues when very small sizes are used.  [PR 1208](https://github.com/shawnlaffan/biodiverse/pull/1208)
 
 # Version 6.0 #
 
